@@ -1,0 +1,70 @@
+id: ada-standards-glycemic-goals-2026
+title: "6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026"
+authors: []
+organization: American Diabetes Association Professional Practice Committee for Diabetes
+year: 2026
+publication: Diabetes Care 2026;49(Suppl 1):S132-S149 (published online 2025-12-08)
+type: guideline
+tier: "1"
+jurisdiction: us-professional
+authority: ada
+domains: [glycemia]
+edition: Standards of Care in Diabetes—2026 (annual; replaces the 2025 edition)
+edition_check:
+  date: 2026-12-13
+  searched: Web searches for "Standards of Care in Diabetes—2027" and for ADA newsroom Standards press releases (diabetes.org); only the 2026 Standards and the 2026 press release surfaced. ADA's key-statements page was stale (lists 2023). diabetesjournals.org refused fetches, so the journal's issue list could not be opened. The 2027 Standards are normally published in December, so currency on this date could not be established.
+  result: not-determined
+  newer: null
+  evidence_url: https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2026
+  listed_latest: null
+population_limits:
+  - "Glycemic goals are for nonpregnant adults with diabetes; pregnancy, older adults (Section 13) and children have separate goals"
+  - "Hypoglycemia content is mainly relevant to people on insulin or insulin secretagogues; the text calls metformin, SGLT2 inhibitors and GLP-1 RAs unlikely to cause hypoglycemia"
+  - "Testing-frequency recommendation 6.2 is grade E (expert consensus)"
+identifiers:
+  doi: 10.2337/dc26-S006
+  pmid: "41358894"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: ADA Professional Practice Committee; committee disclosures are published with the Standards (not read in this run)
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: partial
+  sections_read: "PMC copy, first 100k of 120k characters: recommendations 6.1-6.20, Assessment of Glycemic Status (A1C, glycated proteins, A1C-glucose correlation, BGM, CGM), Glycemic Goals (Table 6.3, Figure 6.1), start of hypoglycemia section; last 20k (hyperglycemic crises, references) not read"
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: Glycemic status should be assessed by A1C and/or CGM metrics (time in range, above range, below range); fructosamine or CGM can be used when an alternative to A1C is needed.
+    locator: Rec 6.1
+    population: Adults with diabetes
+    grade: A (A1C); B (CGM and alternatives)
+  - claim: Glycemic status should be checked at least twice a year, and more often (for example every 3 months) when goals are not met or treatment has recently changed; stable people at goal may need only twice-yearly testing.
+    locator: Rec 6.2; Assessment of Glycemic Status text
+    population: Adults with diabetes
+    grade: E
+  - claim: An A1C goal below 7% (53 mmol/mol) suits many nonpregnant adults without severe or health-affecting hypoglycemia; a lower goal such as below 6.5% (48 mmol/mol) may suit people in good health with low treatment risks and burdens; less stringent goals suit people with significant cognitive or functional limits, frailty or severe comorbidity, with the text mentioning up to 8% for complex health or limited life expectancy. Goals are reassessed using the factors in Figure 6.1.
+    locator: Recs 6.3a, 6.4, 6.5, 6.8; Setting and Modifying Glycemic Goals; Figure 6.1
+    population: Nonpregnant adults with diabetes
+    grade: A (6.3a); B (6.4, 6.5); E (6.8)
+  - claim: For people with low hypoglycemia risk, treatment does not necessarily need to be scaled back when A1C sits between 6% and 7%.
+    locator: Setting and Modifying Glycemic Goals text
+    population: Adults with diabetes on agents with low hypoglycemia risk
+    grade: null
+  - claim: Self-monitored goals are a preprandial capillary glucose of 80-130 mg/dL and a peak postprandial glucose under 180 mg/dL measured 1-2 hours after the start of a meal; postprandial values may need attention when A1C is above goal despite preprandial values at goal. For CGM users, a time in range (70-180 mg/dL) above 70% with under 4% below 70 mg/dL and under 1% below 54 mg/dL suits many adults.
+    locator: Table 6.3; Recs 6.3b, 6.3c
+    population: Nonpregnant adults with diabetes
+    grade: B (6.3b, 6.3c)
+  - claim: A1C is an indirect measure; conditions that change red cell turnover (hemolytic and other anemias, G6PD deficiency, recent transfusion, erythropoiesis-stimulating drugs, kidney failure, pregnancy) and some hemoglobin variants can make it inaccurate, and it cannot be measured in homozygous variants such as HbSS. It does not show glycemic variability or hypoglycemia; discordance between A1C and glucose or CGM readings should be investigated, and race or ethnicity should not be used to adjust how A1C is interpreted.
+    locator: Glycemic Assessment by A1C; Correlation Between A1C and BGM/CGM (Table 6.1)
+    population: null
+    grade: null
+  - claim: The glucose management indicator from CGM approximates but is not always equal to laboratory A1C, and the A1C-to-average-glucose table derives from a 2008 study with older CGM technology.
+    locator: Table 6.1; Table 6.2; Glycemic Assessment by CGM
+    population: null
+    grade: null
+limitations: Last 20k characters of the PMC copy (hyperglycemic crises, references) not read; recommendation wording was read through quoted extracts.
+reviewer_read: false
+notes: Older-adult goal detail is in Section 13 (PMC12690186, not opened).

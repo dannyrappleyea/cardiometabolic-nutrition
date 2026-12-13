@@ -1,0 +1,75 @@
+id: nice-cvd-risk-lipid-modification-ng238-2023
+title: "Cardiovascular disease: risk assessment and reduction, including lipid modification (NICE guideline NG238)"
+authors: []
+organization: National Institute for Health and Care Excellence
+year: 2023
+publication: NICE guideline NG238, published 2023-12-14 (last updated 2025-10)
+type: guideline
+tier: "1"
+jurisdiction: uk
+authority: nice
+domains: [lipids, medicines, general-nutrition, weight]
+edition: NG238 (December 2023; replaced CG181), with minor updates in September and October 2025
+edition_check:
+  date: 2026-12-13
+  searched: NICE NG238 update-information page and the guideline PDF; web search for NG238 lipid modification
+  result: current
+  newer: null
+  evidence_url: https://www.nice.org.uk/guidance/NG238/chapter/update-information
+  listed_latest: October 2025 minor update (removed link to online QRISK3 tool)
+label_role: null
+population_limits:
+  - "Adults (risk-tool recommendations 25-84 years); not for people with type 1 diabetes, eGFR under 60 and/or albuminuria, or familial hypercholesterolaemia, who are treated as high risk without a tool (1.1.9)"
+  - "Familial hypercholesterolaemia handled by NG203"
+  - "Risk tools may underestimate risk in some groups, e.g. people with HIV, people already on CVD medicines and recent ex-smokers (1.1.10)"
+identifiers:
+  doi: null
+  pmid: null
+  url: https://www.nice.org.uk/guidance/ng238/resources/cardiovascular-disease-risk-assessment-and-reduction-including-lipid-modification-pdf-66143902851781
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: Not stated in the text read (NICE is a UK public body; committee declarations are published separately and were not read)
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: partial
+  sections_read: Guideline PDF characters 0-100k of 102.6k (recommendations 1.1-1.12, rationales, terms); update-information page. Final 2.6k characters (end matter) not read.
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: QRISK3 is the tool for estimating 10-year CVD risk in adults 25-84 without CVD, including people with type 2 diabetes; people with type 1 diabetes, CKD (eGFR under 60 and/or albuminuria) or familial hypercholesterolaemia are not assessed with a tool and are treated as being at raised risk; people 85 or older are considered at raised risk from age alone.
+    locator: Recs 1.1.7-1.1.11
+    population: Adults without CVD
+    grade: null
+  - claim: For primary prevention, atorvastatin 20 mg is offered when 10-year QRISK3 risk is 10% or more, after lifestyle change has been discussed and other risk factors optimised where possible; a statin is not ruled out below 10% if the person prefers it or risk may be underestimated.
+    locator: Recs 1.6.2-1.6.8
+    population: Adults without CVD, including type 2 diabetes
+    grade: null
+  - claim: The primary-prevention lipid aim is a reduction of non-HDL cholesterol by more than 40% (a percentage-reduction target, not an absolute goal); for secondary prevention the target is LDL-C 2.0 mmol/L or less or non-HDL 2.6 mmol/L or less. If the 40% reduction is not reached, adherence, timing of dose, diet and lifestyle are reviewed and a higher-intensity statin considered.
+    locator: Recs 1.6.1, 1.7.1, 1.9.1
+    population: null
+    grade: null
+  - claim: Total and HDL cholesterol are measured for risk estimation; the full lipid profile does not need a fasting sample, and fasting is used only for repeat triglyceride testing.
+    locator: Rec 1.4.1; terms used in the guideline; Rec 1.4.7
+    population: null
+    grade: null
+  - claim: Specialist assessment is advised when total cholesterol exceeds 9.0 mmol/L or non-HDL exceeds 7.5 mmol/L; triglycerides above 20 mmol/L (not due to alcohol or poor glucose control) need urgent referral; 10-20 mmol/L need a repeat fasting test 5 days to 2 weeks later and secondary-cause review, with specialist advice if still above 10; 4.5-9.9 mmol/L means CVD risk may be underestimated.
+    locator: Recs 1.4.5-1.4.8
+    population: null
+    grade: null
+  - claim: Diet advice for people at high risk of or with CVD is total fat 30% or less of energy and saturated fat 7% or less, replacing saturated with mono- and polyunsaturated fats (olive or rapeseed oil for cooking); plant stanols or sterols are not advised for CVD prevention; people with overweight or obesity are referred for weight management.
+    locator: Recs 1.3.2, 1.3.3, 1.3.9, 1.3.12
+    population: Adults at high risk of or with CVD
+    grade: null
+  - claim: Before a statin, baseline tests include blood pressure, BMI, full lipid profile, diabetes status, renal function and ALT or AST (TSH only if thyroid symptoms); raised transaminases below 3 times the upper limit are not a routine reason to withhold a statin.
+    locator: Recs 1.5.5-1.5.6
+    population: null
+    grade: null
+  - claim: Liver transaminase and a full lipid profile are measured 2-3 months after starting or changing lipid-lowering treatment, transaminase again at 12 months and then only if clinically indicated; creatine kinase is measured only for unexplained muscle symptoms; a rise in glucose or HbA1c is not a reason to stop a statin; an annual medication review is offered, with an annual lipid profile considered in primary prevention.
+    locator: Recs 1.11.1-1.11.10
+    population: People on lipid-lowering treatment
+    grade: null
+limitations: NICE grades strength by wording (offer/consider), not class/level; this was not recorded per recommendation. The guideline does not set a duration for a lifestyle-only trial before a statin. Fibre is not addressed.
+reviewer_read: false
+notes: Recheck timing in NG238 is 2-3 months (the earlier CG181 wording was 3 months). NICE uses a percentage reduction for primary prevention rather than the absolute LDL-C goals used by the US 2026 and ESC/EAS guidelines.

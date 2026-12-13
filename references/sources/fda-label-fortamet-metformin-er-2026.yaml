@@ -11,10 +11,13 @@ authority: fda
 domains: [glycemia, medicines]
 edition: SUPPL-32 (revised 2026-08; Boxed Warning and §5.1 revised 8/2026)
 edition_check:
-  date: 2026-11-25
-  searched: Drugs@FDA label file and approval letter for NDA 021574 S-032 (2026) in search results, label opened; Drugs@FDA overview for NDA 020357 (Glucophage, discontinued; last label 2018) from the 2026-11-24 check; DailyMed generic metformin extended-release listings in search results not compared
+  date: 2026-12-13
+  searched: (2026-11-25; label file and S-032 approval letter surfaced again in a 2026-12-13 search) Drugs@FDA label file and approval letter for NDA 021574 S-032 (2026) in search results, label opened; Drugs@FDA overview for NDA 020357 (Glucophage, discontinued; last label 2018) from the 2026-11-24 check; DailyMed generic metformin extended-release listings in search results not compared
   result: current
   newer: null
+  evidence_url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021574s032lbl.pdf
+  listed_latest: "SUPPL-32 (revised 8/2026), the label file opened; Drugs@FDA application overview not opened"
+label_role: other
 population_limits:
   - "Extended-release formulation taken with the evening meal; immediate-release metformin is dosed differently (with meals, usually twice daily)"
   - "Adults with type 2 diabetes"
@@ -24,13 +27,13 @@ identifiers:
   url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021574s032lbl.pdf
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Manufacturer label (regulator-approved)
 verified:
-  date: 2026-11-25
+  date: 2026-12-13
   method: fetched-full-text
   scope: full
-  sections_read: Whole label as served, including Boxed Warning, §2, §5, §6, §7, §12.3, §14, §17 and patient information
+  sections_read: Whole label as served, including Boxed Warning, §2, §5, §6, §7, §12.3, §14, §17 and patient information (2026-11-25); §2.2, §4, §5.1, §5.2 and §8.6 re-read for monitoring on 2026-12-13
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -48,6 +51,14 @@ findings:
     grade: null
   - claim: Taken once daily with the evening meal and swallowed whole; food raises total absorption by about 60%; diarrhea and nausea or vomiting are the most common effects; hypoglycemia risk rises mainly with insulin or sulfonylureas.
     locator: §2; §5.3; §6; §12.3; §17
+    population: null
+    grade: null
+  - claim: Kidney function is assessed before starting and periodically after; eGFR is obtained at least yearly in everyone taking it and more often in those at risk of kidney impairment such as older adults. Starting is not recommended at eGFR 30-45; it is contraindicated below 30 and stopped if eGFR falls below 30; benefit and risk are reassessed if eGFR falls below 45 during treatment.
+    locator: §2.2; §4; §5.1; §8.6
+    population: null
+    grade: null
+  - claim: Hematologic parameters are measured yearly and vitamin B12 every 2-3 years; people with low B12 or calcium intake or absorption appear more prone to low B12. The label sections on dosing and warnings give no schedule for A1C or glucose testing.
+    locator: §5.2; §2, §5 (absence)
     population: null
     grade: null
 limitations: Extended-release product. Immediate-release administration text (taken with meals) was last seen in the discontinued Glucophage label; a current immediate-release metformin label (FDA reference standard or an ANDA) was not opened.

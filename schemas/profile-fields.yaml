@@ -27,6 +27,8 @@ fields:
   uacr_category:  {section: labs, values: ["<30", "30-300", ">300", unknown]}
   other_labs:     {section: labs, values: "free text, categories only (e.g. ApoB, Lp(a), liver enzymes)"}
   cvd_history:    {section: conditions, values: [none, established, unknown]}
+  cv_risk_estimate: {section: labs, values: "tool and 10-year result from a clinician, e.g. PREVENT-ASCVD 6%, SCORE2 4%, QRISK3 12%; or unknown"}
+  bmi_threshold_group: {section: about, values: [standard, lower, unknown]}  # 'lower': NICE NG246 groups with BMI cut-offs 2.5 units lower; record the group, not the person's ethnicity
   other_conditions: {section: conditions, values: "list (SCOPE §4-5 flags and anything else relevant)"}
 
   # --- Medications ---

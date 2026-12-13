@@ -1,0 +1,49 @@
+id: ama-new-bp-guideline-five-things-2025
+title: "New BP guideline: 5 things physicians should know"
+authors: [Berg S]
+organization: American Medical Association (AMA news)
+year: 2025
+publication: ama-assn.org, 2025-09-11
+type: expert-explainer
+tier: "6"
+jurisdiction: us-professional
+authority: null
+domains: [blood-pressure]
+edition: null
+edition_check: null
+population_limits: null
+identifiers:
+  doi: null
+  pmid: null
+  url: https://www.ama-assn.org/delivering-care/new-bp-guideline-5-things-physicians-should-know
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: Not stated; AMA is one of the co-issuing societies of the 2025 guideline and runs a validated-device listing programme
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: full
+  sections_read: Whole article
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: Reports the guideline goal as below 130/80 for all patients, with encouragement toward systolic below 120, applying to younger and older patients alike (attributed to the writing committee chair).
+    locator: Goals section
+    population: Adults
+    grade: null
+  - claim: Low-risk stage 1 patients (no CVD, CKD or diabetes and PREVENT risk below 7.5%) may start with lifestyle therapy alone, with office and home BP monitoring at 3-6 months and medication if the goal is not met.
+    locator: Thresholds and follow-up sections
+    population: Low-risk stage 1
+    grade: null
+  - claim: Every patient with high BP should be taught to measure at home with a validated device (the AMA listing covers over 120 home devices with validated cuff sizes); cuffless devices such as smartwatches should not be relied on yet.
+    locator: Home monitoring section
+    population: null
+    grade: null
+  - claim: Urine albumin-to-creatinine ratio is the one new test recommended at diagnosis; potassium-based salt substitutes are recommended except with CKD or drugs that reduce potassium excretion, where more monitoring is probably needed.
+    locator: Labs section
+    population: null
+    grade: null
+limitations: News article by an AMA editor quoting guideline authors; no section numbers or recommendation classes; use only as a pointer to what the full guideline says. The "below 120" encouragement is not stated on the AHA professional summary (aha-hbp-guideline-top-things-2025).
+reviewer_read: false
+notes: null

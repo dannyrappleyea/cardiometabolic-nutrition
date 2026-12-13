@@ -1,0 +1,43 @@
+id: roerecke-alcohol-reduction-bp-meta-analysis-2017
+title: "The effect of a reduction in alcohol consumption on blood pressure: a systematic review and meta-analysis"
+authors: [Roerecke M, Kaczorowski J, Tobe SW, Gmel G, Hasan OSM, Rehm J]
+organization: null
+year: 2017
+publication: Lancet Public Health 2017;2(2):e108-e120
+type: meta-analysis
+tier: "2"
+jurisdiction: international
+authority: null
+domains: [blood-pressure, general-nutrition]
+edition: null
+edition_check: null
+population_limits:
+  - "Mostly men (401 of 2,865 participants were women; 3 trials reported women separately)"
+  - "Median trial length 4 weeks; only one trial in people with hypertension drinking 3 or fewer drinks a day"
+identifiers:
+  doi: 10.1016/S2468-2667(17)30003-8
+  pmid: "29253389"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6118407
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: Funded by the US National Institute on Alcohol Abuse and Alcoholism (no role in the study); one author reports fees from Lundbeck outside this work; others declare none.
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: partial
+  sections_read: Abstract, Methods (drink definition), Results incl. Table 2, Discussion, funding and declarations (PMC author manuscript; first 100k of 120k characters)
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: Across 36 trials (2,865 adults), cutting alcohol did not change BP in people drinking 2 or fewer drinks a day, but lowered systolic BP by about 1.2 mmHg at 3 drinks a day, 3.0 mmHg at 4-5 a day and 5.5 mmHg (diastolic about 4.0) at 6 or more a day, where intake was roughly halved.
+    locator: Abstract; Results, Table 2
+    population: Adults, mostly men
+    grade: null
+  - claim: A standard drink was defined as 12 g of pure alcohol.
+    locator: Methods; Table 2 footnote
+    population: null
+    grade: null
+limitations: Small number of women, short trials, high risk of bias for masking and allocation concealment, substantial heterogeneity (authors' own list).
+reviewer_read: false
+notes: Cited by the Hypertension Canada 2025 guideline (ref 57) for its alcohol dose-response statement.

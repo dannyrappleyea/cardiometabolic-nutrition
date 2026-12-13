@@ -1,0 +1,66 @@
+id: nasem-dri-energy-2023
+title: Dietary Reference Intakes for Energy
+authors: []
+organization: National Academies of Sciences, Engineering, and Medicine
+year: 2023
+publication: National Academies Press, Washington DC, 2023
+type: guideline
+tier: "1"
+jurisdiction: us-professional
+authority: nasem
+domains: [general-nutrition, weight]
+edition: 2023 (replaces the energy chapters of the 2005 macronutrient DRI report)
+edition_check:
+  date: 2026-12-13
+  searched: Web search for the NASEM DRI for Energy report (NAP OpenBook 26818, NCBI Bookshelf NBK591031); no newer energy DRI review surfaced
+  result: current
+  newer: null
+  evidence_url: https://nap.nationalacademies.org/read/26818
+  listed_latest: "2023 edition"
+population_limits:
+  - "Reference population is the general US and Canadian population, now explicitly including people with overweight, obesity and chronic disease (p. 2)"
+  - "EER equations predict needs for weight-stable people; they are not weight-loss prescriptions"
+  - "Research gap noted for BMI 50 or higher"
+identifiers:
+  doi: 10.17226/26818
+  pmid: null
+  url: https://www.nationalacademies.org/read/26818/chapter/2
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: Requested by the Joint US and Canadian Federal DRI Working Group (federal sponsors); individual committee disclosures not read
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: section
+  sections_read: "OpenBook Summary (pp. 1-18, incl. Tables S-1 and S-3) and Chapter 1 Introduction (pp. 19-30); equations chapter and appendices not read. NCBI Bookshelf copy blocked by a bot check"
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: The Estimated Energy Requirement (EER) is the average daily energy intake predicted to keep an adult in energy balance for their age, sex, height, weight and physical activity level; it is the only DRI for energy, and intakes above or below it lead to weight gain or loss rather than deficiency or toxicity.
+    locator: Summary p. 1; Chapter 1 Table 1-1 (pp. 22-23)
+    population: null
+    grade: null
+  - claim: Equations are based on doubly labeled water measurements of total energy expenditure (an expanded database of about 6,600 measurements from 23 countries).
+    locator: Chapter 1 pp. 24-25
+    population: null
+    grade: null
+  - claim: Adult EERs use separate equations for men and women in four activity categories (inactive, low active, active, very active), each with a negative age term (10.83 kcal/day per year of age for men, 7.01 for women) and positive height and weight terms; choosing the right activity category is described as critical.
+    locator: Summary Table S-3 (pp. 7-8); p. 12
+    population: Adults 19 and older
+    grade: null
+  - claim: Individual needs scatter widely around the prediction - the underlying expenditure equations have a root-mean-square error of about 339 kcal/day for men and 246 for women - so an EER is a starting estimate for a person, not an exact requirement.
+    locator: Summary p. 5 and notes to Table S-1; pp. 13-14
+    population: Adults 19 and older
+    grade: null
+  - claim: Maintenance of body weight is the practical indicator of whether energy intake is adequate; self-reported intake is not accurate enough to judge adequacy, and a non-growing person who is losing weight is by definition eating below requirement.
+    locator: Summary p. 14
+    population: null
+    grade: null
+  - claim: The report calls BMI an insensitive measure of body fat, though it uses it to classify weight status.
+    locator: Chapter 1 pp. 21-22
+    population: null
+    grade: null
+limitations: Read the Summary and introduction only; activity-category PAL ranges and worked tables by age and sex were not seen.
+reviewer_read: false
+notes: Worked example in the Summary is a young woman, not the cohort; no age-by-sex calorie table was read.

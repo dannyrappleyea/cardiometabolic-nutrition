@@ -11,10 +11,13 @@ authority: fda
 domains: [lipids, medicines]
 edition: SUPPL-81 (revised 2024-04)
 edition_check:
-  date: 2026-11-24
-  searched: Drugs@FDA label files for NDA 020702 surfaced by web search (s060, s062/063, s079, s081); s081 (2024) is the latest found; DailyMed not opened
+  date: 2026-12-13
+  searched: Drugs@FDA label files for NDA 020702 surfaced by web search (s060, s062/063, s079, s081); 2026-12-13 repeat search plus the FDALabel SPL record for LIPITOR (Viatris, set ID a60cc18b-0631-4cf0-b021-9f52224ece65), which lists version 8 effective 2024-04-15 (stored copy dated 2026-10-17); Drugs@FDA overview and DailyMed not opened
   result: current
   newer: null
+  evidence_url: https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/a60cc18b-0631-4cf0-b021-9f52224ece65/spl-doc
+  listed_latest: SPL version 8, effective 2024-04-15
+label_role: rld
 population_limits:
   - "Reference listed drug label; generic atorvastatin labels follow it"
 identifiers:
@@ -23,13 +26,13 @@ identifiers:
   url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020702s081lbl.pdf
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Manufacturer label (regulator-approved)
 verified:
-  date: 2026-11-24
+  date: 2026-12-13
   method: fetched-full-text
   scope: full
-  sections_read: Highlights; §1, §2.1, §4, §5.1, §5.3, §7.1 Table 2, §8.1-8.2, §8.7, §12.3, §17, patient information
+  sections_read: Highlights; §1, §2.1, §4, §5.1, §5.3, §7.1 Table 2, §8.1-8.2, §8.7, §12.3, §17, patient information (2026-11-24); §2.1, §5.1, §5.3, §5.4 re-read 2026-12-13
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -53,6 +56,10 @@ findings:
     locator: §8.1-8.2
     population: Pregnancy, lactation
     grade: null
+  - claim: LDL-C can be assessed as early as 4 weeks after starting or titrating, and the dose adjusted; liver enzyme testing should be considered before starting and when clinically indicated, with prompt discontinuation for serious liver injury; no routine CK monitoring is set - the drug is stopped for markedly raised CK or diagnosed or suspected myopathy, and patients report unexplained muscle pain or weakness; statins have been linked to rises in HbA1c and fasting glucose, and lifestyle optimisation is advised.
+    locator: §2.1, §5.1, §5.3, §5.4
+    population: null
+    grade: null
 limitations: null
 reviewer_read: false
-notes: null
+notes: label_role set 2026-12-13 - this is the NDA 020702 holder's (Viatris) brand label from Drugs@FDA/FDALabel; RLD status inferred from the brand NDA, Orange Book not opened.

@@ -1,0 +1,46 @@
+id: esc-dyslipidaemia-update-cardiopractice-2025
+title: What is new in the 2025 Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias (ESC CardioPractice)
+authors: [Guasti L, Gaudio GV, Lupi A]
+organization: European Society of Cardiology, Council for Cardiology Practice
+year: 2025
+publication: ESC CardioPractice, 2025-12-02
+type: expert-explainer
+tier: "6"
+jurisdiction: eu
+authority: esc
+domains: [lipids]
+edition: null
+edition_check: null
+label_role: null
+population_limits: null
+identifiers:
+  doi: null
+  pmid: null
+  url: https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: Not stated
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: full
+  sections_read: Whole page
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: The focused update recommends SCORE2 (and SCORE2-OP from age 70) for 10-year fatal and non-fatal CVD risk, with primary-prevention bands low under 2%, moderate 2 to under 10%, high 10 to under 20% and very high 20% or more; risk modifiers (e.g. family history, obesity, inactivity, hs-CRP over 2 mg/L, Lp(a) over 50 mg/dL, coronary calcium) can move moderate-risk people up a category.
+    locator: Risk estimation section
+    population: Apparently healthy adults
+    grade: IIa B (risk modifiers)
+  - claim: LDL-C goals for each risk category are unchanged from 2019; Lp(a) should be measured at least once in adulthood, with over 50 mg/dL (105 nmol/L) considered clinically relevant.
+    locator: LDL-C targets; Lipoprotein(a) sections
+    population: null
+    grade: IIa B (Lp(a))
+  - claim: High-dose icosapent ethyl (2 g twice daily) should be considered with a statin in high or very-high-risk people with fasting triglycerides 135-499 mg/dL (1.5-5.6 mmol/L) despite statins; dietary supplements and vitamins are not indicated for LDL-C lowering or ASCVD risk reduction.
+    locator: Hypertriglyceridaemia; dietary supplements sections
+    population: null
+    grade: IIa B; III B
+limitations: ESC-published explainer, not the recommendation text.
+reviewer_read: false
+notes: null

@@ -1,0 +1,65 @@
+id: ada-standards-prevention-delay-diabetes-2026
+title: "3. Prevention or Delay of Diabetes and Associated Comorbidities: Standards of Care in Diabetes—2026"
+authors: []
+organization: American Diabetes Association Professional Practice Committee for Diabetes
+year: 2026
+publication: Diabetes Care 2026;49(Suppl 1):S50-S60 (published online 2025-12-08)
+type: guideline
+tier: "1"
+jurisdiction: us-professional
+authority: ada
+domains: [glycemia, weight, medicines]
+edition: Standards of Care in Diabetes—2026
+edition_check:
+  date: 2026-12-13
+  searched: Web searches for "Standards of Care in Diabetes—2027" and ADA newsroom (diabetes.org); only the 2026 edition surfaced; diabetesjournals.org refused fetches. The 2027 Standards normally appear in December, so currency on this date could not be established.
+  result: not-determined
+  newer: null
+  evidence_url: https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2026
+  listed_latest: null
+population_limits:
+  - "Adults with prediabetes or at high risk of type 2 diabetes (type 1 prevention content not relevant to this cohort)"
+  - "Metformin prevention recommendation targets specific high-risk subgroups (e.g. age 25-59 with BMI 35 or more, fasting glucose 110 or more, A1C 6.0% or more, prior gestational diabetes)"
+identifiers:
+  doi: 10.2337/dc26-S003
+  pmid: "41358891"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12690170
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: ADA Professional Practice Committee; disclosures published with the Standards (not read in this run)
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: partial
+  sections_read: "PMC copy, first 100k of 120k characters: recommendations 3.1-3.17, lifestyle behavior change (DPP, nutrition, activity), metformin, vascular disease prevention; references not read"
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: People with prediabetes should be monitored for progression to diabetes at least yearly, with frequency adjusted to individual risk.
+    locator: Rec 3.1
+    population: Adults with prediabetes
+    grade: E
+  - claim: Adults with overweight or obesity at high risk should be referred to an intensive lifestyle program aiming for 5-7% weight loss that is maintained and at least 150 minutes a week of moderate activity; the Diabetes Prevention Program targeted at least 7% loss at about 1-2 lb a week.
+    locator: Rec 3.3; The Diabetes Prevention Program
+    population: High-risk adults with overweight or obesity
+    grade: A
+  - claim: The DPP lifestyle program cut type 2 diabetes incidence by 58% over 3 years, with long-term reductions of 24-43% in follow-up studies (DPPOS to 21 years, Finnish DPS, Da Qing to 30 years); each kilogram lost was associated with 16% lower risk of progression; meeting the activity goal alone cut incidence by 44%.
+    locator: Lifestyle Behavior Change for Type 2 Diabetes Prevention
+    population: Adults with impaired glucose tolerance (trial populations)
+    grade: null
+  - claim: Reaching normal glucose regulation even once during the DPP, or regressing to normal glucose tolerance in Da Qing, was associated with lower later diabetes, microvascular and cardiovascular risk (observational analyses).
+    locator: Person-Centered Care Goals text
+    population: null
+    grade: null
+  - claim: Metformin may be considered for prevention in higher-risk subgroups, and long-term users should have periodic vitamin B12 checks, especially with anemia or neuropathy.
+    locator: Recs 3.7, 3.10
+    population: Adults with prediabetes in listed subgroups; metformin users
+    grade: A (3.7); B (3.10)
+  - claim: Modifiable cardiovascular risk factors should be screened for and treated in prediabetes; statins should not be avoided or stopped because of a small rise in diabetes risk, but glucose should be monitored.
+    locator: Recs 3.11, 3.12
+    population: Adults with prediabetes
+    grade: B
+limitations: Effect sizes come from trial populations with impaired glucose tolerance; recommendation wording read through extracts.
+reviewer_read: false
+notes: Section 8 (Obesity and Weight Management, doi 10.2337/dc26-S008, PMID 41358882) could not be opened (diabetesjournals.org and PubMed refused fetches; no PMC copy surfaced); its 5-7% wording is known here only through the Summary of Revisions.

@@ -24,7 +24,7 @@ identifiers:
   url: https://www.nice.org.uk/guidance/PH38/chapter/Recommendations
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: NICE is a UK public body; committee interests published separately (not read)
 verified:
   date: 2026-11-24

@@ -11,10 +11,12 @@ authority: esc
 domains: [lipids, weight]
 edition: 2019, partly updated by the 2025 Focused Update (esc-eas-dyslipidaemias-focused-update-2025)
 edition_check:
-  date: 2026-11-24
-  searched: Web search for ESC/EAS dyslipidaemia guidelines; UCL Discovery record and ESC press release for the 2025 Focused Update
+  date: 2026-12-13
+  searched: Web search for ESC/EAS dyslipidaemia guidelines; UCL Discovery record and ESC press release for the 2025 Focused Update; ESC dyslipidaemia guideline page and ESC guideline publication schedule (2026-12-13; no new dyslipidaemia guideline scheduled)
   result: newer-recorded
   newer: esc-eas-dyslipidaemias-focused-update-2025
+  evidence_url: https://www.escardio.org/guidelines/clinical-practice-guidelines/guidelines-development/guidelines-publication-schedule/
+  listed_latest: 2025 Focused Update of the 2019 guideline; no full dyslipidaemia guideline scheduled through 2029
 population_limits:
   - "Plant sterol/stanol foods suggested only for specific groups (intermediate/low risk not eligible for drugs; not at goal on statins; FH); no CVD outcome trials"
   - "Alcohol allowance applies only when triglycerides are not elevated"
@@ -25,13 +27,13 @@ identifiers:
   url: https://scholarlypublications.universiteitleiden.nl/access/item%3A3505334/view
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Declarations of interest published by ESC as supplementary material; not read in this run
 verified:
-  date: 2026-11-24
+  date: 2026-12-13
   method: fetched-full-text
   scope: partial
-  sections_read: "Contents and §1-§5.2 (first 100k chars); §7 Lifestyle modification in full (Tables 8-9, §7.1-7.5.6), §8 drugs through §9.1.2 (chars 140k-240k of 565k). Publisher version (CC BY 4.0) from Leiden University repository."
+  sections_read: "Contents and §1-§5.2 (first 100k chars); §7 Lifestyle modification in full (Tables 8-9, §7.1-7.5.6), §8 drugs through §9.1.2 (chars 140k-240k of 565k). Publisher version (CC BY 4.0) from Leiden University repository. 2026-12-13: Oxford Academic HTML (120k chars served) read §5.4.1 to the start of §7 (lipid analyses, §5.5 recommendations, §6 treatment targets incl. Table 7 values); the Leiden PDF no longer served (redirect failed); UNIGE archive served only the corrigendum."
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -59,6 +61,26 @@ findings:
     locator: §7.1; §8.13 (p. 145); §4 risk categories
     population: null
     grade: null
-limitations: §6, §9.2 onward and §13 not read in this run.
+  - claim: Non-fasting sampling is acceptable for most lipid measures (triglycerides typically about 0.3 mmol/L or 27 mg/dL higher, generally not clinically important); calculated LDL-C needs caution in metabolic syndrome, diabetes or hypertriglyceridaemia, and apoB does not need fasting.
+    locator: §5.4.3; §5.4.1
+    population: null
+    grade: null
+  - claim: The Friedewald LDL-C calculation cannot be used when triglycerides exceed 4.5 mmol/L (400 mg/dL) and underestimates LDL-C from about 2 mmol/L (177 mg/dL) triglycerides and at very low LDL-C; non-HDL-C (total minus HDL cholesterol) and apoB capture all atherogenic particles, and both are advised in people with high triglycerides, diabetes, obesity or very low LDL-C.
+    locator: §5.4.2; §5.5 recommendations
+    population: null
+    grade: null
+  - claim: Lp(a) should be measured at least once in each adult's lifetime where available; levels of 180 mg/dL (430 nmol/L) or more carry a lifetime risk similar to heterozygous FH.
+    locator: §5.3.4; §5.5 recommendations
+    population: null
+    grade: null
+  - claim: LDL-C goals by risk - very high, 50% or more reduction and under 1.4 mmol/L (55 mg/dL); high, 50% or more reduction and under 1.8 mmol/L (70 mg/dL); moderate, under 2.6 mmol/L (100 mg/dL) should be considered; low, under 3.0 mmol/L (116 mg/dL) may be considered; secondary goals non-HDL-C under 2.2, 2.6 and 3.4 mmol/L (85, 100, 130 mg/dL) and apoB under 65, 80 and 100 mg/dL for very high, high and moderate risk; no triglyceride goal, but under 1.7 mmol/L (150 mg/dL) indicates lower risk.
+    locator: §6; Table 7 and LDL-C goal recommendations
+    population: null
+    grade: Classes in recommendation boxes not visible in the text read; non-HDL-C and apoB secondary goals described as moderately graded
+  - claim: A 2019 corrigendum changed one Table 3 and one CAC-imaging recommendation from "should" to "may" (class I to IIb) and corrected the monacolin K dose range in §7.5.2 to 2.5-10 mg.
+    locator: Corrigendum, Eur Heart J doi 10.1093/eurheartj/ehz826 (UNIGE archive record)
+    population: null
+    grade: null
+limitations: §6 recommendation-box classes, §9.2 onward and §13 (incl. monitoring of lipids and enzymes on therapy) not read; Table 4 risk-category rows were images in the publisher HTML.
 reviewer_read: false
 notes: An earlier fetch of an Oxford ORA copy turned out to be the February 2019 external review draft; it was not used.

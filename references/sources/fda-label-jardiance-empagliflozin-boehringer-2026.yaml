@@ -11,10 +11,13 @@ authority: fda
 domains: [glycemia, kidney, medicines]
 edition: SPL version 31 (effective 2026-01-30); Recent Major Change §5.3 dated 10/2025
 edition_check:
-  date: 2026-11-25
-  searched: DailyMed and FDALabel listings for Jardiance in search results (Boehringer set ID plus several repackager set IDs; Drugs@FDA files s012 2016 and s041 2023); Boehringer's own SPL opened
+  date: 2026-12-13
+  searched: (2026-11-25; FDALabel set ID and DailyMed Jardiance listings surfaced again 2026-12-13, Boehringer SPL re-opened, still version 31) DailyMed and FDALabel listings for Jardiance in search results (Boehringer set ID plus several repackager set IDs; Drugs@FDA files s012 2016 and s041 2023); Boehringer's own SPL opened
   result: current
   newer: null
+  evidence_url: https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/faf3dd6a-9cd0-39c2-0d2e-232cb3f67565/spl-doc
+  listed_latest: "SPL version 31, effective 2026-01-30 (as served on 2026-12-13 from a stored copy)"
+label_role: rld
 population_limits:
   - "Reference listed drug label (brand labeler). Glycemic indication for type 2 diabetes; also labeled for heart failure and CKD indications outside this cohort's core"
 identifiers:
@@ -23,13 +26,13 @@ identifiers:
   url: https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/faf3dd6a-9cd0-39c2-0d2e-232cb3f67565/spl-doc
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Manufacturer label (regulator-approved)
 verified:
-  date: 2026-11-25
+  date: 2026-12-13
   method: fetched-full-text
   scope: partial
-  sections_read: "First 100k of 318k characters: highlights, §1-§6 and the start of §7; §8-§17 (including §12.3 food effect and §17 counseling) not read"
+  sections_read: "First 100k of 318k characters: highlights, §1-§6 and the start of §7; §8-§17 (including §12.3 food effect and §17 counseling) not read; §1, §2.1, §5.2 and §6.1 laboratory abnormalities re-read 2026-12-13 for monitoring; §8.6 text truncated in that read"
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -43,6 +46,14 @@ findings:
     grade: null
   - claim: Can cause volume depletion and low blood pressure, more so with eGFR under 60, in older adults and with loop diuretics; urinary and genital infections are more common; urine glucose tests turn positive and should not be used for monitoring; hypoglycemia risk rises with insulin or secretagogues.
     locator: §5.2; §5.3; §7
+    population: null
+    grade: null
+  - claim: Kidney function is assessed before starting and as clinically indicated; use for glycemic control is not recommended below eGFR 30, where it is likely ineffective; volume status is assessed and depletion corrected before starting, and in people with eGFR under 60, older adults or those on loop diuretics, volume status and kidney function are checked before and monitored after starting.
+    locator: §1 Limitations of Use; §2.1; §5.2
+    population: null
+    grade: null
+  - claim: Creatinine rises and eGFR falls within weeks of starting and then stabilize; in the long-term outcomes trial eGFR fell by up to about 9 mL/min/1.73 m2 at week 4, reversing after stopping, consistent with a hemodynamic effect.
+    locator: §6.1 Laboratory Test Abnormalities
     population: null
     grade: null
 limitations: §12.3 (food effect) and §17 not read in this version; the repackager copy recorded earlier reported a modest, clinically unimportant high-fat meal effect.

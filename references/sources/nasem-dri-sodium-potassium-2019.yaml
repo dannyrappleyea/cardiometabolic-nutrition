@@ -11,8 +11,8 @@ authority: nasem
 domains: [blood-pressure, general-nutrition, kidney]
 edition: 2019 (replaces the 2005 sodium and potassium DRIs)
 edition_check:
-  date: 2026-11-24
-  searched: Web search for the NASEM sodium and potassium DRI report (NAP, PubMed 30844154, NASEM news); no newer DRI review found
+  date: 2026-12-13
+  searched: Web search for the NASEM sodium and potassium DRI report (NAP OpenBook 25353, PubMed 30844154, NASEM news) on 2026-11-24 and 2026-12-13; no newer DRI review found
   result: current
   newer: null
 population_limits:
@@ -24,13 +24,13 @@ identifiers:
   url: https://www.nationalacademies.org/news/2019/03/sodium-and-potassium-dietary-reference-intake-values-updated-in-new-report
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Sponsored by Health Canada, PHAC, NIH, CDC, USDA and FDA
 verified:
-  date: 2026-11-24
-  method: fetched-landing-page
-  scope: summary
-  sections_read: NASEM news release summarizing the report; report chapters not opened
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: section
+  sections_read: NASEM news release (2026-11-24); report Summary chapter, pp. 1-16 incl. Tables S-1, S-2 and Box S-3, on the National Academies OpenBook site (2026-12-13); Parts I-III chapters not opened
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -42,6 +42,18 @@ findings:
     locator: News release
     population: Healthy people
     grade: null
-limitations: Read through the issuing body's release only.
+  - claim: For adults 19 and older the sodium Adequate Intake is 1,500 mg a day for both sexes and intakes above the sodium Chronic Disease Risk Reduction Intake of 2,300 mg a day should be reduced; potassium Adequate Intakes are 3,400 mg a day for men and 2,600 mg for women; no EAR, RDA or UL was set for either nutrient.
+    locator: Summary, Table S-1 (p. 7), Table S-2 and Box S-3 (pp. 13-14)
+    population: Adults 19 and older
+    grade: null
+  - claim: The sodium AI rests on the lowest intakes tested in trials without signs of deficiency (with a balance study near neutral at about 1,525 mg); the CDRR is the lowest intake with sufficient evidence that reducing toward it lowers cardiovascular disease risk, hypertension incidence and blood pressure, with moderate-to-high strength of evidence. The potassium AI is the highest median intake in two national surveys of normotensive adults without cardiovascular disease, because evidence was too inconsistent to set a potassium CDRR.
+    locator: Summary pp. 5-12
+    population: null
+    grade: null
+  - claim: The sodium CDRR applies to adults with and without hypertension, with larger effects in hypertension; groups at higher risk, including older adults and non-Hispanic Black adults, may benefit most. Caution is advised with supplemental potassium for people with or at high risk of reduced kidney function.
+    locator: Summary pp. 8-9, 12-14
+    population: null
+    grade: null
+limitations: Read the news release and the report Summary only; the detailed evidence chapters were not opened.
 reviewer_read: false
 notes: Independent academy (not a federal agency) though sponsored by US and Canadian federal bodies; treat its independence carefully for METHODS §3.

@@ -1,0 +1,61 @@
+id: nice-type-2-diabetes-ng28-2026
+title: "Type 2 diabetes in adults: management (NICE guideline NG28)"
+authors: []
+organization: National Institute for Health and Care Excellence (NICE)
+year: 2026
+publication: nice.org.uk (published December 2015; last updated February 2026)
+type: guideline
+tier: "1"
+jurisdiction: uk
+authority: nice
+domains: [glycemia, medicines]
+edition: NG28, last updated February 2026 (medicines review; HbA1c target wording changed to "initial medication regimen")
+edition_check:
+  date: 2026-12-13
+  searched: NICE NG28 update-information chapter (lists February 2026 as latest update) and the NG28 overview page; web search for NG28 2026 updates
+  result: current
+  newer: null
+  evidence_url: https://www.nice.org.uk/guidance/ng28/chapter/Update-information
+  listed_latest: February 2026
+population_limits:
+  - "Adults 18 and older with type 2 diabetes; hypertension in diabetes is covered by NICE NG136 instead"
+  - "Recommendations dated 2015 with amendments in 2022 and 2026; NICE does not grade recommendations by letter"
+identifiers:
+  doi: null
+  pmid: null
+  url: https://www.nice.org.uk/guidance/NG28/chapter/blood-glucose-management
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: NICE is a UK public body; committee declarations of interest published separately (not read)
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: section
+  sections_read: "Blood glucose management chapter (recs 1.5-1.7: HbA1c measurement and targets, capillary self-monitoring, CGM); Update information chapter; overview page"
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: HbA1c is measured every 3-6 months, tailored to the person, until it is stable on unchanging treatment, then every 6 months; methods should be IFCC-calibrated.
+    locator: Recs 1.5.1-1.5.2 [2015]
+    population: Adults with type 2 diabetes
+    grade: null
+  - claim: When HbA1c is invalid because of disturbed red cell turnover or abnormal haemoglobin, glucose trends are estimated with quality-controlled plasma glucose profiles, total glycated haemoglobin or fructosamine; unexplained discrepancies go to specialist advice.
+    locator: Recs 1.5.3-1.5.4 [2015]
+    population: null
+    grade: null
+  - claim: Targets are agreed individually; with diet and healthy living alone or an initial regimen not linked to hypoglycaemia the aim is 48 mmol/mol (6.5%), and with medicines linked to hypoglycaemia 53 mmol/mol (7.0%); at 58 mmol/mol (7.5%) or more on the initial regimen, advice and adherence are reinforced, the aim becomes 53 mmol/mol and medicines are intensified.
+    locator: Recs 1.5.5, 1.5.7, 1.5.8 [2015, amended 2026]
+    population: Adults with type 2 diabetes
+    grade: null
+  - claim: Targets may be relaxed case by case, especially for older or frailer people or those with reduced life expectancy, high hypoglycaemia risk or significant comorbidity; an HbA1c below target without hypoglycaemia should be maintained, though a low value can reflect declining kidney function or sudden weight loss.
+    locator: Recs 1.5.9-1.5.10
+    population: Adults with type 2 diabetes
+    grade: null
+  - claim: Capillary self-monitoring is not routinely offered unless the person uses insulin, has had hypoglycaemia, takes oral medicines that raise hypoglycaemia risk while driving or operating machinery, or is pregnant or planning pregnancy; short-term monitoring is considered when starting corticosteroids or to confirm suspected hypoglycaemia.
+    locator: Recs 1.6.2-1.6.3 [2015, amended 2022]
+    population: Adults with type 2 diabetes
+    grade: null
+limitations: Only the blood-glucose chapter and update history were read; medicines, diet and complication chapters not opened.
+reviewer_read: false
+notes: Its HbA1c goals differ from ADA's in framing - NICE 6.5% when no hypoglycaemia-causing drug is used vs ADA <7% for many adults with <6.5% optional. NICE measurement interval (3-6 months, then 6-monthly) is close to ADA's (quarterly if not at goal, at least twice a year).

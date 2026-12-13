@@ -27,7 +27,7 @@ identifiers:
   url: https://www.nice.org.uk/guidance/NG246
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: NICE is a UK public body; committee declarations of interest are published separately (not read)
 verified:
   date: 2026-11-24

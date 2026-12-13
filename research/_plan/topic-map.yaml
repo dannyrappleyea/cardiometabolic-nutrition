@@ -26,7 +26,7 @@ topics:
     kind: targets
     priority: 1
     safety: false
-    status: approved
+    status: in-progress
     questions:
       - Which blood pressure, A1C, LDL-C, non-HDL-C, triglyceride and body-size categories and goals do current US and non-US guidelines set for this cohort, and where do they differ?
       - How do the newer US risk tools (PREVENT) and European tools (SCORE2) change which goal applies to a person in primary prevention?

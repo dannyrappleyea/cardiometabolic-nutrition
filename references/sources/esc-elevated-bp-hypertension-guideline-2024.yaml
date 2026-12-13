@@ -25,13 +25,13 @@ identifiers:
   url: https://repisalud.isciii.es/bitstreams/4fe1933e-3844-454d-9cef-4a64b5debafe/download
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Declarations of interest are published by ESC as a supplementary document; not read in this run
 verified:
-  date: 2026-11-25
+  date: 2026-12-13
   method: fetched-full-text
   scope: partial
-  sections_read: "Contents; §2 Introduction; §7.5 onward through §8.7.1 (incl. §8.2 lifestyle, Recommendation Table 15, §8.4 categories, Tables 17-18 targets); §8.5.3-§9.13 (special groups incl. CKD, resistant hypertension); §10 acute BP lowering; §14 what-to-do messages; re-read 2026-11-25: §7.5-§7.6 and Table 11 (chars 100k-200k), §8.3.4, §9.13.1-§9.13.3 and §10.1.1 (chars 200k-400k). Not read: §3-§6 body, §7.1-7.4, §11-13 and appendix. Publisher PDF read from an institutional repository copy (first 460k of 720k characters, in parts)."
+  sections_read: 'Contents; §2 Introduction; §7.5 onward through §8.7.1 (incl. §8.2 lifestyle, Recommendation Table 15, §8.4 categories, Tables 17-18 targets); §8.5.3-§9.13 (special groups incl. CKD, resistant hypertension); §10 acute BP lowering; §14 what-to-do messages; re-read 2026-11-25: §7.5-§7.6 and Table 11 (chars 100k-200k), §8.3.4, §9.13.1-§9.13.3 and §10.1.1 (chars 200k-400k). Read 2026-12-13: new/revised recommendation tables (pp. 3919-3927), §3-§4 headings, §5.1-§5.3.2 measurement incl. Table 5 and Figures 3-5 (chars 40k-120k). On 2026-12-13 the fetch tool served only the first 120k characters of the copy, so §8.1 (treatment initiation) could not be re-read. Not read: §6, §7.1-7.4, §11-13 body and appendix. Publisher PDF read from an institutional repository copy.'
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -63,6 +63,42 @@ findings:
     locator: Recommendation Table 18 (p. 3966)
     population: Treated adults
     grade: I/A
-limitations: Body of §3-6 and supplementary evidence tables not read. Repository copy carries the ESC "personal and educational use" notice.
+  - claim: Out-of-office thresholds equivalent to an office reading of 140/90 mmHg are home 135/85, daytime ambulatory 135/85, 24-hour ambulatory 130/80 and night-time ambulatory 120/70; the elevated-BP band starts at 120/70 for office, home and daytime ambulatory readings (115/65 for 24-hour, 110/60 for night-time).
+    locator: §5.2.4, Table 5 (p. 3933)
+    population: Adults
+    grade: null
+  - claim: 'Home monitoring protocol: validated upper-arm device, same preparation as in clinic, two readings 1-2 minutes apart per session, morning and evening at the same times for at least 3 and up to 7 days (morning readings before breakfast and medication), all readings averaged and shared with the clinician.'
+    locator: §5.2.3 and Figure 4 (pp. 3931-3932)
+    population: null
+    grade: null
+  - claim: 'Office technique: 5 minutes seated rest with back and arm supported, no exercise, caffeine or tobacco for 30 minutes before, correctly sized cuff at heart level, three readings 1-2 minutes apart averaging the last two, both arms at the first visit; routine non-standardised office readings may run 5-10 mmHg higher than standardised ones.'
+    locator: §5.2.2 and Figure 3 (pp. 3930-3931); Table 5 footnote
+    population: null
+    grade: null
+  - claim: Ambulatory monitoring takes readings every 15-30 minutes by day and every 30-60 minutes at night and needs at least 70% usable readings.
+    locator: §5.2.4, Figure 5 (p. 3933)
+    population: null
+    grade: null
+  - claim: White-coat hypertension is office BP of 140/90 or more with home or daytime ambulatory BP below 135/85 (24-hour below 130/80); masked hypertension is the reverse and is described as more common in men, smokers, heavy drinkers and people with diabetes or obesity.
+    locator: §5.1 definitions (p. 3930); §5.2.5 (p. 3934)
+    population: null
+    grade: null
+  - claim: Out-of-office measurement (ambulatory and/or home) is recommended to confirm hypertension and to check elevated BP of 120-139/70-89 when treatment is being considered at increased CVD risk; repeat office readings on more than one visit are the fallback when out-of-office measurement is not feasible.
+    locator: Recommendations for §7 in the new-recommendations table (p. 3920, page inferred from running footers); §5.3.2 (p. 3934)
+    population: Adults
+    grade: I/B
+  - claim: Self-monitored home BP is recommended to achieve better BP control.
+    locator: Recommendations for §11 in the new-recommendations table (p. 3922-3923, page inferred)
+    population: Adults with hypertension
+    grade: I/B
+  - claim: Validation standards and methods still need to be developed for cuffless and other novel BP devices, and only a small share of marketed cuff devices have been adequately validated.
+    locator: §5.2.1 (p. 3930)
+    population: null
+    grade: null
+  - claim: 'Recheck intervals: opportunistic BP screening at least every 3 years under age 40 and at least yearly from 40 (IIa/C); for elevated BP not yet meeting treatment thresholds, repeat BP and risk assessment within 1 year (IIa/C); once BP is controlled, at least yearly follow-up of BP and other CVD risk factors (IIa/C); a screening reading of 160-179/100-109 should be confirmed within about a month, and 180/110 or more prompts exclusion of an emergency and confirmation preferably within a week.'
+    locator: Recommendations for §7 and §8 in the new-recommendations table (pp. 3920-3921, pages inferred); §5.3.1-§5.3.2 (p. 3934)
+    population: Adults
+    grade: IIa/C (intervals)
+limitations: §6, §7.1-7.4 and §11-13 bodies and supplementary evidence tables not read; page numbers for the recommendation tables and §5 were inferred from running footers in the text extraction. Repository copy carries the ESC "personal and educational use" notice.
 reviewer_read: false
 notes: Publisher pages (escardio.org, academic.oup.com) did not serve the guideline text in this session; the copy read is the publisher PDF deposited in a Spanish public research institute repository.

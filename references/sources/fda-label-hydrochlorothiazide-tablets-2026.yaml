@@ -15,6 +15,8 @@ edition_check:
   searched: FDALabel and drugs.com listings for hydrochlorothiazide tablets in web search; no brand reference listed drug label surfaced
   result: current
   newer: null
+  evidence_url: https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/f1f99065-04d2-48ac-b25d-9595237c869c/spl-doc
+label_role: repackager
 population_limits:
   - "Repackager copy of a generic (ANDA) label; the reference listed drug label was not identified (METHODS §5 prefers the RLD label)"
 identifiers:
@@ -23,13 +25,13 @@ identifiers:
   url: https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/f1f99065-04d2-48ac-b25d-9595237c869c/spl-doc
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Generic label (regulator-approved)
 verified:
-  date: 2026-11-24
+  date: 2026-12-13
   method: fetched-full-text
   scope: full
-  sections_read: Warnings, Precautions (general, information for patients, laboratory tests, drug interactions), Adverse Reactions, Dosage
+  sections_read: Warnings, Precautions (general, information for patients, laboratory tests, drug interactions), Adverse Reactions, Dosage; re-read 2026-12-13 for Precautions - General and Laboratory Tests
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -39,6 +41,10 @@ findings:
     grade: null
   - claim: Alcohol may worsen orthostatic (standing) low blood pressure; diuretics raise lithium toxicity risk; patients should protect skin from the sun because of a non-melanoma skin cancer association.
     locator: Drug Interactions; Information for Patients
+    population: null
+    grade: null
+  - claim: Periodic serum electrolyte checks are advised at appropriate intervals (no fixed schedule); everyone on a diuretic should be watched for low sodium, low chloride and low potassium, with electrolytes especially important during heavy vomiting or IV fluids; people with diabetes may need their glucose-lowering treatment adjusted; the diuretic is held or stopped if kidney function progressively worsens.
+    locator: Precautions - General; Precautions - Laboratory Tests; Warnings
     population: null
     grade: null
 limitations: Not the reference listed drug label; replace with the RLD label in topic research.
