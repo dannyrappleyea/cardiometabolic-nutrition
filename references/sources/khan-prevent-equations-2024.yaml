@@ -1,0 +1,47 @@
+id: khan-prevent-equations-2024
+title: Development and Validation of the American Heart Association's PREVENT Equations
+authors: [Khan SS, Matsushita K, Sang Y, Ballew SH, Grams ME, Surapaneni A, Blaha MJ, Carson AP, Chang AR, Virani SS]
+organization: Chronic Kidney Disease Prognosis Consortium; AHA Cardiovascular-Kidney-Metabolic Science Advisory Group
+year: 2024
+publication: Circulation 2024;149(6):430-449 (online 2023-12-18)
+type: cohort
+tier: "4"
+jurisdiction: us-professional
+authority: null
+domains: [lipids, blood-pressure, glycemia, kidney]
+edition: null
+edition_check: null
+label_role: null
+population_limits:
+  - "US adults 30-79 without known CVD"
+identifiers:
+  doi: 10.1161/CIRCULATIONAHA.123.067626
+  pmid: null
+  url: https://pure.johnshopkins.edu/en/publications/development-and-validation-of-the-american-heart-associations-pre/
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: Not read (abstract only)
+verified:
+  date: 2026-12-13
+  method: fetched-abstract
+  scope: abstract
+  sections_read: Abstract via Johns Hopkins research portal; citation and DOI via Aga Khan University eCommons record. Full text (ahajournals.org) not opened.
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: PREVENT comprises sex-specific, race-free equations for absolute CVD risk in US adults 30-79 without CVD, derived in 25 datasets (about 3.3 million people) and externally validated in 21 datasets (about 3.3 million); total CVD is ASCVD plus heart failure, with separate ASCVD and heart-failure models.
+    locator: Abstract
+    population: US adults 30-79 without CVD
+    grade: null
+  - claim: Base predictors are smoking, systolic blood pressure, cholesterol, antihypertensive or statin use, diabetes and eGFR, modelled with competing non-CVD death; urine albumin-to-creatinine ratio, HbA1c and a social deprivation index are optional add-ons that improved discrimination only slightly (C-statistic gain about 0.005).
+    locator: Abstract
+    population: null
+    grade: null
+  - claim: Median external-validation C-statistic for total CVD was about 0.79 in women and 0.76 in men, with calibration slopes near 1.
+    locator: Abstract
+    population: null
+    grade: null
+limitations: Abstract only; the 10-year and 30-year horizons and any risk categories are not stated in the abstract (they are reported by the AHA statement news release and guideline summaries).
+reviewer_read: false
+notes: Risk-model development study; tier 4 used as the closest schema type (cohort-derived prediction model).

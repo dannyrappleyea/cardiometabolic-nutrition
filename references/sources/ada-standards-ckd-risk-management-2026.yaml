@@ -1,0 +1,73 @@
+id: ada-standards-ckd-risk-management-2026
+title: "11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026"
+authors: []
+organization: American Diabetes Association Professional Practice Committee for Diabetes
+year: 2026
+publication: Diabetes Care 2026;49(Suppl 1):S246-S260 (published online 2025-12-08)
+type: guideline
+tier: "1"
+jurisdiction: us-professional
+authority: ada
+domains: [kidney, glycemia, blood-pressure, medicines]
+edition: Standards of Care in Diabetes—2026
+edition_check:
+  date: 2026-12-13
+  searched: Web searches for "Standards of Care in Diabetes—2027" and ADA newsroom (diabetes.org); only the 2026 edition surfaced; diabetesjournals.org refused fetches. The 2027 Standards normally appear in December, so currency on this date could not be established.
+  result: not-determined
+  newer: null
+  evidence_url: https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2026
+  listed_latest: null
+population_limits:
+  - "People with diabetes (type 1 from 5 years' duration; all type 2) for screening; monitoring and drug recommendations apply to people with CKD"
+  - "Metformin eGFR thresholds are restated from FDA labeling"
+identifiers:
+  doi: 10.2337/dc26-S011
+  pmid: "41358881"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12690176
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: ADA Professional Practice Committee; disclosures published with the Standards (not read in this run)
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: partial
+  sections_read: "PMC copy, first 100k of 120k characters: recommendations 11.1-11.11, screening, albuminuria confirmation, Figure 11.1 and Tables 11.1-11.2 captions, nutrition, BP, RAS blockade, SGLT2 inhibitors, MRAs, metformin and eGFR; references not read"
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: Kidney function should be checked with a random urine albumin-to-creatinine ratio (UACR) and eGFR at least once a year in everyone with type 2 diabetes, whatever their treatment; once CKD is present, UACR and eGFR are monitored 1-4 times a year depending on stage.
+    locator: Recs 11.1a, 11.1b
+    population: Adults with type 2 diabetes; adults with diabetes and CKD
+    grade: B
+  - claim: A heat-map figure gives monitoring frequency by eGFR and albuminuria category - once a year with no CKD (screening) or low-risk CKD, rising to four or more times a year (every 1-3 months) in the highest-risk categories; complication labs are generally checked every 6-12 months in G3, 3-5 months in G4 and 1-3 months in G5.
+    locator: Figure 11.1 caption; Table 11.2 caption
+    population: Adults with diabetes and CKD
+    grade: null
+  - claim: Raised albuminuria should be confirmed - two of three UACR samples over 3-6 months should be abnormal - because UACR varies more than 20% between samples and is raised transiently by exercise in the previous 24 hours, infection, fever, heart failure, marked hyperglycemia, menstruation and marked hypertension.
+    locator: Screening and diagnosis text
+    population: null
+    grade: null
+  - claim: With ACE inhibitors, ARBs or mineralocorticoid receptor antagonists, eGFR and serum potassium are monitored at initiation and periodically; with diuretics, potassium is checked at routine visits and 7-14 days after starting or changing the dose; RAS blockade continues through creatinine rises of up to 30% without volume depletion; potassium is checked one month after starting finerenone.
+    locator: Recs 11.6b, 11.6d, 11.8
+    population: Adults with diabetes and CKD
+    grade: B (11.6b); A (11.6d, 11.8)
+  - claim: Restating FDA labeling, metformin is contraindicated below eGFR 30, should not be started below 45, needs benefit-risk review when eGFR falls below 45, is paused around iodinated contrast at eGFR 30-60, and eGFR should be monitored while taking it.
+    locator: Metformin and eGFR text
+    population: null
+    grade: null
+  - claim: SGLT2 inhibitors with proven kidney benefit are recommended in type 2 diabetes with CKD from eGFR 20 and continued until dialysis or transplant; early creatinine rises are hemodynamic and are not a reason to stop; glucose lowering is reduced below eGFR 45 while kidney and heart benefits persist.
+    locator: Recs 11.7a, 11.11a; SGLT2 inhibitor text
+    population: Adults with type 2 diabetes and CKD
+    grade: A (11.7a); B (11.11a)
+  - claim: In CKD G3 or worse, protein intake should be 0.8 g/kg/day as for the general population (1.0-1.2 on dialysis); sodium under 2,300 mg a day may help BP and cardiovascular risk, and potassium intake may need individualizing at lower eGFR.
+    locator: Rec 11.3; nutrition text
+    population: Adults with diabetes and CKD
+    grade: A (protein); B (dialysis protein)
+  - claim: The on-treatment BP goal in CKD is below 130/80 mmHg if safely attainable, with a systolic goal below 120 and less BP variability encouraged.
+    locator: Rec 11.5
+    population: Adults with diabetes and CKD
+    grade: A
+limitations: Recommendation wording read through quoted extracts; the numeric cells of Figure 11.1 were described from its caption rather than read cell by cell.
+reviewer_read: false
+notes: Monitoring-frequency heat map follows KDIGO categories.

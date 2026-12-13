@@ -7,6 +7,7 @@ height_cm: unknown
 weight_kg: unknown
 waist_cm: unknown
 activity_level: unknown
+bmi_threshold_group: unknown   # standard | lower (NICE NG246 lower BMI cut-offs) | unknown
 bp_category: unknown
 glycemia_category: unknown
 a1c_band: unknown
@@ -18,6 +19,7 @@ egfr_category: unknown
 uacr_category: unknown
 other_labs: []
 cvd_history: unknown
+cv_risk_estimate: unknown      # tool and 10-year result your clinician gave, e.g. PREVENT-ASCVD 6%
 other_conditions: []
 medications: []        # - {generic_name: ..., class: ..., status: started|titrating|stable|stopped}
 allergies_intolerances: []

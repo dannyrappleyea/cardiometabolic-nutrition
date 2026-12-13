@@ -24,13 +24,13 @@ identifiers:
   url: https://www.cmaj.ca/content/197/20/E549
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Funded by Hypertension Canada (revenue mainly from device endorsement, investments and certification); no pharmaceutical funding or sponsorship. Several authors disclose industry payments; two members with pharmaceutical ties did not vote on drug topics.
 verified:
-  date: 2026-11-25
+  date: 2026-12-13
   method: fetched-full-text
   scope: full
-  sections_read: Full article as served by cmaj.ca (diagnosis, targets, health behaviours, drug treatment, algorithm, competing interests and funding)
+  sections_read: Full article as served by cmaj.ca (diagnosis, targets, health behaviours, drug treatment, algorithm, competing interests and funding); re-read 2026-12-13 for measurement, white-coat/masked hypertension, reassessment intervals, laboratory monitoring, effect estimates and the reference list
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -50,6 +50,26 @@ findings:
     locator: Algorithm
     population: null
     grade: null
-limitations: The guideline does not discuss potassium-enriched salt substitutes directly.
+  - claim: Office BP should be measured with a validated automated oscillometric device using a standardised method (preparation, positioning, equipment, several averaged readings); most recent trials used 5 minutes seated rest and 3 readings 1 minute apart; non-standardised office readings average 5-10 mmHg higher.
+    locator: Diagnosis, Recommendation 1
+    population: Adults in primary care
+    grade: Strong, moderate certainty
+  - claim: Out-of-office measurement (ambulatory or home) is recommended to confirm hypertension and detect white-coat (about 15-30% of people with raised office BP) and masked (about 10-15%) hypertension; the standard home protocol is duplicate readings twice daily for a week; repeat standardised office readings at a separate visit are the fallback. No separate home or ambulatory numeric threshold is given; the 130/80 definition applies to validated, optimal-condition measurement.
+    locator: Diagnosis section; algorithm
+    population: Adults in primary care
+    grade: Strong, moderate certainty
+  - claim: For systolic 130-139 without high cardiovascular risk, lifestyle change is emphasised with BP reassessment within 3-6 months, then every 6-12 months if it stays at 130-139; people without hypertension have yearly or opportunistic checks. No interval is given for follow-up after starting or changing drugs.
+    locator: Treatment thresholds; algorithm
+    population: Adults in primary care
+    grade: null
+  - claim: Potassium should be monitored in people with CKD or taking ACE inhibitors, ARBs or mineralocorticoid receptor antagonists; with spironolactone, potassium is checked 2-4 weeks after starting and after dose changes; chlorthalidone carried more hypokalaemia than hydrochlorothiazide (6.0% vs 4.4%) in the trial cited.
+    locator: Health behaviours (potassium); drug treatment (resistant hypertension; diuretics)
+    population: null
+    grade: null
+  - claim: 'Healthy lifestyle change is recommended for all adults with hypertension. Effect estimates cited: weight-reducing diets in people with hypertension and obesity lower BP by about 4.5/3.2 mmHg (Cochrane review); aerobic exercise about 6.9/4.9 mmHg in people with hypertension; cutting alcohol has no measurable effect at 2 or fewer drinks a day but lowers systolic BP by about 1.2, 3.0 and 5.5 mmHg from 3, 4-5 and 6+ drinks a day; sodium has a near-linear dose-response (no mmHg figure given).'
+    locator: Health behaviours section (refs 45, 53, 55, 57)
+    population: Adults with hypertension
+    grade: Strong, high certainty (overall lifestyle recommendation; components not graded separately)
+limitations: The guideline does not discuss potassium-enriched salt substitutes directly, does not mention cuffless devices, and leaves baseline laboratory tests to Supplementary Table 1 (not read).
 reviewer_read: false
 notes: Missed by the first pass of this run (no Canadian condition guideline was attempted); opened after the independent evaluation of PR #5.

@@ -1,0 +1,55 @@
+id: nordestgaard-nonfasting-lipids-consensus-2016
+title: "Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points - a joint consensus statement from the European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine"
+authors: [Nordestgaard BG, Langsted A, Mora S]
+organization: European Atherosclerosis Society (EAS) and European Federation of Clinical Chemistry and Laboratory Medicine (EFLM)
+year: 2016
+publication: European Heart Journal 2016;37(25):1944-1958
+type: scientific-statement
+tier: "2"
+jurisdiction: international
+authority: null
+domains: [lipids]
+edition: null
+edition_check: null
+label_role: null
+population_limits:
+  - "Laboratory and clinical consensus for adults; fasting still advised in listed situations (very high triglycerides, lipid-clinic hypertriglyceridaemia, recovery from pancreatitis, starting drugs that raise triglycerides)"
+identifiers:
+  doi: 10.1093/eurheartj/ehw152
+  pmid: "27122601"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4929379
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: Unrestricted educational grants to EAS and EFLM from Merck, Roche Diagnostics and Denka Seiken (stated to have no role in content); many panel members disclose industry honoraria or research funding.
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: partial
+  sections_read: PMC copy, characters 0-100k of 119k (abstract, full main text, Tables 1-8, figure captions); reference list after about ref 28 and end matter not read.
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: Non-fasting samples should be used routinely for the lipid profile; after habitual meals triglycerides rise by about 0.3 mmol/L (26 mg/dL) at most, total and LDL cholesterol fall by about 0.2 mmol/L (8 mg/dL), and HDL-C, apoB and Lp(a) are essentially unchanged.
+    locator: Abstract; Table 1; section on influence of food intake, Table 3, Figure 5
+    population: null
+    grade: null
+  - claim: A fasting sample should be considered when non-fasting triglycerides exceed 5 mmol/L (440 mg/dL), and in a few other situations such as known hypertriglyceridaemia followed in a lipid clinic or recovery from hypertriglyceridaemic pancreatitis.
+    locator: Abstract; Table 1; Table 4
+    population: null
+    grade: null
+  - claim: Suggested laboratory flags for abnormal non-fasting values are triglycerides 2 mmol/L (175 mg/dL) or more, total cholesterol 5 mmol/L or more, LDL-C 3 mmol/L (115 mg/dL) or more, HDL-C 1 mmol/L (40 mg/dL) or less, non-HDL-C 3.9 mmol/L (150 mg/dL) or more, apoB 100 mg/dL or more and Lp(a) 50 mg/dL or more; for fasting samples the triglyceride flag is 1.7 mmol/L (150 mg/dL).
+    locator: Table 5; section on laboratory reporting
+    population: null
+    grade: null
+  - claim: Triglycerides above 10 mmol/L (880 mg/dL) are flagged as potentially life-threatening because of pancreatitis risk and need separate referral; LDL-C above 5 mmol/L (190 mg/dL) suggests heterozygous FH.
+    locator: Table 8; section on life-threatening concentrations
+    population: null
+    grade: null
+  - claim: LDL-C is calculated by the Friedewald equation when triglycerides are below 4.5 mmol/L (400 mg/dL) and measured directly above that; calculated and direct LDL-C agree similarly in fasting and non-fasting samples.
+    locator: Section on constituents of the lipid profile; Figure 2
+    population: null
+    grade: null
+limitations: The non-HDL-C flag appears as 150 mg/dL in the abstract and Table 5 but 155 mg/dL in one passage of the text. Consensus statement, not a graded guideline.
+reviewer_read: false
+notes: Authority not in references/authorities.yaml (EAS/EFLM); authority left null and flagged to the lead researcher.

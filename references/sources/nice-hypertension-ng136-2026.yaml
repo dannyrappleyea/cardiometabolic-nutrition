@@ -24,13 +24,13 @@ identifiers:
   url: https://www.nice.org.uk/guidance/NG136/chapter/Recommendations
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Not stated on the pages read (NICE is a UK public body)
 verified:
-  date: 2026-11-25
+  date: 2026-12-13
   method: fetched-full-text
   scope: section
-  sections_read: Recommendations chapter (whole, as served) and Update information chapter
+  sections_read: Recommendations chapter (whole, as served; re-read 2026-12-13 for measurement, diagnosis, monitoring, treatment thresholds, follow-up and step 4) and Update information chapter
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -50,6 +50,34 @@ findings:
     locator: Recommendations, treatment targets
     population: null
     grade: null
-limitations: Recommendation numbers were not all visible in the fetched text; locators use section names.
+  - claim: 'Home monitoring for diagnosis: for each recording take two consecutive seated readings at least 1 minute apart, twice daily (ideally morning and evening) for at least 4 and ideally 7 days, discard the first day and average the rest; ambulatory monitoring uses at least 2 readings an hour during usual waking hours and the average of at least 14 readings.'
+    locator: Recommendations 1.2.6-1.2.7 (diagnosis)
+    population: Adults
+    grade: null
+  - claim: Stage 1 is clinic 140/90-159/99 with home or daytime ambulatory average 135/85-149/94; stage 2 is clinic 160/100 or more (below 180/120) with home or daytime ambulatory average 150/95 or more; out-of-office thresholds sit 5 mmHg below clinic thresholds.
+    locator: Recommendations, diagnosis section (1.2.8 and stage definitions)
+    population: Adults
+    grade: null
+  - claim: When home or ambulatory readings are used to monitor treatment, the targets are an average below 135/85 under age 80 and below 145/85 at 80 or over (5 mmHg below the clinic targets).
+    locator: Recommendations, treatment targets section
+    population: Adults, including type 2 diabetes
+    grade: null
+  - claim: 'Clinic technique: palpate the pulse first and measure manually if it is irregular; seated, arm supported, correct cuff; measure both arms and use the higher arm if the difference stays above 15 mmHg; if the first reading is 140/90 or more take a second (and a third if they differ substantially) and record the lower of the last two; check standing BP for postural hypotension (drop of 20 systolic or 10 diastolic).'
+    locator: Recommendations 1.1.x measuring BP (1.1.5-1.1.6 postural)
+    population: null
+    grade: null
+  - claim: Drug treatment should be discussed alongside lifestyle advice for adults under 80 with persistent stage 1 hypertension and target organ damage, renal disease, diabetes or 10-year CVD risk of 10% or more, and considered under 60 with risk below 10%; stage 2 is offered drug treatment alongside lifestyle advice; lifestyle advice is offered to everyone and repeated periodically.
+    locator: Recommendations, starting antihypertensive treatment
+    population: Adults; clinical judgement for frailty or multimorbidity
+    grade: null
+  - claim: 'Follow-up: people without hypertension have clinic BP rechecked at least every 5 years (more often if close to 140/90); adults with type 2 diabetes without diagnosed hypertension or renal disease have BP measured at least yearly; people with hypertension get an annual review of BP, lifestyle, symptoms and medicines; response to changes is monitored with clinic readings, with no fixed interval stated.'
+    locator: Recommendations, diagnosis and monitoring sections
+    population: null
+    grade: null
+  - claim: Baseline tests for everyone with hypertension include HbA1c, electrolytes, creatinine, eGFR and cholesterol; when spironolactone is added for resistant hypertension, sodium, potassium and renal function are checked within 1 month and repeated as needed. No electrolyte schedule for ACE inhibitors, ARBs or thiazide-like diuretics was found in the text read.
+    locator: Recommendations, assessing target organ damage; step 4 treatment
+    population: null
+    grade: null
+limitations: Recommendation numbers were not all visible in the fetched text; locators use section names where numbers were not shown.
 reviewer_read: false
 notes: Fills the UK hypertension gap listed in the first pass of this run.

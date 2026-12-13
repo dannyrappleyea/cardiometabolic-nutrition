@@ -1,0 +1,58 @@
+id: esc-cvd-prevention-guideline-2021
+title: 2021 ESC Guidelines on cardiovascular disease prevention in clinical practice
+authors: [Visseren FLJ, Mach F, Smulders YM]
+organization: European Society of Cardiology (with 12 medical societies)
+year: 2021
+publication: European Heart Journal 2021 (doi 10.1093/eurheartj/ehab484)
+type: guideline
+tier: "1"
+jurisdiction: eu
+authority: esc
+domains: [lipids, blood-pressure, glycemia, weight]
+edition: "2021 edition"
+edition_check:
+  date: 2026-12-13
+  searched: ESC guidelines publication schedule page; ESC dyslipidaemia guideline page (2026 guideline list); web search of escardio.org for a newer prevention guideline
+  result: current
+  newer: null
+  evidence_url: https://www.escardio.org/guidelines/clinical-practice-guidelines/guidelines-development/guidelines-publication-schedule/
+  listed_latest: 2021 edition; a new CVD prevention guideline is scheduled for 2028
+label_role: null
+population_limits:
+  - "SCORE2 applies to apparently healthy people under 70 and SCORE2-OP to 70 and over; neither applies to people with diabetes, ASCVD, CKD or FH, who are categorised separately"
+  - "LDL-C goals for apparently healthy high/very-high-risk people are class IIa; statins for primary prevention at 70 and over are class IIb"
+identifiers:
+  doi: 10.1093/eurheartj/ehab484
+  pmid: null
+  url: https://ricerca.univaq.it/bitstream/11697/169898/1/203%20-%20Eur%20Heart%20J%202021%20ESC%20Guidelines.pdf
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: Not read (ESC guidelines are ESC-funded; declarations are supplementary)
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: partial
+  sections_read: "University of L'Aquila repository copy of the published guideline: front matter, contents, preamble, §2 and §3 up to the start of §3.2.3.2 (printed pages 1-24, Tables 3-5, stepwise-approach text; Figure 2 and the SCORE2 charts are images and were not readable). Only the first 120k characters were served."
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: SCORE2 estimates 10-year fatal plus non-fatal CVD risk in apparently healthy people under 70, and SCORE2-OP does so from 70; risk thresholds are age-dependent - high risk is 2.5 to under 7.5% below 50, 5 to under 10% at 50-69 and 7.5 to under 15% at 70 and over, with very high risk at or above 7.5%, 10% and 15% respectively.
+    locator: §3.2.3; Tables 3-4 (pp. 16-18)
+    population: Apparently healthy adults without diabetes, ASCVD, CKD or FH
+    grade: Risk-factor treatment recommended at very high risk (I) and should be considered at high risk (IIa)
+  - claim: Diabetes is categorised separately - well-controlled, short-duration type 2 diabetes without target-organ damage or other risk factors is moderate risk; diabetes without ASCVD but with target-organ damage or other criteria is high risk; diabetes with ASCVD or severe target-organ damage (e.g. eGFR under 45) is very high risk; residual risk in type 2 diabetes may be estimated with ADVANCE or DIAL models.
+    locator: Table 5 (diabetes rows, p. 17-18; partly garbled in the extracted text)
+    population: Adults with type 2 diabetes
+    grade: null
+  - claim: Treatment follows a stepwise approach - prevention goals for everyone first, then intensification for high and very-high-risk people taking account of lifetime risk, risk modifiers, comorbidities, expected benefit and patient preference.
+    locator: §3.2.3.1; Figure 2 (p. 18-19)
+    population: null
+    grade: I (for high/very high risk, ASCVD and diabetes)
+  - claim: LDL-C goals - under 1.4 mmol/L (55 mg/dL) with at least 50% reduction for ASCVD (I) and very-high-risk type 2 diabetes (I), and for apparently healthy very-high-risk people under 70 (IIa); under 1.8 mmol/L (70 mg/dL) with at least 50% reduction for high-risk apparently healthy people under 70 (IIa) and high-risk type 2 diabetes over 40 (I).
+    locator: Lipid recommendations as reproduced in §3 recommendation tables
+    population: null
+    grade: I / IIa as stated
+limitations: The step 1 / step 2 interim LDL-C goals shown in Figure 2 were not readable (image). Sections on lifestyle, blood pressure and diabetes targets were not served. Levels of evidence were not visible in the extracted text.
+reviewer_read: false
+notes: The 2025 ESC/EAS dyslipidaemia focused update (per two secondary summaries) uses single SCORE2 risk bands (low under 2%, moderate 2 to under 10%, high 10 to under 20%, very high 20% or more) rather than the 2021 age-stratified bands; the full update text was not seen. A PMC editorial (Parums, Med Sci Monit 2021, PMC8555443) was opened first but reports goals loosely and was not used.

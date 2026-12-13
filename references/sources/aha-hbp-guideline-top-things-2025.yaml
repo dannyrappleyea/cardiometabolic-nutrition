@@ -1,0 +1,58 @@
+id: aha-hbp-guideline-top-things-2025
+title: "Top Things to Know: 2025 High Blood Pressure (BP) Guideline"
+authors: []
+organization: American Heart Association (professional.heart.org Science News)
+year: 2025
+publication: professional.heart.org, updated 2025-08-14
+type: expert-explainer
+tier: "6"
+jurisdiction: us-professional
+authority: aha-acc
+domains: [blood-pressure]
+edition: Page updated 2025-08-14 (summarises the 2025 AHA/ACC multisociety guideline)
+edition_check: null
+population_limits:
+  - "Non-pregnant adults; separate considerations noted for institutional care, limited life expectancy and pregnancy"
+identifiers:
+  doi: null
+  pmid: null
+  url: https://professional.heart.org/en/science-news/2025-high-blood-pressure-guideline%5Ctop-things-to-know
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: Not stated on page
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: full
+  sections_read: Whole page (ten points and citations)
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: The goal is below 130/80 mmHg for all adults, with extra considerations for people in institutional care, with limited life expectancy or who are pregnant.
+    locator: Point 1
+    population: Adults
+    grade: null
+  - claim: Categories are normal (under 120 and under 80), elevated (120-129 and under 80), stage 1 (130-139 or 80-89) and stage 2 (140 or more or 90 or more).
+    locator: Point 4
+    population: Non-pregnant adults
+    grade: null
+  - claim: Lifestyle change (healthy weight, DASH-style eating, less sodium, more potassium, moderate activity, stress management, less or no alcohol) is strongly recommended for all adults.
+    locator: Point 5
+    population: Adults
+    grade: null
+  - claim: Medication is started with lifestyle change for adults averaging 140/90 or more, and for adults averaging 130/80 or more who have CVD, prior stroke, diabetes or CKD or a 10-year PREVENT risk of 7.5% or more; adults at 130/80 or more with PREVENT risk below 7.5% start medication if BP stays at or above 130/80 after an initial 3-6 month lifestyle trial.
+    locator: Points 6-7
+    population: Non-pregnant adults
+    grade: null
+  - claim: Home BP monitoring with frequent team contact and standardised protocols is an important tool; cuffless devices such as smartwatches should not be relied on until their accuracy improves.
+    locator: Point 9
+    population: null
+    grade: null
+  - claim: For BP above 180/120 without acute organ damage, outpatient evaluation and prompt oral treatment are advised; stage 2 is preferably started on two first-line drugs of different classes in one pill.
+    locator: Points 8 and 10
+    population: Non-pregnant adults
+    grade: null
+limitations: Society summary without classes of recommendation, section numbers, laboratory monitoring, follow-up intervals or lifestyle effect sizes; does not give the home-monitoring protocol or home-equivalent thresholds.
+reviewer_read: false
+notes: Cites the guideline as published online in Circulation and Hypertension on 2025-08-14 (doi 10.1161/HYP.0000000000000249). Professional-audience page, distinct from the patient page aha-high-bp-top-10-2025.

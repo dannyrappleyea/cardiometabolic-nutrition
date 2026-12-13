@@ -23,7 +23,7 @@ identifiers:
   url: https://pubmed.ncbi.nlm.nih.gov/40811516/
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Not checked (relationships-with-industry tables are in the full text, which could not be opened)
 verified:
   date: 2026-11-24
@@ -45,6 +45,10 @@ findings:
     locator: Via acc-hbp-guideline-journal-scan-2025
     population: Adults with high blood pressure
     grade: null
+  - claim: According to the issuing body's professional summary, drugs are started with lifestyle change for all adults averaging 140/90 or more and for those averaging 130/80 or more with CVD, prior stroke, diabetes, CKD or 10-year PREVENT risk of 7.5% or more; others at 130/80 or more get a 3-6 month lifestyle trial first; the goal is below 130/80 for all adults; home monitoring with team contact is endorsed, and cuffless devices are not to be relied on yet.
+    locator: Via aha-hbp-guideline-top-things-2025 (points 1, 6, 7, 9)
+    population: Non-pregnant adults
+    grade: null
 limitations: Read only through the abstract and two summaries by the issuing bodies; classes of recommendation, levels of evidence and the lifestyle section text were not seen. Cannot be decisive for a reviewed topic until the full text is read.
 reviewer_read: false
-notes: Retry full text via an institutional route or the ACC/AHA guideline hub in the topic phase.
+notes: 'Retry full text via an institutional route or the ACC/AHA guideline hub in the topic phase. Retried 2026-12-13 by searching for a PMC, repository or other free copy: none surfaced (only PubMed records, society summaries, institutional bibliographic records and a pharma-hosted summary site); full text still not read.'

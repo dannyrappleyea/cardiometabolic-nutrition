@@ -15,6 +15,7 @@ edition_check:
   searched: Web search for Aldactone labels (Drugs@FDA 2013 s071 and 2014 s072, Pfizer labeling, FDALabel); the Pfizer SPL revised 2025-11 is the newest found
   result: current
   newer: null
+label_role: manufacturer-site
 population_limits:
   - "Reference listed drug (brand) label; hypertension use is add-on therapy"
 identifiers:
@@ -23,13 +24,13 @@ identifiers:
   url: https://labeling.pfizer.com/showlabeling.aspx?id=520
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Manufacturer label (regulator-approved)
 verified:
-  date: 2026-11-24
+  date: 2026-12-13
   method: fetched-full-text
   scope: full
-  sections_read: §1, §2.1-2.5, §5.1, §7.1, §12.3, §17
+  sections_read: §1, §2.1-2.5, §5.1, §7.1, §12.3, §17; re-read 2026-12-13 for §2, §5.1-§5.3
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -43,6 +44,10 @@ findings:
     grade: null
   - claim: Indicated as add-on therapy for hypertension not controlled on other agents, among other uses.
     locator: §1.2
+    population: null
+    grade: null
+  - claim: Serum potassium is checked within one week of starting or changing the dose and regularly afterwards, more often with other potassium-raising drugs or impaired kidney function; volume status and renal function are checked periodically (risk of dehydration, low BP and worse kidney function is higher with ACE inhibitors or ARBs); electrolytes including sodium, uric acid and glucose are checked periodically. For hypertension the usual dose is 25-100 mg a day, titrated at two-week intervals.
+    locator: §2 (hypertension dosing); §5.1; §5.2; §5.3
     population: null
     grade: null
 limitations: Label does not address alcohol.

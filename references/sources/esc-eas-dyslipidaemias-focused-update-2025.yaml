@@ -11,25 +11,28 @@ authority: esc
 domains: [lipids]
 edition: 2025 Focused Update (amends parts of the 2019 guideline)
 edition_check:
-  date: 2026-11-24
-  searched: Web search for ESC/EAS dyslipidaemia focused update; UCL Discovery record
+  date: 2026-12-13
+  searched: Web search for ESC/EAS dyslipidaemia focused update; UCL Discovery record; ESC dyslipidaemia guideline page and ESC guideline publication schedule (2026-12-13)
   result: current
   newer: null
+  evidence_url: https://www.escardio.org/guidelines/clinical-practice-guidelines/guidelines-development/guidelines-publication-schedule/
+  listed_latest: 2025 Focused Update (published 2025-08-29); no newer dyslipidaemia document scheduled
 population_limits:
-  - "Not checked: recommendation text not seen (repository PDF restricted)"
+  - "SCORE2/SCORE2-OP for people 40-89 without known CVD; not for people with ASCVD, people already on lipid-lowering therapy, or to re-estimate risk from on-treatment lipids (§3)"
+  - "People with type 2 diabetes without ASCVD are referred to SCORE2-Diabetes (2023 ESC diabetes guidelines) (§3)"
 identifiers:
   doi: 10.1093/eurheartj/ehaf190
   pmid: null
   url: https://discovery.ucl.ac.uk/id/eprint/10219290
 status: background
 superseded_by: null
-topics: []
-funding_conflicts: Not checked
+topics: [targets-clinical-goals]
+funding_conflicts: Funding entirely from ESC and EAS with no industry involvement (Preamble); declarations of interest in a supplementary document not read
 verified:
-  date: 2026-11-24
-  method: fetched-landing-page
-  scope: landing-page
-  sections_read: Repository record (section headings only; PDF restricted); contents also known via the ESC press release (esc-dyslipidaemia-update-press-release-2025)
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: partial
+  sections_read: "2026-11-24: repository record (section headings only; PDF restricted) and ESC press release (esc-dyslipidaemia-update-press-release-2025). 2026-12-13: Oxford Academic HTML, 120k characters served - preamble, §1-§3 (risk estimation, Box 1 risk modifiers), §4 new LDL-lowering therapies and the start of §5; recommendation tables are images (classes not visible); §6 Lp(a), §7 hypertriglyceridaemia and §10 supplements not reached. Further contents via esc-dyslipidaemia-update-cardiopractice-2025."
   read_via: esc-dyslipidaemia-update-press-release-2025
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -41,6 +44,18 @@ findings:
     locator: Via ESC press release
     population: null
     grade: null
-limitations: Recommendation text not seen. Read the full text before using it for any rule (it may change the 2019 red yeast rice position).
+  - claim: SCORE2 and SCORE2-OP replace SCORE for 10-year risk estimation in people 40-89 without known CVD; Box 1 lists risk modifiers (e.g. family history, hs-CRP over 2 mg/L, Lp(a) over 50 mg/dL, subclinical atherosclerosis or raised coronary calcium) for people at moderate risk or near decision thresholds.
+    locator: §3; Recommendation Table 1 (p. 4367); Box 1
+    population: Adults 40-89 without known CVD
+    grade: null
+  - claim: LDL-C goals by risk category (Figure 1) and the treatment table by risk and untreated LDL-C (Table 4) are unchanged from the 2019 guideline; drug treatment in primary prevention depends on estimated risk and baseline LDL-C, not only very high risk.
+    locator: §3 (text following Box 1)
+    population: null
+    grade: null
+  - claim: The task force notes that a 10-year horizon fits poorly with lifelong atherosclerosis and calls for lifetime-risk algorithms to guide timing and intensity of LDL-C lowering.
+    locator: §3
+    population: null
+    grade: null
+limitations: Recommendation tables are images, so classes and levels were not seen in the publisher text; §6 (Lp(a)), §7 (hypertriglyceridaemia) and §10 (supplements) were not reached. Read those before using them for any rule (the supplements section may change the 2019 red yeast rice position).
 reviewer_read: false
 notes: null

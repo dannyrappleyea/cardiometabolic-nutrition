@@ -1,0 +1,47 @@
+id: huang-sodium-dose-duration-bp-meta-analysis-2020
+title: "Effect of dose and duration of reduction in dietary sodium on blood pressure levels: systematic review and meta-analysis of randomised trials"
+authors: [Huang L, Trieu K, Yoshimura S]
+organization: null
+year: 2020
+publication: BMJ 2020;368:m315
+type: meta-analysis
+tier: "2"
+jurisdiction: international
+authority: null
+domains: [blood-pressure, general-nutrition]
+edition: null
+edition_check: null
+population_limits:
+  - "Mostly short trials (57% of data points 14 days or less; 4% over six months)"
+  - "Study-level meta-regression, not individual participant data; very high heterogeneity"
+identifiers:
+  doi: 10.1136/bmj.m315
+  pmid: "32094151"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/7190039/
+status: background
+superseded_by: null
+topics: [targets-clinical-goals]
+funding_conflicts: No funding. Some authors are members or chairs of salt-reduction advocacy groups (WASH, CASH, Blood Pressure UK; stated as unpaid or without financial support); one author received salt-substitute products for trials from salt manufacturers.
+verified:
+  date: 2026-12-13
+  method: fetched-full-text
+  scope: full
+  sections_read: Abstract, Results (Table 1, subgroup text), Discussion, competing interests (PMC full text)
+  read_via: null
+  by: Claude Opus 5.5 (claude-opus-5-5)
+findings:
+  - claim: Across 133 trials (12,197 participants), an average 130 mmol/day cut in urinary sodium lowered BP by about 4.3/2.1 mmHg; each 50 mmol/day reduction (about 1.15 g sodium) lowered systolic BP by about 1.1 mmHg (95% CI 0.66-1.54) and diastolic by about 0.3 mmHg in a broadly linear dose-response.
+    locator: Abstract; Results, Table 1
+    population: Adults with and without hypertension
+    grade: null
+  - claim: Effects were about twice as large in trials longer than 15 days as in shorter ones (about 2.1 vs 1.05 mmHg systolic per 50 mmol), and the authors judge full effects take several weeks to appear.
+    locator: Abstract; Results; Discussion
+    population: null
+    grade: null
+  - claim: Larger reductions were seen with older age, higher baseline systolic BP and in non-white populations; hypertensive and normotensive participants both benefited.
+    locator: Results, Figure 3, Table 1
+    population: null
+    grade: null
+limitations: High heterogeneity, poorly reported trial quality, funnel-plot asymmetry and few long trials (authors' own list).
+reviewer_read: false
+notes: Cited by the Hypertension Canada 2025 guideline (ref 45) for the near-linear sodium dose-response.

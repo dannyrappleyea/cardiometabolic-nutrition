@@ -11,8 +11,8 @@ authority: kdigo
 domains: [kidney, blood-pressure, glycemia, lipids, medicines]
 edition: 2024 (replaces KDIGO 2012 CKD guideline); summary of recommendations re-posted by KDIGO May 2026
 edition_check:
-  date: 2026-11-25
-  searched: kdigo.org guideline files in search results (2024 guideline PDF; summary of recommendations uploaded 2026-05; executive summary; 2024 takeaways); PubMed 38490803. The 2026 ESC/ERA guideline on CVD and CKD (esc-era-cvd-ckd-guideline-2026) is a different guideline, not a new KDIGO edition
+  date: 2026-12-13
+  searched: (2026-11-25, rechecked 2026-12-13 with the same KDIGO files in search results) kdigo.org guideline files in search results (2024 guideline PDF; summary of recommendations uploaded 2026-05; executive summary; 2024 takeaways); PubMed 38490803. The 2026 ESC/ERA guideline on CVD and CKD (esc-era-cvd-ckd-guideline-2026) is a different guideline, not a new KDIGO edition
   result: current
   newer: null
 population_limits:
@@ -25,13 +25,13 @@ identifiers:
   url: https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Not verified - the parts read do not state KDIGO's funding policy or the work group's disclosures (these are in the full text, not read)
 verified:
-  date: 2026-11-25
+  date: 2026-12-13
   method: fetched-full-text
   scope: partial
-  sections_read: "Full guideline PDF chars 0-140k of 999k (re-read chars 40k-140k on 2026-11-25 for Table 1) (front matter, Chapter 1 definition and staging, Tables 1-3); KDIGO Summary of Recommendations and Practice Points PDF (all chapters, incl. 3.2 lifestyle, 3.3 diet, 3.6-3.9 medicines, 3.11 hyperkalemia, 3.15 lipids)"
+  sections_read: "Full guideline PDF chars 0-140k of 999k (re-read chars 40k-140k on 2026-11-25 for Table 1) (front matter, Chapter 1 definition and staging, Tables 1-3); KDIGO Summary of Recommendations and Practice Points PDF (all chapters, incl. 3.2 lifestyle, 3.3 diet, 3.6-3.9 medicines, 3.11 hyperkalemia, 3.15 lipids); on 2026-12-13 re-read the Summary of Recommendations (Chapters 1-3: testing, eGFR and cystatin C, albuminuria, monitoring practice points 2.1.1-2.1.5, RASi and SGLT2i practice points) and the Executive Summary (Levin et al., Kidney Int 2024;105(4S):S684-S701; Chapter 2 statements and Figure 3). The full-guideline PDF text as served on 2026-12-13 stopped at 120k characters (p. S150), so Chapter 2 narrative and any per-category monitoring figure were not reached"
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -55,6 +55,26 @@ findings:
     locator: Rec 3.2.2.1 (1D); PP 3.2.2.4
     population: Adults with CKD
     grade: 1D
+  - claim: People with CKD should have albuminuria and GFR assessed at least once a year, and more often when risk of progression is higher and results would change treatment; there are no evidence-based recommendations on how often to screen people who are only at risk of CKD.
+    locator: PP 2.1.1-2.1.2 (Executive Summary p. S688); full guideline p. S138
+    population: People with CKD; people at risk
+    grade: Practice points
+  - claim: A repeat eGFR more than 20% different exceeds expected variability, a fall of more than 30% after starting a hemodynamically active drug warrants evaluation, and a doubling of the albumin-to-creatinine ratio exceeds lab variability.
+    locator: PP 2.1.3-2.1.5
+    population: People with CKD
+    grade: Practice points
+  - claim: Creatinine-based eGFR is used for adults at risk of CKD, adding cystatin C (combined equation) when creatinine is less accurate and the value matters for decisions; creatinine-based estimates are skewed by muscle mass, diet (high-protein, low-protein, keto, vegetarian), creatine supplements and some drugs. A first-morning urine albumin-to-creatinine ratio is preferred, and a value of 30 mg/g or more is confirmed on a later sample; hematuria, menstruation, exercise and infection can distort it. A single abnormal result is not assumed to be chronic.
+    locator: Recs 1.1.2.1 (1B), 1.2.2.1 (1C); PP 1.1.1.2, 1.1.3.1-1.1.3.2, 1.2.2.4, 1.3.1.1-1.3.1.2; Tables 8 and 16; Figure 11
+    population: Adults at risk of or with CKD
+    grade: 1B, 1C and practice points
+  - claim: After starting or raising an ACE inhibitor or ARB, BP, creatinine and potassium are checked within 2-4 weeks, the drug is continued unless creatinine rises more than 30% within 4 weeks, and high potassium is managed before cutting the RAS inhibitor. Starting an SGLT2 inhibitor needs no change in monitoring frequency, and its early reversible eGFR dip is generally not a reason to stop.
+    locator: PP 3.6.2-3.6.4; PP 3.7.3
+    population: Adults with CKD
+    grade: Practice points
+  - claim: Validated kidney-failure risk equations are recommended for CKD G3-G5; a 5-year kidney-failure risk of 3-5% can inform nephrology referral.
+    locator: Rec 2.2.1 (1A); PP 2.2.1 (Executive Summary p. S689)
+    population: Adults with CKD G3-G5
+    grade: 1A; practice point
 limitations: Chapter 3 narrative text not read; recommendations taken from KDIGO's own summary document.
 reviewer_read: false
 notes: CKD definition and population limits corrected 2026-11-25 after Copilot review of PR #5 (the earlier wording omitted markers other than albuminuria).

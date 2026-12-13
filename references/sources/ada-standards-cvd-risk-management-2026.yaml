@@ -24,13 +24,13 @@ identifiers:
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12690187
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: ADA Professional Practice Committee; disclosures published with the Standards (not read in this run)
 verified:
-  date: 2026-11-24
+  date: 2026-12-13
   method: fetched-full-text
   scope: section
-  sections_read: "First 100k of 373k characters: hypertension/BP management (Recs 10.1-10.13), lipid management (Recs 10.14-10.32), start of antiplatelet section"
+  sections_read: "First 100k of 373k characters: hypertension/BP management (Recs 10.1-10.13), lipid management (Recs 10.14-10.32), start of antiplatelet section (2026-11-24; lipid monitoring Recs 10.16-10.17 re-read 2026-12-13)"
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -66,6 +66,18 @@ findings:
     locator: Section introduction
     population: null
     grade: null
-limitations: Text after the start of the antiplatelet section not read.
+  - claim: For people with prediabetes or diabetes not on lipid-lowering therapy, a lipid profile is reasonable at diagnosis, at the initial medical evaluation and annually thereafter (or every 5 years under age 40), or more often if indicated; a profile should be taken when starting a statin or other lipid-lowering drug, 4-12 weeks after starting or changing the dose, and annually thereafter to check response and adherence.
+    locator: Recs 10.16, 10.17 and text
+    population: Adults with prediabetes or diabetes
+    grade: E (10.16); A (10.17)
+  - claim: The section quantifies LDL-C lowering only for statins (high intensity 50% or more, moderate 30-49%; Table 10.1), not for lifestyle measures; it gives no fasting instruction for the lipid panel beyond the fasting 150 / non-fasting 175 mg/dL triglyceride cut-offs, and recommends no routine liver-enzyme or CK monitoring on statins.
+    locator: Rec 10.14; Table 10.1; Rec 10.30; lipid-management text
+    population: Adults with diabetes
+    grade: null
+  - claim: With established ASCVD the LDL-C goal is under 55 mg/dL (1.4 mmol/L) with at least 50% reduction on a high-intensity statin, adding ezetimibe or a PCSK9 inhibitor if not reached.
+    locator: Rec 10.27
+    population: Adults with diabetes and ASCVD
+    grade: B
+limitations: Text after the start of the antiplatelet section not read. No risk calculator (PREVENT or other) is named in the lipid section.
 reviewer_read: false
 notes: Grades for Recs 10.15 and 10.29-10.32 and the location of the non-fasting 175 mg/dL cut-off (Rec 10.30, not 10.15) re-checked against PMC12690187 on 2026-11-25.

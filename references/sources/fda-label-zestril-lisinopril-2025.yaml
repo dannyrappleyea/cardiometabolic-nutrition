@@ -15,6 +15,8 @@ edition_check:
   searched: FDALabel SPL for the brand NDA 019777 found by web search (also older Drugs@FDA 2014 s064 label and DailyMed generic listings in results); the FDALabel SPL is the newest found
   result: current
   newer: null
+  evidence_url: https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/838c2d78-d2d8-4981-9ec9-e50ef9e1a5d8/spl-doc
+label_role: rld
 population_limits:
   - "Reference listed drug (brand) label"
 identifiers:
@@ -23,13 +25,13 @@ identifiers:
   url: https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/838c2d78-d2d8-4981-9ec9-e50ef9e1a5d8/spl-doc
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Manufacturer label (regulator-approved)
 verified:
-  date: 2026-11-24
+  date: 2026-12-13
   method: fetched-full-text
   scope: full
-  sections_read: Whole SPL read in two parts (boxed warning, §2, §4, §5, §6.1, §7, §12.3, §17)
+  sections_read: Whole SPL read in two parts (boxed warning, §2, §4, §5, §6.1, §7, §12.3, §17); re-read 2026-12-13 for §4-§6 monitoring text (first 100k of 120k characters)
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -47,6 +49,14 @@ findings:
     grade: null
   - claim: NSAIDs may worsen kidney function and blunt the blood pressure effect; contraindicated with a history of ACE-inhibitor angioedema; must be stopped when pregnancy is detected (boxed warning).
     locator: §7.3; §4; §5.1
+    population: null
+    grade: null
+  - claim: Serum potassium should be monitored periodically, and renal function monitored periodically, because RAS inhibitors can change kidney function (including acute renal failure) in people whose kidneys depend on the RAS (renal artery stenosis, CKD, severe heart failure, volume depletion); withholding or stopping is considered if kidney function falls significantly; minor reversible creatinine and BUN rises are more common with diuretics.
+    locator: §5.3; §5.5; §6.1
+    population: null
+    grade: null
+  - claim: People with low sodium, on high-dose diuretics or with severe salt or volume depletion should start under close supervision and be followed closely for the first two weeks and after any dose increase of lisinopril or the diuretic; aliskiren is contraindicated with lisinopril in people with diabetes.
+    locator: §5.4; §4
     population: null
     grade: null
 limitations: null

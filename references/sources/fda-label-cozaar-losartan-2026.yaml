@@ -15,6 +15,8 @@ edition_check:
   searched: FDALabel SPL listings for losartan surfaced by web search; this brand SPL (effective 2026-01-20) is the newest found
   result: current
   newer: null
+  evidence_url: https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/9949448f-c3b9-44ee-94ed-c1aca8c90f39/spl-doc
+label_role: rld
 population_limits:
   - "Reference listed drug (brand) label"
 identifiers:
@@ -23,13 +25,13 @@ identifiers:
   url: https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/9949448f-c3b9-44ee-94ed-c1aca8c90f39/spl-doc
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Manufacturer label (regulator-approved)
 verified:
-  date: 2026-11-24
+  date: 2026-12-13
   method: fetched-full-text
   scope: full
-  sections_read: Whole SPL read in two parts (§5, §7, §12.3, §17, patient information)
+  sections_read: Whole SPL read in two parts (§5, §7, §12.3, §17, patient information); re-read 2026-12-13 for §5.2-§5.4 and §7.1-§7.4
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -43,6 +45,10 @@ findings:
     grade: null
   - claim: Volume or salt depletion should be corrected before starting; patients should report heavy vomiting or diarrhea; NSAIDs may worsen kidney function; stop when pregnancy is detected.
     locator: §5.2; §7.3; §5.1; patient information
+    population: null
+    grade: null
+  - claim: Serum potassium should be checked periodically (and when other potassium-raising drugs are used); renal function should be monitored periodically in people whose kidney function depends on the RAS; with NSAIDs renal function is monitored periodically; dual RAS blockade is generally avoided, and if used, BP, kidney function and electrolytes are monitored closely; aliskiren should not be combined with losartan in diabetes; lithium levels are monitored.
+    locator: §5.3; §5.4; §7.1-§7.4
     population: null
     grade: null
 limitations: null

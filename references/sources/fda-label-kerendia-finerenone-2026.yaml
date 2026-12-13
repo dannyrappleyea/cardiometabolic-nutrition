@@ -18,6 +18,8 @@ edition_check:
   searched: Drugs@FDA label files in web search (s009 2025/2026, s011 2026) and the s011 approval letter; s011 is the newest found
   result: current
   newer: null
+  evidence_url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215341s011lbl.pdf
+label_role: rld
 population_limits:
 - CKD with type 2 or type 1 diabetes, and heart failure with LVEF 40% or more (heart failure is out of scope per SCOPE §5)
 identifiers:
@@ -26,13 +28,13 @@ identifiers:
   url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215341s011lbl.pdf
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Manufacturer label (regulator-approved)
 verified:
-  date: '2026-11-24'
+  date: 2026-12-13
   method: fetched-full-text
   scope: full
-  sections_read: Highlights, §1, §2.1-2.3, §4, §7.1-7.3, §17
+  sections_read: Highlights, §1, §2.1-2.3, §4, §7.1-7.3, §17; re-read 2026-12-13 for §1 and §2.1-§2.3
   read_via: null
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -47,6 +49,10 @@ findings:
 - claim: Taken with or without food; strong CYP3A4 inhibitors are contraindicated and inducers should be avoided.
   locator: §2.2; §4; §7.1
   population: null
+  grade: null
+- claim: Serum potassium and eGFR are measured before starting; finerenone is not started when potassium is above 5.0 mEq/L or eGFR is below 25; potassium is rechecked about 4 weeks after starting or a dose change and periodically after that, more often with other potassium-raising drugs; for CKD with diabetes the dose is held when potassium exceeds 5.5. Finerenone is not indicated for hypertension (its uses are CKD with type 2 or type 1 diabetes and heart failure with LVEF 40% or more).
+  locator: §1; §2.1-§2.3 (dose-adjustment tables)
+  population: CKD with type 2 or type 1 diabetes
   grade: null
 limitations: null
 reviewer_read: false

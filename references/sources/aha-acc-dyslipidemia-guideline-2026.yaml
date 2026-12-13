@@ -11,8 +11,8 @@ authority: aha-acc
 domains: [lipids]
 edition: 2026 (replaces the 2018 AHA/ACC multisociety blood cholesterol guideline)
 edition_check:
-  date: 2026-11-24
-  searched: Web search for ACC/AHA dyslipidemia/cholesterol guideline; Europe PMC records for PMIDs 41824590 and 41824552; ACC and AHA news pages
+  date: 2026-12-13
+  searched: Web search for ACC/AHA dyslipidemia/cholesterol guideline (2026-11-24 and again 2026-12-13); Europe PMC records for PMIDs 41824590 and 41824552; ACC and AHA news pages; AHA professional guideline landing page (2026-12-13)
   result: current
   newer: null
 population_limits:
@@ -24,13 +24,13 @@ identifiers:
   url: https://www.acc.org/latest-in-cardiology/journal-scans/2026/03/13/15/20/acc-aha-release-new-clinical-guideline-for-managing-dyslipidemia
 status: background
 superseded_by: null
-topics: []
+topics: [targets-clinical-goals]
 funding_conflicts: Not checked (relationships-with-industry tables are in the full text)
 verified:
-  date: 2026-11-24
+  date: 2026-12-13
   method: fetched-abstract
   scope: summary
-  sections_read: Europe PMC abstract record; ACC journal scan; AHA news release; an AHA PDF that served only the abstract and plain-language summary
+  sections_read: "Europe PMC abstract record; ACC journal scan; AHA news release; an AHA PDF that served only the abstract and plain-language summary. 2026-12-13: AHA professional landing page (overview only) and the same AHA PDF again (abstract only); Europe PMC API rate-limited by the fetch service, PubMed and the AHA 'Top Things to Know' page did not serve content; full text still not read."
   read_via: acc-dyslipidemia-guideline-journal-scan-2026
   by: Claude Opus 5.5 (claude-opus-5-5)
 findings:
@@ -50,6 +50,18 @@ findings:
     locator: Via ACC journal scan
     population: null
     grade: null
+  - claim: "Secondary reports (2026-12-13) agree that PREVENT-ASCVD 10-year bands are low under 3%, borderline 3 to under 5%, intermediate 5 to under 10% and high 10% or more (ages 30-79, no ASCVD); goals in primary prevention are LDL-C under 100 and non-HDL-C under 130 mg/dL below 10% risk, and LDL-C under 70 and non-HDL-C under 100 at 10% or more; non-HDL-C goals sit 30 mg/dL above LDL-C goals."
+    locator: Guideline Table 1 and Table 3, via uic-dig-dyslipidemia-guideline-faq-2026, sabouret-acc-aha-dyslipidemia-transatlantic-review-2026 and anderson-primary-prevention-statin-2026-guideline-2026
+    population: Adults 30-79 without ASCVD
+    grade: null
+  - claim: "One secondary report lists apoB goals in Table 3 (under 90 mg/dL below 10% risk and under 70 at 10% or more, when triglycerides are 150-499; diabetes with risk factors under 70); another says the guideline gives no numeric apoB goal in its text. Unresolved until the full text is read."
+    locator: Table 3, via uic-dig-dyslipidemia-guideline-faq-2026 versus sabouret-acc-aha-dyslipidemia-transatlantic-review-2026 Table 1
+    population: null
+    grade: null
+  - claim: "Reported recheck schedule is a lipid panel 4-12 weeks after starting or adjusting therapy, then every 6-12 months; hypertriglyceridemia starts at 150 mg/dL (risk enhancer when persistently 175 or more non-fasting or 150 or more fasting), with pancreatitis prevention prioritised at 500 or more and especially above 1,000, where a very-low-fat diet is generally needed."
+    locator: Via uic-dig-dyslipidemia-guideline-faq-2026 (recheck, triglycerides) and sabouret-acc-aha-dyslipidemia-transatlantic-review-2026 §5
+    population: Adults
+    grade: null
 limitations: Known only through summaries; the dietary recommendations, triglyceride categories and severe-hypercholesterolemia definitions were not seen. Cannot be decisive until the full text is read.
 reviewer_read: false
-notes: null
+notes: A 2026-12-13 search result listed a PubMed correction notice for this guideline (PMID 42709919); it was not opened, so what it corrects is unknown. The 10-year PREVENT-ASCVD bands used here (3/5/10%) differ from the PREVENT-CVD 7.5% threshold used by the 2025 blood pressure guideline.
