@@ -22,10 +22,11 @@ Open an issue to request a topic or flag new evidence, with no personal health d
 
 ## Topics
 
-No topics yet. The research loop adds each one here with a one-line summary and its status.
+The research loop adds each topic here with a one-line summary and its status.
 
 | Topic | Summary | Status |
 |---|---|---|
+| [High blood pressure: what it is and what your numbers mean](topics/high-blood-pressure.md) | What blood pressure is, how to measure it well, how guidelines in different countries draw the lines, and who needs extra care | draft |
 
 ## License
 
