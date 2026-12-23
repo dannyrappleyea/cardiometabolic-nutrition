@@ -41,7 +41,6 @@ One file per topic at `topics/<short-name>.md`, in layers so the reader can stop
 # <Plain-language title>
 Status: draft | reviewed | needs re-check   How sure: high | moderate | low
 Researched: YYYY-MM   Re-check by: YYYY-MM
-> Educational information, not medical advice.
 ```
 
 1. **In one page:** what this is, what to do, how sure the evidence is, and when to talk to your care team.
