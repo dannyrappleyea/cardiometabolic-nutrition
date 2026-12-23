@@ -1,7 +1,6 @@
 # High blood pressure: what it is and what your numbers mean
 Status: draft   How sure: high
 Researched: 2026-12   Re-check by: 2027-12
-> Educational information, not medical advice.
 
 ## In one page
 
