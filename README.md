@@ -27,6 +27,7 @@ The research loop adds each topic here with a one-line summary and its status.
 | Topic | Summary | Status |
 |---|---|---|
 | [High blood pressure: what it is and what your numbers mean](topics/high-blood-pressure.md) | What blood pressure is, how to measure it well, how guidelines in different countries draw the lines, and who needs extra care | draft |
+| [High blood sugar: what it is and what your numbers mean](topics/high-blood-sugar.md) | What diabetes and prediabetes are, the three blood tests and where guidelines in different countries draw the lines, what prediabetes means for you, HbA1c goals, and who needs extra care | draft |
 
 ## License
 
