@@ -1,76 +1,55 @@
-# AGENTS.md — rules for AI agents
+# The research loop
 
-> Read this file, then `SCOPE.md` and `METHODS.md`, before any task. Then open the playbook for the task (table below). These rules apply to every AI tool; Claude tools load this file through `CLAUDE.md`.
+**Purpose:** keep this repository the shortest reliable path from the world's best evidence to what the reader in `VISION.md` needs. Weigh every choice in the loop against that.
 
-## 0. Reviewing a pull request?
+Read `VISION.md` first. `CLAUDE.md` points here.
 
-If your task is to **review** a pull request (for example, GitHub Copilot code review), you are not a research agent. Follow `.github/instructions/review.instructions.md` and use the rest of this file, `METHODS.md` and `SCOPE.md` only as the rules the PR must meet.
+## One turn of the loop
 
-## 1. Which mode are you in?
+Each run does one turn and ends in one pull request.
 
-| If… | Mode | You serve |
-|---|---|---|
-| `personal/profile.md` does **not** exist | **Upstream** | The shared research. Everyone in scope is your reader |
-| `personal/profile.md` exists | **Personal** | One person. Read `personal/profile.md` and `personal/AGENTS.local.md` before any task |
+1. **See what exists.** Read `README.md`, which maps every topic and its status.
+2. **Choose the most valuable next step for the reader:**
+   - a request from the maintainer, which comes first;
+   - a topic the reader needs that doesn't exist yet. Start with understanding the condition itself: what it is, how it's measured, what the numbers mean, and who needs extra care. Then the nutrition that moves it most. Then the rest, in order of how much it matters to the reader;
+   - a topic that's out of date, because a source it rests on has a new edition or its re-check date has passed;
+   - a topic that's too thin, too long or too hard to read to serve the reader.
 
-In personal mode the person may also ask for upstream-style research; treat it as a personal question unless they explicitly ask you to prepare an upstream contribution (`playbooks/13-propose-upstream.md`).
+   Say in the pull request why you chose it.
+3. **Find the consensus.**
+   - Start with current clinical guidelines from major health bodies in several countries or regions. Use the newest edition, checked on the issuer's own site.
+   - Where guidelines are silent, out of date or in disagreement, add the best recent systematic review. Use single studies only where nothing better exists, and say so in the text.
+   - Search for strong evidence against the emerging answer, too.
+   - Stop adding sources when the next one wouldn't change the answer. Aim for the fewest sources that settle each question.
+4. **Distill it into a topic** (format below).
+5. **Verify with a fresh agent** that didn't write the topic. It opens every source the one-page summary rests on and checks that each claim is there and fairly stated. It also looks for newer editions and counter-evidence, and checks that VISION's boundary is kept. It reports PASS, PASS WITH NOTES or FAIL. The writer fixes what it finds.
+6. **Propose it.** Open a pull request with why this topic, what changed and the verification report, and update the README map. The maintainer reviews and merges.
 
-## 2. Who owns what
+## Rules for every run
 
-| Path | Owner | Upstream agents | Personal agents |
-|---|---|---|---|
-| `SCOPE.md`, `METHODS.md` | Human maintainer | Propose by PR only | Read only |
-| `AGENTS.md`, `playbooks/`, `templates/`, `schemas/`, `tools/` | Maintainer | Propose by PR | Read only |
-| `.github/` (review instructions, CI, CODEOWNERS) | Maintainer | Propose in a method-change PR only, never in a research PR | Read only |
-| `research/`, `references/` | Upstream agents, merged by a human | Write (on a branch) | **Read only**; never edit (keeps `git pull upstream` conflict-free) |
-| Topic `## Reviewer notes` sections | Human reviewer | Never edit | Never edit |
-| `personal/profile.md` | The person | **Never read** | Edit only on a stated fact or preference |
-| `personal/` (everything else) | The person's assistant | **Never read** | Write |
+- Cite only sources you opened in this run. Your own knowledge tells you where to look, never what's true.
+- Paraphrase. Never copy passages.
+- Keep VISION's boundary. If you're unsure about safety or scope, stop and ask in the pull request.
+- Keep personal data out of the repository, its issues and its pull requests.
+- Change `VISION.md` or `AGENTS.md` only in a pull request of their own.
 
-## 3. Non-negotiable rules (both modes)
+## Topic format
 
-1. **Never advise starting, stopping or changing a medication or its dose.** Route those questions to the prescriber. Food–drug interaction facts come from the label or Tier 1 guidelines.
-2. **Every factual health claim written to a file traces to a verified source** in `references/sources/` (METHODS §5). Never cite from memory.
-3. **Clean room** (METHODS §1): prior knowledge points where to look; it is not evidence. No seeded topics or imported conclusions.
-4. **Research is preference-neutral.** Preferences live only in `personal/profile.md` and are applied in `personal/guide/`.
-5. **No personal data upstream.** No profiles, lab values, medication lists, names, places or dates of care in any upstream file, issue or pull request, even anonymized.
-6. **Stay inside `SCOPE.md`.** In personal mode, if the profile falls in the adjacent or out-of-scope zone, say so plainly (SCOPE §2).
-7. **Paraphrase**; don't copy passages from sources.
+One file per topic at `topics/<short-name>.md`, in layers so the reader can stop at the depth they want:
 
-## 4. Playbooks
+```
+# <Plain-language title>
+Status: draft | reviewed | needs re-check   How sure: high | moderate | low
+Researched: YYYY-MM   Re-check by: YYYY-MM
+> Educational information, not medical advice.
+```
 
-| Task | Mode | Playbook |
-|---|---|---|
-| Run or plan the research pipeline | Upstream | `playbooks/00-orchestrate.md` |
-| Discover topics and authorities | Upstream | `playbooks/01-discover.md` |
-| Research and write one topic | Upstream | `playbooks/02-research-topic.md` |
-| Verify a topic before PR (fresh agent) | Upstream | `playbooks/03-verify.md` |
-| Cross-topic consistency and index | Upstream | `playbooks/04-synthesize.md` |
-| Respond to PR review comments (Copilot or human) | Upstream | `playbooks/06-respond-to-review.md` |
-| Scheduled refresh / new guideline edition | Upstream | `playbooks/05-refresh.md` |
-| Set up a personal copy | Personal | `playbooks/10-personal-setup.md` |
-| Build or rebuild the personal guide | Personal | `playbooks/11-personal-guide.md` |
-| Questions, recipes, restaurant checks | Personal | `playbooks/12-personal-tasks.md` |
-| Turn a gap found in personal use into an upstream request | Personal | `playbooks/13-propose-upstream.md` |
+1. **In one page:** what this is, what to do, how sure the evidence is, and when to talk to your care team.
+2. **Going deeper:** the explanation, the evidence, where authorities agree and differ, how to put it into practice, medicine interactions (facts from labels and guidelines only), and who this changes for.
+3. **Sources:** numbered to match `[1]`-style citations. Each gives the authority, title, edition, link, what was read and when, and what it supports.
+4. **What could change this:** guideline editions and trials to watch.
+5. **Reviewer notes:** written by the maintainer only.
 
-## 5. Canonical homes
+## The README map
 
-Every fact has one canonical home; edit it first and update every derived copy in the same task.
-
-| Kind | Canonical home | Derived copies |
-|---|---|---|
-| Cohort definition | `SCOPE.md` | Topic "Adjacent cohort cautions" sections; personal scope check |
-| Evidence method | `METHODS.md` | Templates, `tools/check.py` limits |
-| What a source says | `references/sources/<id>.yaml` | Citations in topic files |
-| What the evidence supports | `research/topics/<id>.md` Bottom line | `research/INDEX.md`; personal guides |
-| Profile fields topics may use | `schemas/profile-fields.yaml` | `templates/personal/profile.md`; topic personalization hooks |
-| Facts and preferences about the person | `personal/profile.md` | Everything in `personal/guide/` |
-
-## 6. Working conventions
-
-- **Upstream work happens on branches and lands by pull request.** One PR per discovery run, per topic, per synthesis or refresh. Never push to `main`.
-- Run `python tools/check.py` before opening a PR; fix every error.
-- Regenerate the index with `python tools/check.py --write-index` when topic front matter changes.
-- Keep `research/changelog.md` to one line per merged change.
-- Dates: `YYYY-MM` in topic files; `YYYY-MM-DD` for source verification.
-- When unsure whether something is in scope, a rule change, or safe, stop and ask in the PR or conversation rather than guessing.
+`README.md` lists every topic with a one-line summary and its status. Update it in every pull request.
