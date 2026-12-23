@@ -28,6 +28,7 @@ The research loop adds each topic here with a one-line summary and its status.
 |---|---|---|
 | [High blood pressure: what it is and what your numbers mean](topics/high-blood-pressure.md) | What blood pressure is, how to measure it well, how guidelines in different countries draw the lines, and who needs extra care | draft |
 | [High blood sugar: what it is and what your numbers mean](topics/high-blood-sugar.md) | What diabetes and prediabetes are, the three blood tests and where guidelines in different countries draw the lines, what prediabetes means for you, HbA1c goals, and who needs extra care | draft |
+| [High cholesterol: what it is and what your numbers mean](topics/high-cholesterol.md) | What LDL, HDL, triglycerides and lipoprotein(a) are, how they're tested, the levels that need a closer look, how guidelines in different countries set goals by overall risk, and who needs extra care | draft |
 
 ## License
 
