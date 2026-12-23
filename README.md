@@ -31,6 +31,7 @@ The research loop adds each topic here with a one-line summary and its status.
 | [High cholesterol: what it is and what your numbers mean](topics/high-cholesterol.md) | What LDL, HDL, triglycerides and lipoprotein(a) are, how they're tested, the levels that need a closer look, how guidelines in different countries set goals by overall risk, and who needs extra care | draft |
 | [Healthy eating patterns: DASH, Mediterranean and others](topics/healthy-eating-patterns.md) | The eating patterns that guidelines recommend for all three conditions, what they share, what each does for blood pressure, blood sugar, cholesterol and heart events, where authorities differ, and medicine cautions | draft |
 | [Salt and potassium: how much, where it hides, and how to change the balance](topics/salt-and-potassium.md) | How much sodium and potassium each authority advises, where sodium comes from, what cutting salt and adding potassium do, salt substitutes, and who needs care with extra potassium | draft |
+| [Losing weight: how much helps, what works, and how to keep it off](topics/losing-weight.md) | How much weight loss helps each condition, why no single diet wins, what support adds, how to keep weight off, the risks, and who shouldn't aim to lose | draft |
 
 ## License
 
