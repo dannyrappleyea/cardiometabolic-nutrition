@@ -44,7 +44,7 @@ To turn sodium into salt, multiply by 2.5 [9]. 2,000 mg of sodium is 5 g of salt
 
 ### What sodium and potassium do
 
-Sodium in food comes mostly from salt, but also from additives such as sodium glutamate, and naturally from foods such as milk, meat and shellfish [2]. WHO says sodium deficiency is extremely unlikely in healthy people [2]. Besides blood pressure, WHO links high sodium intake to stomach cancer, obesity, osteoporosis, Ménière's disease and kidney disease, and estimates that about 1.7 million deaths in 2023 were linked to eating too much sodium [2].
+Sodium in food comes from salt, from additives such as sodium glutamate, and naturally from foods such as milk, meat and shellfish [2]. WHO says sodium deficiency is extremely unlikely in healthy people [2]. Besides blood pressure, WHO links high sodium intake to stomach cancer, obesity, osteoporosis, Ménière's disease and kidney disease, and estimates that about 1.7 million deaths in 2023 were linked to eating too much sodium [2].
 
 Potassium is found mainly in fresh foods, and processing lowers it, so diets heavy in processed food and light in fresh produce tend to be low in potassium [3]. US men average about 3,000 mg and women about 2,300 mg a day from food, below the US adequate intakes [11]. In healthy people with normal kidneys, a high potassium intake from food isn't considered a risk, and the US sets no upper limit for it [11].
 
