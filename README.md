@@ -33,6 +33,7 @@ The research loop adds each topic here with a one-line summary and its status.
 | [Salt and potassium: how much, where it hides, and how to change the balance](topics/salt-and-potassium.md) | How much sodium and potassium each authority advises, where sodium comes from, what cutting salt and adding potassium do, salt substitutes, and who needs care with extra potassium | draft |
 | [Losing weight: how much helps, what works, and how to keep it off](topics/losing-weight.md) | How much weight loss helps each condition, why no single diet wins, what support adds, how to keep weight off, the risks, and who shouldn't aim to lose | draft |
 | [Fats: which to choose, which to swap, and what it does for you](topics/dietary-fats.md) | How much saturated and trans fat each authority allows, what swapping in unsaturated fat does for cholesterol, blood sugar and heart events, how sure that is, cooking oils, butter, dairy, eggs and fish oil, and who needs a different approach | draft |
+| [Carbohydrates: fibre, whole grains, sugar and low-carb eating](topics/carbohydrates.md) | How much fibre and sugar each authority advises, what fibre, whole grains and low-glycaemic-index foods do for blood sugar, cholesterol and blood pressure, what low-carb eating does in the short and long term, and which medicines need care | draft |
 
 ## License
 
