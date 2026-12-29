@@ -4,7 +4,7 @@ Researched: 2026-12   Re-check by: 2027-12
 
 ## In one page
 
-**What this is.** Drinking alcohol raises blood pressure, can push triglycerides up, and can cause low blood sugar if you take certain diabetes medicines [11][14][16]. It also raises the risk of several cancers, from any amount [7][20]. This topic covers how much each authority advises, what alcohol does to each condition, and how to drink less safely.
+**What this is.** Drinking alcohol raises blood pressure, can push triglycerides up, and can cause low blood sugar if you take certain diabetes medicines [11][14][16]. It also raises the risk of several cancers, from any amount [7][20]. This topic covers how much each authority advises, what alcohol does to each condition, and how to cut down safely.
 
 **The short answer.** For your health, less is better and none is best [1][3][4]. If you don't drink, don't start, not even for your heart [9][11]. If you do, the limits below are ceilings, not targets.
 
