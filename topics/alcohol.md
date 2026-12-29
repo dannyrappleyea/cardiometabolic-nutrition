@@ -25,24 +25,24 @@ The last column is worked out from each country's drink size: about 14 g of alco
 - **Cutting down lowers it, most clearly for heavier drinkers.** In trials, people who drank six or more drinks a day and roughly halved it lowered their blood pressure by 5.5/4.0 mmHg. In people who drank two or fewer a day, trials found no clear fall [15].
 - **Triglycerides** go up with heavy drinking [19], and more so if yours are already high [14].
 - **Blood sugar can drop too low,** up to 24 hours after drinking, if you take insulin or tablets that make your body release more insulin [12][23].
-- **No heart benefit you can count on.** Moderate drinkers have less heart disease and type 2 diabetes in many studies, but studies that use genes to test cause and effect don't back this up [20][21].
+- **No heart benefit you can count on.** Moderate drinkers have less heart disease and type 2 diabetes in many studies [20][37], but studies that use genes to test cause and effect don't back this up [20][21].
 
-**How sure the evidence is.** High that heavier drinking raises blood pressure and that cutting it back helps [15][16]. Moderate that small amounts raise blood pressure a little: long-term studies say so, but trials haven't shown a fall when light drinkers stop [15][16][18]. Low on whether light drinking helps or harms the heart [8][20][21].
+**How sure the evidence is.** High that heavier drinking raises blood pressure and that cutting it back helps [15][16]. Moderate that small amounts raise blood pressure a little: long-term studies say so, but trials haven't shown a fall when light drinkers stop [15][16][18]. Low on whether light drinking helps or harms the heart [10][20][21][37].
 
 **What to do.**
 - **Count it.** Work out your usual week in standard drinks or units. A large glass can hold more than one.
-- **Bring it down,** starting with the largest amounts. Drink-free days, smaller glasses and lower-strength drinks all help [28].
-- **Avoid binges** [1][9]. More than about 30 g of alcohol in one go raises blood pressure the next day [17].
+- **Bring it down,** starting with the largest amounts. Drink-free days, smaller glasses and lower-strength drinks all help [28]. If you drink heavily every day or get withdrawal symptoms, get medical help first [36] (see below).
+- **Avoid binges** [1][9]. More than about 30 g of alcohol in one go (a little over two US drinks, or nearly 4 UK units) raises blood pressure the next day [17].
 - **If your triglycerides are 500 mg/dL (5.6 mmol/L) or more, don't drink** [13][14].
-- **If you take insulin or a sulfonylurea,** never drink on an empty stomach, check your sugar before bed, and carry something to treat a low [12][23].
+- **If you take insulin, a sulfonylurea or a glinide,** never drink on an empty stomach, check your sugar before bed, and carry something to treat a low [12][23].
 
 **When to talk to your care team.**
-- **Before you stop, if you drink heavily every day** or get shaky, sweaty, sick or anxious when you haven't had a drink. Stopping suddenly can be dangerous if your body depends on alcohol [24].
-- **Call emergency services** for hallucinations, severe shaking or a seizure after cutting down [24], or if someone with diabetes who has been drinking passes out [12].
+- **Before you stop or cut down, if you drink heavily every day** or get shaky, sweaty, sick or anxious when you haven't had a drink. Stopping suddenly can be very dangerous if your body depends on alcohol [24][36].
+- **Call emergency services** for hallucinations, confusion, severe shaking, extreme restlessness or a seizure after stopping or cutting down [24][36], or if someone with diabetes who has been drinking passes out [12].
 - **If you take medicines,** ask whether alcohol is safe with them. See Medicine interactions below.
 - **If cutting down is hard.** Ask for help. Doctors and alcohol services offer it [24].
 
-**Don't drink at all** if you're pregnant or trying to be [4][5][6][8], are recovering from alcohol use disorder or can't control how much you drink, or have a condition or medicine that alcohol interacts with [8].
+**Don't drink at all** if you're pregnant or trying to be [4][5][6], or if you're recovering from alcohol use disorder or can't control how much you drink [8]. The US dietary guidelines also say to avoid alcohol completely if you have a condition or take a medicine that it interacts with [8]. That can include common medicines for these three conditions. Other authorities set limits for many of them instead, so ask your pharmacist or doctor about yours.
 
 ## Going deeper
 
@@ -63,7 +63,7 @@ In US terms, heavy drinking generally means 3 to 4 or more drinks a day, and bin
 
 ### Blood pressure
 
-- **The link is dose by dose.** Seven studies followed 19,548 people for about five years. Compared with not drinking, the top number was about 1.3 mmHg higher at 12 g of alcohol a day, 2.5 at 24 g and 4.9 at 48 g, with no safe threshold found [16]. Only two of the studies gave separate results for women, so theirs are less certain [16].
+- **The link is dose by dose.** Seven studies followed 19,548 people for about five years. Compared with not drinking, the top number was about 1.3 mmHg higher at 12 g of alcohol a day, 2.5 at 24 g and 4.9 at 48 g, with no safe threshold found [16]. Only two of the studies gave separate results for women, so theirs are less certain [16]. A larger review of 23 studies found that women's risk of developing high blood pressure rose only above about 12 g a day, then climbed faster than men's [38].
 - **What happens when people cut down.** A review of 36 trials in 2,865 people grouped them by how much they drank at the start [15]:
 
   | Drinks a day at the start (12 g each) | Change in blood pressure |
@@ -75,12 +75,12 @@ In US terms, heavy drinking generally means 3 to 4 or more drinks a day, and bin
 
   Most trials were short, with a median of four weeks, and few included women [15]. No trial tested people with high blood pressure who drank two or fewer a day [15].
 - **Stopping light drinking.** In 58,943 adults in Japan who had yearly check-ups, people who gave up one or two drinks a day had slightly lower blood pressure afterwards: by about 1.0/1.6 mmHg in men and 0.8/1.1 mmHg in women. The type of drink made no difference [18]. This was not a trial, so other changes could explain part of it [18].
-- **The same evening and the next day differ.** More than 30 g of alcohol lowers blood pressure for up to about 12 hours, then raises it by about 3.7/2.4 mmHg from 13 hours on [17]. A reading taken soon after drinking can look better than your usual level. See [High blood pressure](high-blood-pressure.md) for how to measure.
+- **The same evening and the next day differ.** More than 30 g of alcohol lowers blood pressure for up to about 12 hours, then raises it by about 3.7/2.4 mmHg from 13 hours on [17]. Most people in those trials were healthy young men [17]. A reading taken soon after drinking can look better than your usual level. See [High blood pressure](high-blood-pressure.md) for how to measure.
 
 ### Triglycerides and cholesterol
 
-- **Triglycerides.** The American College of Cardiology estimates that drinking an ounce (about 28 g) of alcohol a day goes with triglycerides 5 to 10% higher, and that alcohol with a meal high in saturated fat pushes them up further [14]. A review of short trials, mostly in healthy people, found no clear rise overall; only the two studies above 60 g a day showed one, of about 0.27 mmol/L (24 mg/dL) [19]. This suggests that small amounts barely move normal triglycerides, but people whose level is already high can see a marked rise [14].
-- **How US advice changes with your level.** Below 500 mg/dL (5.6 mmol/L), limit alcohol to at most 2 drinks a day for men and 1 for women [14], and consider cutting back to very little or none [13]. From 500 mg/dL, stop drinking completely, because very high triglycerides can inflame the pancreas [13][14]. Alcohol itself also raises the risk of pancreatitis [20].
+- **Triglycerides.** The American College of Cardiology estimates that drinking an ounce of alcohol a day (roughly two US drinks) goes with triglycerides 5 to 10% higher, and that alcohol with a meal high in saturated fat pushes them up further [14]. A review of short trials, mostly in healthy people, found no clear rise overall; only the two studies above 60 g a day showed one, of about 0.27 mmol/L (24 mg/dL) [19]. This suggests that small amounts barely move normal triglycerides, but people whose level is already high can see a marked rise with heavy drinking [14]. In a small review of trials in type 2 diabetes, light to moderate drinking went with lower triglycerides [22], so the evidence on small amounts is mixed.
+- **How US advice changes with your level.** Below 500 mg/dL (5.6 mmol/L), the limit is 2 drinks a day for men and 1 for women [14]. From 150 to 499 mg/dL (1.7 to 5.6 mmol/L), consider very little or none [13]. From 500 mg/dL, stop drinking completely, because very high triglycerides can inflame the pancreas [13][14]. Heavy drinking also raises the risk of pancreatitis by itself [20].
 - **LDL cholesterol** didn't change clearly in trials [19].
 - **HDL cholesterol** goes up, by about 0.09 mmol/L (4 mg/dL) [19]. That isn't a reason to drink: a higher HDL doesn't always protect (see [High cholesterol](high-cholesterol.md)).
 
@@ -95,12 +95,13 @@ In US terms, heavy drinking generally means 3 to 4 or more drinks a day, and bin
 ### Heart attacks, strokes and heart rhythm
 
 - **Heart disease.** Many long-term studies show fewer heart attacks in moderate drinkers. A 2024 analysis found the lowest risk at about 23 g a day in studies that compare drinkers with non-drinkers, but no link in genetic studies, and said each type of study is open to bias [21]. A 2026 analysis from the same institute found no clear link once the uncertainty was allowed for [20].
+- **The strongest case the other way.** A 2024 review by the US National Academies found that, compared with never drinking, moderate drinking (up to 2 drinks a day for men and 1 for women) went with fewer deaths overall and from heart disease (moderate certainty) and fewer non-fatal heart attacks and strokes (low certainty), but more breast cancer (moderate certainty) [37]. It rests on observational studies, in which light drinkers can differ from non-drinkers in other ways.
 - **What guidelines make of it.** The 2026 US prevention guideline says that starting to drink at any level for heart health brings no benefit [9]. In 2025 the American Heart Association called the evidence on one or two drinks a day mixed, and tied heavy and binge drinking to high blood pressure, stroke, heart failure and heart muscle disease [10].
 - **Atrial fibrillation,** an irregular heartbeat, becomes more likely as you drink more, by about 27% at 38 g a day [20]. In a trial of 140 people with atrial fibrillation who drank about 16 drinks a week, it came back in 53% of those asked to stop and 73% of those who carried on, over six months [29].
 
 ### Cancer, weight and the rest
 
-Risks beyond the three conditions matter to the choice. A 2026 review of 843 studies linked current drinking, from the lowest amounts, to 10 cancers, including breast and bowel cancer, and to liver disease and pancreatitis [20]. WHO's European office says no studies show that any possible benefit for the heart or type 2 diabetes outweighs the cancer risk [7].
+Risks beyond the three conditions matter to the choice. A 2026 review of 843 studies linked drinking to 10 cancers, with the risk of major ones such as breast and bowel cancer rising from the lowest amounts. It also linked drinking to liver disease and, mainly at higher amounts, pancreatitis [20]. WHO's European office says no studies show that any possible benefit for the heart or type 2 diabetes outweighs the cancer risk [7].
 
 Alcohol has 7 kcal per gram, nearly as much as fat. A pint of 5% beer has up to about 220 kcal, and a 175 ml glass of 12% wine up to about 160 [30]. See [Losing weight](losing-weight.md).
 
@@ -134,7 +135,7 @@ Alcohol has 7 kcal per gram, nearly as much as fat. A pint of 5% beer has up to 
 
 ### Stopping safely
 
-If you drink heavily most days, your body may have come to depend on alcohol, and stopping overnight can harm you [24]. Signs include waking up anxious, sweating, mild shaking, and feeling or being sick in the morning [24]. Don't stop on your own. A doctor or alcohol service can plan it with you and may give you medicine to help [24]. Hallucinations, severe shaking or a seizure need emergency care [24].
+If you drink heavily most days, your body may have come to depend on alcohol, and stopping overnight can harm you [24]. Signs include waking up anxious, sweating, mild shaking, and feeling or being sick in the morning [24]. Don't stop or cut down on your own [36]. A doctor or alcohol service can plan it with you and may give you medicine to help [24]. Hallucinations, confusion, severe shaking, extreme restlessness or a seizure need emergency care [24][36].
 
 ### Medicine interactions
 
@@ -160,7 +161,7 @@ These come from official patient information and guidelines only. Your pharmacis
 
 ## Sources
 
-1. **International Society of Hypertension.** Stergiou GS, Kario K, Aristizabal D, et al. 2026 International Society of Hypertension Global Hypertension Practice Guidelines. J Hypertens 2026;44:2157–2188, doi:10.1097/HJH.0000000000004451. https://www.ovid.com/jnls/jhypertension/fulltext/10.1097/hjh.0000000000004451~2026-international-society-of-hypertension-global. Read 2026-12-29: the passages on alcohol and Figure 5. Supports avoiding alcohol or keeping to 2 standard drinks a week, and avoiding binges.
+1. **International Society of Hypertension.** Stergiou GS, Kario K, Aristizabal D, et al. 2026 International Society of Hypertension Global Hypertension Practice Guidelines. J Hypertens 2026;44:2157–2188, doi:10.1097/HJH.0000000000004451. https://www.ovid.com/jnls/jhypertension/fulltext/10.1097/hjh.0000000000004451~2026-international-society-of-hypertension-global. Read in a browser 2026-12-29: the passages on alcohol and Figure 5, an image that holds the lifestyle advice. Supports avoiding alcohol or keeping to 2 standard drinks a week, and avoiding binges.
 2. **American Heart Association.** New high blood pressure guideline emphasizes prevention, early treatment to reduce CVD risk, news release on the 2025 AHA/ACC guideline (doi:10.1161/HYP.0000000000000249). 14 August 2025. https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk. Read 2026-12-29; the full guideline was not opened. Supports the US blood pressure limits.
 3. **European Society of Cardiology.** 2024 ESC Guidelines for the management of elevated blood pressure and hypertension (McEvoy JW et al., Eur Heart J 2024;45:3912–4018, doi:10.1093/eurheartj/ehae178). Institutional repository copy, https://repisalud.isciii.es/bitstreams/4fe1933e-3844-454d-9cef-4a64b5debafe/download. Read 2026-12-29: the table of revised recommendations; the section on alcohol (8.2.4) was beyond the part that could be read. Supports the limit of about 100 g a week and preferring none (class I, level B).
 4. **Canadian Centre on Substance Use and Addiction.** Canada's Guidance on Alcohol and Health: final report. January 2023. https://www.ccsa.ca/sites/default/files/2023-01/Canada%27s%20Guidance%20on%20Alcohol%20and%20Health%20Final%20Report.pdf. Read 2026-12-29, the first five-sixths. Supports the risk bands, the limit per occasion, drink size, pregnancy and breastfeeding, and the diabetes findings by sex.
@@ -181,7 +182,7 @@ These come from official patient information and guidelines only. Your pharmacis
 19. **Brien SE, Ronksley PE, Turner BJ, Mukamal KJ, Ghali WA.** Effect of alcohol consumption on biological markers associated with risk of coronary heart disease: systematic review and meta-analysis of interventional studies. BMJ 2011;342:d636, doi:10.1136/bmj.d636. https://pmc.ncbi.nlm.nih.gov/articles/PMC3043110. Read 2026-12-29, the first five-sixths. Supports the effects on triglycerides, LDL and HDL.
 20. **Dai X, Nicholson SI, Lawlor HR, et al.** Health effects associated with alcohol consumption: a Burden of Proof study. Nat Health 2026, doi:10.1038/s44360-026-00139-5. https://pmc.ncbi.nlm.nih.gov/articles/PMC13533843/. Read 2026-12-29, the first five-sixths. Supports the links with cancers, pancreatitis, liver disease, atrial fibrillation, type 2 diabetes and heart disease, and what genetic studies show.
 21. **Carr S, Bryazka D, McLaughlin SA, et al.** A burden of proof study on alcohol consumption and ischemic heart disease. Nat Commun 2024;15:4082, doi:10.1038/s41467-024-47632-7. https://pmc.ncbi.nlm.nih.gov/articles/PMC11094064/. Read 2026-12-29, the first five-sixths. Supports the difference between ordinary and genetic studies of heart disease.
-22. **Diabetologia (journal).** Analysis of alcohol consumption in people with type 2 diabetes, news release on a review of 10 randomised trials presented at the European Association for the Study of Diabetes. September 2019. https://www.eurekalert.org/news-releases/844357. Read 2026-12-29; the paper itself was not opened. Supports no clear effect on fasting glucose or HbA1c.
+22. **Diabetologia (journal).** Analysis of alcohol consumption in people with type 2 diabetes, news release on a review of 10 randomised trials presented at the European Association for the Study of Diabetes. September 2019. https://www.eurekalert.org/news-releases/844357. Read 2026-12-29; the paper itself was not opened. Supports no clear effect on fasting glucose or HbA1c, and lower triglycerides.
 23. **Diabetes UK.** Alcohol and diabetes. Last reviewed 17 December 2026. https://www.diabetes.org.uk/living-with-diabetes/eating/what-to-drink-with-diabetes/alcohol-and-diabetes. Read 2026-12-29. Supports the timing and signs of low sugar, carbohydrate in drinks, low-alcohol wine, and the safety steps.
 24. **NHS (UK).** Alcohol support. Last reviewed 17 August 2026. https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/. Read 2026-12-29. Supports the advice on dependence, withdrawal and emergencies.
 25. **NHS (UK).** Alcohol units. Last reviewed 27 August 2024. https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/. Read 2026-12-29. Supports the unit, its formula and examples.
@@ -195,10 +196,14 @@ These come from official patient information and guidelines only. Your pharmacis
 33. **NHS (UK).** Common questions about metformin. https://www.nhs.uk/medicines/metformin/common-questions-about-metformin/. Read 2026-12-29. Supports the advice on alcohol.
 34. **NHS (UK).** Statins: considerations. https://www.nhs.uk/medicines/statins/considerations. Read 2026-12-29. Supports the advice on alcohol.
 35. **NHS (UK).** Common questions about warfarin. https://www.nhs.uk/medicines/warfarin/common-questions-about-warfarin. Read 2026-12-29. Supports the advice on alcohol.
+36. **NHS (UK).** Alcohol use disorder. Last reviewed 24 April 2026. https://www.nhs.uk/conditions/alcohol-use-disorder/. Read 2026-12-29. Supports getting medical help before stopping or cutting down, and the emergency signs.
+37. **US National Academies of Sciences, Engineering, and Medicine.** New report reviews evidence on moderate alcohol consumption and health impacts, news release. 17 December 2024. https://www.nationalacademies.org/news/2024/12/new-report-reviews-evidence-on-moderate-alcohol-consumption-and-health-impacts. Read 2026-12-29; the report itself was not opened. Supports the links with deaths, heart attacks, strokes and breast cancer, and their certainty.
+38. **Cecchini M, Filippini T, Whelton PK, et al.** Alcohol intake and risk of hypertension: a systematic review and dose-response meta-analysis of nonexperimental cohort studies. Hypertension 2024;81:1701–1715, doi:10.1161/HYPERTENSIONAHA.124.22703. https://pmc.ncbi.nlm.nih.gov/articles/PMC11251509/. Read 2026-12-29. Supports the risk of high blood pressure by amount in women and men.
 
 ## What could change this
 
 - **Trials of stopping in light drinkers with high blood pressure.** None were found in the main review [15], and they would settle the biggest open question here.
+- **UNATI,** a trial in Spain that randomly assigns more than 10,000 drinkers to advice to stop or to drink moderately. The project ends in November 2028 ([European Commission](https://cordis.europa.eu/project/id/101097681)).
 - **Full texts not yet read:** the 2026 US prevention guideline [9], the 2025 US blood pressure guideline [2] and the 2026 US cholesterol guideline [13].
 - **New national limits.** The UK's date from 2016 [5] and Australia's from 2020 [6], and the limits since set by Canada and the International Society of Hypertension are much lower [1][4].
 - **Diabetes Canada's limits** [12] may change to match Canada's 2023 guidance [4].
