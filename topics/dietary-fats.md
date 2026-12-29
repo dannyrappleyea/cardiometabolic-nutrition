@@ -4,7 +4,7 @@ Researched: 2026-12   Re-check by: 2027-12
 
 ## In one page
 
-**What this is.** The kind of fat you eat matters more for your heart than the total. Saturated fat (butter, fatty and processed meat, cream, pastries, coconut and palm oil) raises LDL cholesterol. Unsaturated fat (most liquid plant oils, nuts, seeds, avocado and oily fish) lowers it when it takes saturated fat's place [1][4][14]. For anyone with high cholesterol, that swap is the main thing to do about fat. It also helps blood sugar a little. It does little for blood pressure. [High cholesterol](high-cholesterol.md) explains LDL, and [Healthy eating patterns](healthy-eating-patterns.md) shows whole ways of eating that have the swap built in.
+**What this is.** The kind of fat you eat matters more for your heart than the total. Saturated fat (butter, fatty and processed meat, cream, pastries, coconut and palm oil [1][28]) raises LDL cholesterol. Unsaturated fat (most liquid plant oils, nuts, seeds, avocado and oily fish) lowers it when it takes saturated fat's place [4][14]. For anyone with high cholesterol, that swap is the main thing to do about fat. It also helps blood sugar a little [20]. It does little for blood pressure [15]. [High cholesterol](high-cholesterol.md) explains LDL, and [Healthy eating patterns](healthy-eating-patterns.md) shows whole ways of eating that have the swap built in.
 
 **How much.**
 
@@ -12,12 +12,12 @@ Researched: 2026-12   Re-check by: 2027-12
 |---|---|---|
 | WHO | 10% or less, from age 2 [1] | 1% or less [1] |
 | US | No more than 10% (dietary guidelines) [5]. The heart association says that people who follow its pattern are unlikely to go over 10% [4] | Avoid (diabetes guideline) [7] |
-| UK, everyone | No more than about 10%, as an average for the population [9] | No more than about 5 g a day [27] |
+| UK, from age 5 | No more than about 10%, as an average for the population [9] | No more than about 5 g a day for adults [27] |
 | UK, with heart disease or at high risk of it | 7% or less [8] | |
 | Europe | Under 10%, or under 7% if your cholesterol is high [10] | Avoid [10] |
 | Australia (heart foundation) | Under 10% [11] | Under 1% [11] |
 
-On 2,000 calories a day, 10% is about 22 g of saturated fat and 7% is about 16 g.
+On 2,000 calories a day, 10% is about 22 g of saturated fat and 7% is about 16 g. Food labels use slightly different daily figures: under 20 g in the US [28], and 20 g for women and 30 g for men in the UK [27].
 
 **What you swap in decides what you gain.**
 
@@ -27,20 +27,20 @@ On 2,000 calories a day, 10% is about 22 g of saturated fat and 7% is about 16 g
 | **Monounsaturated fat** (olive and rapeseed oil, avocado, almonds, peanuts) | Falls about 0.21 mmol/L (8 mg/dL) | Unclear, with few trials [2][15] |
 | **Carbohydrate** | Falls about 0.17 mmol/L (6 mg/dL), but triglycerides rise [9] | Mixed [9][15]. Choose whole grains, vegetables, fruit and beans [1], not refined carbohydrate [7] |
 
-**How sure the evidence is.** High that the swap lowers LDL [14]. Moderate, at best, that it prevents heart attacks and strokes. A Cochrane review found about 17% fewer events, or 15 fewer for every 1,000 people over about 4 years, but no clear fall in deaths [15]. A newer review found that the benefit was too small to matter over 5 years for people at low risk, and possibly important for people at high risk [16]. One review found no clear benefit at all [17].
+**How sure the evidence is.** High that the swap lowers LDL [14]. Moderate, at best, that it prevents heart attacks and strokes. A Cochrane review found about 17% fewer events, or 15 fewer for every 1,000 people over about 4 years, but no clear fall in deaths [15]. A newer review found that the benefit was too small to matter over 5 years for people at low risk, and may be important for people at high risk [16]. Another review found no clear benefit [17].
 
 **What to do.**
 - **Cook with a liquid plant oil** such as olive, rapeseed (canola), sunflower or soybean, in place of butter, ghee, lard, tallow, coconut or palm oil [4][8][11].
 - **Swap, don't only cut.** Put nuts, seeds, beans or fish where fatty or processed meat was, and fruit or nuts where biscuits and cake were [4][28][31].
 - **Read the label.** In the UK, more than 5 g of saturated fat per 100 g is high and 1.5 g or less is low [27]. In the US, 20% of the Daily Value or more per serving is high and 5% or less is low [28].
-- **Eat fish twice a week,** one of them oily, such as salmon, sardines or mackerel [27].
-- **Don't fear seed oils.** Trials haven't shown that they cause inflammation or harm [18][19].
+- **Eat fish twice a week,** one of them oily, such as salmon, sardines or mackerel [27]. The UK sets an upper limit for women who may have a baby one day (see Who this changes for) [35].
+- **You don't need to avoid seed oils.** Taken together, trials don't show that they raise inflammation or deaths [18][19], though one older trial did find more deaths (see Going deeper) [32].
 - **Don't rely on fish oil capsules** to protect your heart [4][7][8].
 
 **When to talk to your care team.**
-- **Before changing your fat intake on your own,** if your triglycerides are very high (500 mg/dL, or 5.6 mmol/L, or more). You may need much less fat of every kind, healthy oils included, to avoid an inflamed pancreas [25].
+- **Before changing your fat intake on your own,** if your triglycerides are very high (500 mg/dL, or 5.6 mmol/L, or more). You may need much less fat of every kind, healthy oils included [25], because very high levels can inflame the pancreas (see [High cholesterol](high-cholesterol.md)).
 - **Before taking fish oil or omega-3 capsules,** if you have heart disease or an irregular heartbeat, or take warfarin or blood pressure medicine [23][26].
-- **Don't stop or skip a cholesterol medicine** because you've changed what you eat. Diet lowers LDL by much less than a statin does [17].
+- **Don't stop or skip a cholesterol medicine** because you've changed what you eat. This swap lowers LDL by much less than a statin does [17].
 
 ## Going deeper
 
@@ -50,17 +50,17 @@ Every fat or oil is a mixture, named for the kind it has most of. All of them ha
 
 | Kind | Where it is [27][28] | What it does |
 |---|---|---|
-| **Saturated** | Butter, ghee, lard, tallow, cream, hard cheese, fatty and processed meat, pastries, biscuits, chocolate, coconut and palm oil | Raises LDL cholesterol [1][14] |
+| **Saturated** | Butter, ghee, lard, tallow, cream, hard cheese, fatty and processed meat, pastries, biscuits, chocolate, coconut and palm oil | Raises LDL cholesterol [4][14] |
 | **Monounsaturated** | Olive and rapeseed oil, avocado, almonds, peanuts | Lowers LDL when it replaces saturated fat [14] |
 | **Polyunsaturated, omega-6** | Sunflower, corn, soybean and rapeseed oil, walnuts | Lowers LDL the most when it replaces saturated fat [4][14] |
 | **Polyunsaturated, omega-3** | Oily fish; flaxseed, rapeseed oil and walnuts (a plant form) | Lowers triglycerides at supplement doses [22] |
-| **Industrial trans** | Partially hydrogenated oils: some hard margarines, shortening, fried and baked foods | Raises LDL and the risk of heart disease. No known benefit [2][3] |
+| **Trans** | Industrial: partially hydrogenated oils in some hard margarines, shortening, fried and baked foods. Natural: small amounts in beef, lamb and dairy [3] | Raises LDL and the risk of heart disease. No known benefit [2][3] |
 
 **Total fat matters less.** WHO still advises adults to keep total fat to 30% of calories or less [1], and the UK says the same for people with heart disease or at high risk of it [8]. The US heart association's 2026 guidance sets no total [4].
 
 ### What the swap does for each condition
 
-**Cholesterol.** The figures on page one come from a review by Ronald Mensink of 74 tightly controlled feeding studies. It rated the certainty high. The effect was the same whether people started with high or normal cholesterol, and it grew in a straight line with the size of the swap [14]. To compare, one review puts the LDL drop on a statin at about 50 mg/dL [17]. So the food swap is worth making and is rarely a substitute for medicine you need.
+**Cholesterol.** The figures on page one come from a review by Ronald Mensink of 74 tightly controlled feeding studies. It rated the certainty high. The effect was the same whether people started with high or normal cholesterol, and it grew in a straight line with the size of the swap [14]. To compare, one review puts the LDL drop on a statin at about 50 mg/dL [17]. So the food swap is worth making, but it doesn't take the place of a medicine you've been prescribed.
 
 **Triglycerides.** Replacing saturated fat with carbohydrate raises triglycerides [9]. For moderately raised triglycerides, the American College of Cardiology still allows 30 to 35% of calories from fat, low in saturated fat, and puts its limits on sugar, starch and alcohol [25]. Very high triglycerides are different: see Who this changes for.
 
@@ -74,10 +74,12 @@ This is where the argument is, and the reviews use many of the same trials, seve
 
 - **Cochrane, 2020** (15 trials, about 56,700 people). Eating less saturated fat for at least 2 years cut heart and stroke events by about 17% (risk ratio 0.83, 95% confidence interval 0.70 to 0.98; moderate certainty). In numbers, 70 events against 85 for every 1,000 people. The more cholesterol fell, the greater the benefit. Deaths didn't clearly change. Counting only the trials least open to bias, the effect shrank to 0.96 and was no longer clear [15].
 - **Annals of Internal Medicine, 2026** (17 trials, 66,337 people, searched to July 2025). No single result was clear for everyone: deaths 0.96, heart deaths 0.93, non-fatal heart attacks 0.86 and strokes 0.83, each with a range that includes no effect. Replacing saturated fat with polyunsaturated fat did cut non-fatal heart attacks by about 25% (0.75, 0.58 to 0.99). The gain fell below the reviewers' line for "important" in people at low risk, and passed it in people at high risk [16].
-- **A Japanese review, 2025** (9 trials, 13,532 people). It found no clear effect on deaths or heart attacks (heart attacks 0.85, 0.71 to 1.02) and concluded that cutting saturated fat can't be recommended for prevention. It left out the largest trial, because that one cut total fat, and two hospital trials from Finland, because people weren't assigned at random. The lead author declares shares in LOCABO Inc. [17].
+- **A Japanese review, 2025** (9 trials, 13,532 people). It found no clear effect on deaths (1.01, 0.89 to 1.14) or heart attacks (0.85, 0.71 to 1.02) and concluded that cutting saturated fat can't be recommended for prevention. It left out the largest trial, because that one cut total fat, and two hospital trials from Finland, because people weren't assigned at random. The lead author declares shares in LOCABO Inc. [17].
 - **WHO's evidence review** found that the benefit showed when polyunsaturated fat was the replacement (0.73, 0.58 to 0.92), not with other replacements [2].
+- **Two older trials cut the other way.** In Sydney, 458 men with heart disease took part in a trial that swapped animal fat and common margarine for safflower oil and safflower margarine. More of the men who swapped died (17.6% against 11.8%) [32]. In Minnesota, corn oil in place of saturated fat lowered cholesterol by about 14% but not deaths, though only about a quarter of people stayed in the trial for a year or more [33]. Both are among the trials the Japanese review pooled [17].
+- **Studies that follow people over time** mostly find no clear link between saturated fat on its own and heart disease, but lower risk where polyunsaturated fat takes its place: about 11 to 13% less heart disease for every 5% of calories swapped. A 2026 overview of 31 publications says so, and it was part-funded by The Nutrition Coalition, whose director is an author and has written a book on saturated fat [34]. These studies can't prove cause.
 
-**How to read this.** All these reviews lean the same way, towards somewhat fewer heart attacks, and differ on whether it is certain. Three points explain why guidelines keep the advice: LDL is a proven cause of heart disease (see [High cholesterol](high-cholesterol.md)), the swap reliably lowers it [14], and the clearest gain is where the swap is for polyunsaturated fat [2][9][16]. The trials ran for a few years and mostly tested people who weren't taking statins [17], so they can't show what decades of the swap would do. If you already have heart disease or are at high risk, you have the most to gain [16].
+**How to read this.** The trial reviews lean the same way for heart attacks, towards somewhat fewer, and differ on whether that is certain. None shows a clear fall in deaths. Three points explain why guidelines keep the advice: LDL is a proven cause of heart disease (see [High cholesterol](high-cholesterol.md)), the swap reliably lowers it [14], and the clearest gain is where the swap is for polyunsaturated fat [2][9][16]. The trials ran for a few years and mostly tested people who weren't taking statins [17], so they can't show what decades of the swap would do. If you already have heart disease or are at high risk, you probably have the most to gain (low to moderate certainty) [16].
 
 ### Oils, butter, dairy, eggs and fish
 
@@ -88,21 +90,23 @@ This is where the argument is, and the reviews use many of the same trials, seve
 | Safflower oil | 0.42 mmol/L (16 mg/dL) |
 | Rapeseed (canola) oil | 0.36 mmol/L (14 mg/dL) |
 | Sunflower oil | 0.34 mmol/L (13 mg/dL) |
+| Corn oil | 0.33 mmol/L (13 mg/dL) |
 | Soybean oil | 0.29 mmol/L (11 mg/dL) |
 | Beef fat | 0.28 mmol/L (11 mg/dL) |
 | Olive oil | 0.25 mmol/L (10 mg/dL) |
 | Palm oil | 0.24 mmol/L (9 mg/dL) |
 | Coconut oil | 0.23 mmol/L (9 mg/dL) |
+| Lard | 0.08 mmol/L (3 mg/dL), not a clear difference |
 
-Butter came out worst. The middle of the list is too close to rank, so don't read beef fat as better than olive oil. Olive oil's place in heart advice rests on trials of Mediterranean eating with fewer heart events (see [Healthy eating patterns](healthy-eating-patterns.md)), which none of the solid fats has.
+Butter and lard came out worst. The middle of the list is too close to rank, so don't read beef fat as better than olive oil. Olive oil's place in heart advice rests on trials of Mediterranean eating with fewer heart events (see [Healthy eating patterns](healthy-eating-patterns.md)), which none of the solid fats has.
 
-- **Seed oils** (sunflower, soybean, corn, rapeseed). In a Cochrane review of 19 trials, eating more omega-6 fat lowered total cholesterol, with no clear effect on deaths or strokes and possibly fewer heart attacks (low certainty) [18]. A 2026 review of 9 small trials found no rise in the main markers of inflammation [19]. Neither proves a large benefit, and neither shows the harm that is often claimed.
+- **Seed oils** (sunflower, soybean, corn, rapeseed). In a Cochrane review of 19 trials, eating more omega-6 fat lowered total cholesterol (high certainty). LDL itself, measured in few trials, barely changed. There was no clear effect on deaths and possibly fewer heart attacks (both low certainty), and too little evidence on strokes [18]. A review of 30 trials in 1,377 adults found that linoleic acid, the main omega-6 fat, didn't clearly raise any marker of inflammation, though one marker, CRP, may rise with very large increases [19]. The Sydney trial above is the main evidence on the other side [32].
 - **Coconut oil** raised LDL by about 0.27 mmol/L (10 mg/dL) compared with other plant oils across 16 trials. It also raised HDL. No trial has followed heart attacks [13].
 - **Heating.** Most liquid oils are fine for everyday cooking. The British Heart Foundation suggests refined olive, rapeseed or peanut oil for high heat, keeping sunflower and corn oil for low to medium heat, and not reusing oil [24].
 
-**Dairy.** Butter raises LDL [4][12]. Cheese raises it less than butter with a similar mix of fats does [6], though more than unsaturated fat does [29]. Studies that follow people over time show little difference in heart disease between regular and low-fat dairy [6]. That finding comes from a workshop paid for by the Dutch dairy industry, though the US heart association also calls the question debated [4].
+**Dairy.** Butter raises LDL [4][12]. Cheese raises it less than butter with a similar mix of fats does [6], though more than unsaturated fat does [29]. Studies that follow people over time show little difference in heart disease between regular and low-fat dairy, with a possible exception: regular-fat milk may go with slightly higher risk [6]. That finding comes from a workshop paid for by the Dutch dairy industry, though the US heart association also calls the question debated [4].
 
-**Eggs.** Cholesterol in food matters less than saturated fat, and is no longer a main target for most people [4]. The US heart association says that eggs in moderation can fit a healthy pattern [4]. Australia sets no limit for most people, and up to 7 a week for people with type 2 diabetes or who need to lower LDL [11].
+**Eggs.** Cholesterol in food matters less than saturated fat, and is no longer a main target for most people [4]. The US heart association says that eggs in moderation can fit a healthy pattern [4]. Australia sets no limit for most people, no more than 7 a week with type 2 diabetes, and fewer than 7 for people who need to lower LDL [11].
 
 **Fish and fish oil.** People who eat more fish that isn't fried have fewer heart attacks, though that could be because it takes the place of meat [4]. Capsules are different. A Cochrane review of 86 trials in 162,796 people found that long-chain omega-3, mostly from capsules, had little or no effect on heart and stroke events (0.96, 0.92 to 1.01) or deaths (0.97, 0.93 to 1.01), both with high certainty. It lowered triglycerides by about 15% and may slightly reduce heart disease deaths [22]. Prescription omega-3 is a separate matter: see [High cholesterol](high-cholesterol.md).
 
@@ -110,7 +114,7 @@ Butter came out worst. The middle of the list is too close to rank, so don't rea
 
 ### Where authorities agree and differ
 
-**They agree** on keeping saturated fat to about 10% of calories or less, on putting unsaturated fat in its place, and on avoiding industrial trans fat [1][5][7][9][10][11].
+**Most agree** on keeping saturated fat to about 10% of calories or less [1][4][5][9][10][11], on putting unsaturated fat in its place [1][4][7][8][9][10][11], and on keeping trans fat very low [1][7][10][11]. The US dietary guidelines share the 10% limit, but say more research is needed on which fats are best [5].
 
 **They differ** on six things.
 
@@ -142,20 +146,20 @@ Butter came out worst. The middle of the list is too close to rank, so don't rea
 
 These come from official safety notices, guidelines and one reference manual. Your care team or pharmacist can check your own medicines.
 
-- **Omega-3 and heart rhythm.** Europe's medicines regulator found that prescription omega-3 raises the risk of atrial fibrillation (an irregular heartbeat) in people with heart disease or its risk factors, more so at higher doses, and most at 4 g a day. It says to stop the medicine for good if this happens [23]. The US heart association says fish oil supplements may do the same in some people [4].
-- **Omega-3 and warfarin.** Fish oil may add to warfarin's effect, though some studies found no extra bleeding [26].
+- **Omega-3 and heart rhythm.** Europe's medicines regulator found that prescription omega-3 raises the risk of atrial fibrillation (an irregular heartbeat) in people with heart disease or its risk factors, more so at higher doses, and most at 4 g a day. It tells doctors to end the treatment for good if this happens [23]. The US heart association says fish oil supplements may do the same in some people [4]. If you notice an irregular or racing heartbeat, contact your care team promptly rather than deciding alone.
+- **Omega-3 and warfarin.** Fish oil may add to warfarin's effect, though some studies found no extra bleeding. Bleeding risk rises above 3 g a day of the active omega-3s [26].
 - **Omega-3 and blood pressure medicine.** Fish oil may lower blood pressure a little further [26].
 - **Olive oil and warfarin.** See the vitamin K advice in [Healthy eating patterns](healthy-eating-patterns.md).
 - **Plant sterol products.** The UK advises against them for preventing heart disease [8], while Europe's leaflet recommends 2 g a day to lower LDL [10]. Ask before you buy.
 
 ### Who this changes for
 
-- **Very high triglycerides.** From 500 mg/dL (5.6 mmol/L), the American College of Cardiology advises a low-fat or very low-fat diet. From 1,000 mg/dL (11.3 mmol/L), it advises a very low-fat diet of 10 to 15% of calories, no alcohol, and sometimes even less fat for a time [25]. This limits healthy oils too, and needs a care team and a dietitian.
-- **Heart disease, or a high risk of it.** You have the most to gain from the swap [16], and the UK's 7% limit is meant for you [8].
+- **Very high triglycerides.** From 500 mg/dL (5.6 mmol/L), the American College of Cardiology advises a low-fat diet, or a very low-fat one for some people. That is earlier than the level of 10 mmol/L (880 mg/dL) that Europe flags for pancreatitis risk (see [High cholesterol](high-cholesterol.md)). From 1,000 mg/dL (11.3 mmol/L), it advises a very low-fat diet of 10 to 15% of calories, no alcohol, and sometimes even less fat for a time [25]. This limits healthy oils too, and needs a care team and a dietitian.
+- **Heart disease, or a high risk of it.** You probably have the most to gain from the swap [16], and the UK's 7% limit is meant for you [8].
 - **Type 2 diabetes.** The same swap helps your heart and blood sugar [7][20]. Australia suggests no more than 7 eggs a week [11].
 - **Ketogenic and very low-carbohydrate diets** can bring a lot of saturated fat. If you follow one, ask for a cholesterol check. See [Healthy eating patterns](healthy-eating-patterns.md) for the other cautions.
 - **Children.** WHO's limits start at age 2 [1]. The UK's apply in full from age 5, with a flexible approach from 2 to 5 [31]. Young children need enough energy, so ask before cutting fat.
-- **Pregnancy and breastfeeding.** Choose fish low in mercury, such as salmon, sardines and trout [5]. One manual advises against fish-derived omega-3 capsules [26]. Ask your care team.
+- **Pregnancy and breastfeeding.** Choose fish low in mercury, such as salmon, sardines and trout [5]. The UK advises no more than 2 portions of oily fish a week, also for girls and for any woman who may have a baby one day [35]. One manual advises against fish-derived omega-3 capsules [26]. Ask your care team.
 - **An eating disorder, now or in the past.** Counting grams can do harm. Use the food swaps, and talk to your care team first. See [Losing weight](losing-weight.md).
 
 ## Sources
@@ -176,9 +180,9 @@ These come from official safety notices, guidelines and one reference manual. Yo
 14. **Food Standards Australia New Zealand.** Systematic review of the evidence for relationships between saturated, cis-monounsaturated, cis-polyunsaturated fatty acids and selected individual fatty acids, and blood cholesterol concentration. July 2016. https://www.foodstandards.gov.au/sites/default/files/consumer/labelling/nutrition/Documents/Systematic%20review%20fatty%20acids%20cholesterol.pdf. Read 2026-12-29, except its last pages. A government assessment of the review R. P. Mensink made for WHO. Supports the change in LDL per 1% of calories swapped, multiplied by 5 here, the high certainty, and the same effect across cholesterol levels.
 15. **Cochrane.** Hooper L, Martin N, Jimoh OF, Kirk C, Foster E, Abdelhamid AS. Reduction in saturated fat intake for cardiovascular disease. Cochrane Database Syst Rev 2020;8:CD011737, doi:10.1002/14651858.CD011737.pub3. https://pmc.ncbi.nlm.nih.gov/articles/PMC8092457. Read 2026-12-29. Its search ends in October 2019. Supports the effect on events and deaths, the numbers per 1,000, the low-bias analysis, replacements and blood pressure.
 16. **Steen JP, Klatt KC, Chang Y, et al.** Effect of interventions aimed at reducing or modifying saturated fat intake on cholesterol, mortality, and major cardiovascular events: a risk stratified systematic review of randomized trials. Ann Intern Med 2026;179(2), doi:10.7326/ANNALS-25-02229. Abstract read at https://read.qxmd.com/read/41397264/effect-of-interventions-aimed-at-reducing-or-modifying-saturated-fat-intake-on-cholesterol-mortality-and-major-cardiovascular-events-a-risk-stratified-systematic-review-of-randomized-trials, with the American College of Cardiology's summary, https://www.acc.org/latest-in-cardiology/journal-scans/2026/01/07/14/20/reducing-saturated-fat, both 2026-12-29. The paper itself couldn't be opened. Supports the results overall, by starting risk and for polyunsaturated fat.
-17. **Yamada S, Shirai T, Inaba S, et al.** Saturated fat restriction for cardiovascular disease prevention: a systematic review and meta-analysis of randomized controlled trials. JMA J 2025;8:395–407, doi:10.31662/jmaj.2024-0324. Read as the authors' preprint, https://assets-eu.researchsquare.com/files/rs-4610120/v1/6ef7296c-e235-424d-b020-56d285c717db.pdf, 2026-12-29; the published version may differ. Supports the counter-evidence, the trials left out, their dates, the declared interest and the size of a statin's effect.
+17. **Yamada S, Shirai T, Inaba S, et al.** Saturated fat restriction for cardiovascular disease prevention: a systematic review and meta-analysis of randomized controlled trials. JMA J 2025;8:395–407, doi:10.31662/jmaj.2024-0324. https://pmc.ncbi.nlm.nih.gov/articles/PMC12095860/. Read 2026-12-29. Supports the counter-evidence, the trials included and left out, their dates, statin use, the declared interest and the size of a statin's effect (background in that paper, not its own finding).
 18. **Cochrane.** Hooper L, Al-Khudairy L, Abdelhamid AS, et al. Omega-6 fats for the primary and secondary prevention of cardiovascular disease. Cochrane Database Syst Rev 2018;11:CD011094. https://pmc.ncbi.nlm.nih.gov/articles/PMC6516799. Read 2026-12-29. Supports the effects of eating more omega-6 fat.
-19. **Huang Z, Zhan X, Jin J, Jin Q.** Regulation of inflammation by omega-3 and omega-6 fatty acids: a meta-analysis of randomized trials. Front Nutr 2026;13, doi:10.3389/fnut.2026.1799601. https://pmc.ncbi.nlm.nih.gov/articles/PMC13185561/. Read 2026-12-29. Nine trials in 504 people. Supports the lack of a rise in inflammation markers.
+19. **Su H, et al.** Dietary linoleic acid intake and blood inflammatory markers: a systematic review and meta-analysis of randomized controlled trials. Food Funct 2017;8:3091–3103, doi:10.1039/c7fo00433h. Abstract read at https://pubmed.ncbi.nlm.nih.gov/28752873/, 2026-12-29. Supports the effect of omega-6 fat on inflammation markers.
 20. **Imamura F, Micha R, Wu JHY, et al.** Effects of saturated fat, polyunsaturated fat, monounsaturated fat, and carbohydrate on glucose-insulin homeostasis: a systematic review and meta-analysis of randomised controlled feeding trials. PLoS Med 2016;13:e1002087. https://pmc.ncbi.nlm.nih.gov/articles/PMC4951141. Read 2026-12-29. Two authors had research support from Unilever. Supports the effects on HbA1c and insulin resistance.
 21. **Chiu S, Bergeron N, Williams PT, et al.** Comparison of the DASH diet and a higher-fat DASH diet on blood pressure and lipids and lipoproteins: a randomized controlled trial. Am J Clin Nutr 2016;103:341–347. https://pmc.ncbi.nlm.nih.gov/articles/PMC4733264. Read 2026-12-29. Part-funded by Dairy Management Inc. A single small trial, used because no review covers the question. Supports the blood pressure result.
 22. **Cochrane.** Abdelhamid AS, Brown TJ, Brainard JS, et al. Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease. Cochrane Database Syst Rev 2020;3:CD003177. https://pubmed.ncbi.nlm.nih.gov/32114706/. Read 2026-12-29. Supports the effects of long-chain omega-3.
@@ -191,6 +195,10 @@ These come from official safety notices, guidelines and one reference manual. Yo
 29. **American College of Cardiology, Prevention of Cardiovascular Disease Section, Nutrition and Lifestyle Work Group.** How do the 2025–2030 Dietary Guidelines for Americans measure up for cardiovascular health? January 2026. https://www.acc.org/Latest-in-Cardiology/Articles/2026/01/27/16/22/How-Do-the-2025-2030-Dietary-Guidelines-For-Americans-Measure-Up-For-Cardiovascular-Health. Read 2026-12-29. Supports the criticism of butter and tallow, and cheese against unsaturated fat.
 30. **Heart and Stroke Foundation of Canada.** Saturated fat, heart disease and stroke, position statement. August 2015. https://heartandstroke.ca/-/media/pdf-files/canada/position-statement/saturatedfat-eng-final.ashx. Read 2026-12-29. Supports Canada's choice not to set a number. Canada's 2021 cholesterol guideline is covered in [High cholesterol](high-cholesterol.md).
 31. **Public Health England.** Reducing saturated fat lowers blood cholesterol and risk of CVD, press release on [9]. 1 August 2019. https://www.gov.uk/government/news/reducing-saturated-fat-lowers-blood-cholesterol-and-risk-of-cvd. Read 2026-12-29. Supports the main sources in the UK, the swaps and the ages the advice applies to.
+32. **Ramsden CE, Zamora D, Leelarthaepin B, et al.** Use of dietary linoleic acid for secondary prevention of coronary heart disease and death: evaluation of recovered data from the Sydney Diet Heart Study and updated meta-analysis. BMJ 2013;346:e8707, doi:10.1136/bmj.e8707. https://pmc.ncbi.nlm.nih.gov/articles/PMC4688426. Read 2026-12-29. A single trial, used as the main evidence against seed oils. Supports the Sydney result.
+33. **Ramsden CE, Zamora D, Majchrzak-Hong S, et al.** Re-evaluation of the traditional diet-heart hypothesis: analysis of recovered data from Minnesota Coronary Experiment (1968-73). BMJ 2016;353:i1246, doi:10.1136/bmj.i1246, corrected 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC4836695. Read 2026-12-29. Supports the Minnesota result and its limits.
+34. **Mansfeldt JM, Abodi M, Brenna JT, et al.** Revisiting the evidence underlying dietary recommendations on saturated fats and cardiovascular disease. Adv Nutr 2026;17:100746. https://www.binasss.sa.cr/nov26/3.pdf. Read 2026-12-29. Part-funded by The Nutrition Coalition, whose director is an author. Supports the results of studies that follow people over time.
+35. **NHS (UK).** Fish and shellfish. Last reviewed 26 June 2026. https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/. Read 2026-12-29. Supports the upper limits on oily fish.
 
 ## What could change this
 
@@ -198,6 +206,7 @@ These come from official safety notices, guidelines and one reference manual. Yo
 - **The 2026 US cholesterol guideline** (ACC/AHA) should be read in full when it can be opened. Its diet advice isn't used here.
 - **Europe's guidelines.** Their own diet chapters should replace the leaflet used here [10].
 - **The Annals review** [16] should be read in full, above all for its results by starting risk.
+- **Fish oil in kidney failure.** In a 2025 trial of 1,228 people on dialysis, 4 g a day cut serious heart and vessel events by 43%. An editorial asks for a second trial first ([American College of Cardiology summary](https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2025/11/12/16/35/PISCES)).
 - **New trials.** The reviewers ask for modern trials of what replaces saturated fat, with monounsaturated fat the biggest gap [16].
 - **Dairy.** No trial has compared regular and low-fat dairy for heart attacks [6].
 
