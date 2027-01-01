@@ -1,8 +1,8 @@
 # Carbohydrates: fibre, whole grains, sugar and low-carb eating
-Status: draft   How sure: moderate
+How sure: moderate
 Researched: 2026-12   Re-check by: 2027-12
 
-## In one page
+## In brief
 
 **What this is.** Carbohydrate is the starch, sugar and fibre in food. Starch and sugar raise blood sugar. Fibre is the part of plants you can't digest, and some kinds slow the rest down [9][23]. Guidelines put the weight on the kind you eat: whole grains, beans, vegetables and whole fruit rather than white bread, sweets and sugary drinks [1][6][8]. The diabetes guidelines set no single best amount, so you don't need to cut carbohydrate out [6][8].
 
@@ -16,7 +16,7 @@ Researched: 2026-12   Re-check by: 2027-12
 | Europe, for diabetes | At least 35 g [8] | Free or added sugars under 10% of calories [8] |
 | Canada | For all adults, 25 g for women and 38 g for men up to age 50, then 21 g and 30 g [9]. For adults with diabetes, 30 to 50 g, as Alberta's health service reports the national guideline [45] | For adults with diabetes, free sugars under 5% of calories, or 10% at most (Alberta) [45] |
 
-Free sugars are those added to food, plus those in honey, syrup and fruit juice. The sugar in whole fruit and plain milk doesn't count [2][3]. Adults in the UK eat about 20 g of fibre a day, so most people have room to add some [4].
+Free sugars are those added to food, plus those in honey, syrup and fruit juice. The sugar in whole fruit and plain milk doesn't count [2][3].
 
 **What it does for each condition.**
 
@@ -28,14 +28,13 @@ Free sugars are those added to food, plus those in honey, syrup and fruit juice.
 
 **Low-carb eating** can lower blood sugar in type 2 diabetes, most clearly in the first 6 months [18][19][20]. By a year or two, most reviews find little or no difference from other diets [6][18][19][21]. It is one option, not a requirement, and it can make some medicines unsafe (see below).
 
-**How sure the evidence is.** Moderate. Trials show that more fibre improves cholesterol and blood sugar, by modest amounts [12][16][17]. People who eat the most fibre have about 15 to 30% fewer early deaths, heart disease deaths and cases of type 2 diabetes than people who eat the least, but that comes from studies that follow people over time, which can't prove cause [11]. No trial found for this topic shows that whole grains or fibre prevent heart attacks or strokes [14][30][44].
+**How sure the evidence is.** Moderate. Trials show that more fibre improves cholesterol and blood sugar, by modest amounts [12][16][17]. People who eat the most fibre have fewer early deaths, heart disease deaths and cases of type 2 diabetes, but that comes from studies that follow people over time, which can't prove cause [11]. No trial found for this topic shows that whole grains or fibre prevent heart attacks or strokes [14][30][44].
 
 **What to do.**
 - **Swap refined for whole.** Choose oats, wholemeal bread, brown rice and wholewheat pasta over white versions [1][4][6].
 - **Eat beans, lentils or chickpeas often.** They improve blood sugar, LDL and blood pressure in trials, though the certainty is low [8].
-- **Drink water in place of sugary drinks** [6]. Each extra can a day goes with about 25% more type 2 diabetes in one large review [22], though a stricter one found a weaker link [46].
-- **Eat fruit whole,** and keep juice to a small glass (150 ml) a day at most [5][8]. The US diabetes guideline goes further and says to choose water over juice [6].
-- **If your LDL is high,** have oats or barley most days [9][16], or ask your care team about psyllium [17]. A bowl of porridge made with 40 g of oats has about 2 g of beta-glucan [47].
+- **Drink water in place of sugary drinks** [6]. Eat fruit whole, and keep juice to a small glass (150 ml) a day at most [5][8]. The US diabetes guideline says to choose water over juice [6].
+- **If your LDL is high,** have oats or barley most days [9][16], or ask your care team about psyllium [17].
 - **Add fibre slowly, with plenty to drink,** so you don't get bloated [25].
 
 **When to talk to your care team.**
@@ -68,7 +67,7 @@ Free sugars are those added to food, plus those in honey, syrup and fruit juice.
 | New type 2 diabetes | 16% | Moderate |
 | Stroke | 22% | Low |
 
-Most of the benefit showed at 25 to 29 g a day, with a hint of more above that [11]. In people who already have diabetes, those eating 35 g a day had about 35% fewer early deaths than those eating 19 g (moderate certainty, two studies) [12].
+Adults in the UK eat about 20 g of fibre a day [4]. Most of the benefit showed at 25 to 29 g a day, with a hint of more above that [11]. In people who already have diabetes, those eating 35 g a day had about 35% fewer early deaths than those eating 19 g (moderate certainty, two studies) [12].
 
 **What trials show.** Trials test cause, but nearly all of these measured risk factors, not heart attacks.
 - **Diabetes and prediabetes.** In 42 trials with 1,789 adults, more fibre lowered HbA1c by about 2 mmol/mol (0.2 percentage points), LDL by 0.17 mmol/L (7 mg/dL) and weight by about half a kilogram. Most lasted 6 to 12 weeks, and results varied a lot [12].
@@ -77,11 +76,11 @@ Most of the benefit showed at 25 to 29 g a day, with a hint of more above that [
 - **Food or supplement.** Both worked about equally well for blood sugar and blood fats [8][12]. The lower death rates were seen with fibre from food [12], and WHO's target counts only the fibre naturally in food [1].
 
 **Lowering LDL with soluble fibre.** This is the best-tested use of a single kind of fibre.
-- **Oats and barley.** In 58 trials, a middle dose of 3.5 g of oat beta-glucan a day lowered LDL by 0.19 mmol/L (7 mg/dL). Industry alone paid for about a third of the trials, and some authors had food industry ties [16].
-- **Psyllium husk** (also called ispaghula). In 28 trials, about 10 g a day lowered LDL by 0.33 mmol/L (13 mg/dL; moderate certainty) [17]. One US patient leaflet says not to take psyllium for more than a week unless your doctor tells you to, so ask before you use it for cholesterol [28].
+- **Oats and barley.** The oat figure above comes from 58 trials, at a middle dose of 3.5 g of beta-glucan a day. A bowl of porridge made with 40 g of oats has about 2 g [47]. Industry alone paid for about a third of the trials, and some authors had food industry ties [16].
+- **Psyllium husk** (also called ispaghula). The figure above comes from 28 trials (moderate certainty) [17]. One US patient leaflet says not to take psyllium for more than a week unless your doctor tells you to, so ask before you use it for cholesterol [28].
 - **All soluble fibre supplements together.** A larger review of 181 trials found a similar fall, about 8 mg/dL (0.21 mmol/L), but rated the certainty very low, because results varied widely and small negative trials may be missing [29].
 
-This adds to cholesterol medicine and doesn't replace it. See [Fats](dietary-fats.md) for the swap that matters most for LDL.
+This adds to cholesterol medicine and doesn't replace it.
 
 ### Whole grains
 
@@ -97,14 +96,14 @@ The evidence depends on whether you look at trials or at long-term studies.
 
 - **Drinks are the clearest problem.** In a 2025 review of studies that follow people over time, each extra serving of sugary drink a day (about 350 ml, or 12 oz) went with 25% more type 2 diabetes. For each extra serving of fruit juice (about 240 ml, or 8 oz), it was 5% (both moderate certainty) [22]. A stricter analysis, which looks for the smallest effect the data support, put the average rise at 8% or more for type 2 diabetes and 2% for heart disease, and called both links weak [46]. In another review, each extra 250 ml of sugary drink a day went with 17% more heart disease (low certainty) [31].
 - **Sugar in food is less clear.** The 2025 review found no higher risk of type 2 diabetes from total sugar or table sugar, and even a slightly lower one. It couldn't separate out sweets or cakes [22]. That isn't a reason to eat more sugar. It suggests that where the sugar comes from matters.
-- **Triglycerides** rise when sugar passes about 10% of calories [8][9]. If yours are very high (500 mg/dL, or 5.6 mmol/L, or more), fat has to come down too, so don't switch to a high-fat, low-carb diet on your own. See [Fats](dietary-fats.md).
+- **Triglycerides** rise when sugar passes about 10% of calories [8][9]. If yours are very high (500 mg/dL, or 5.6 mmol/L, or more), fat has to come down too, and the advice is no alcohol, so don't switch to a high-fat, low-carb diet on your own. See [Fats](dietary-fats.md).
 - **Sweeteners.** WHO advises against using them to control weight or prevent disease, because trials show no lasting benefit and long-term studies hint at harm. The advice is conditional and doesn't cover people who already have diabetes [32]. The US and European diabetes guidelines accept them in place of sugar, in moderation [6][8]. The US dietary guidelines don't recommend any amount [7]. Both US guidelines put water first [6][7].
 
 ### Glycaemic index
 
 The glycaemic index (GI) ranks foods by how fast they raise blood sugar. Beans, whole grains, fruit and vegetables tend to be low [9].
 
-- **For.** In 27 trials with 1,617 people with diabetes, low-GI eating lowered HbA1c by about 0.3 percentage points (high certainty) and LDL by 0.17 mmol/L (7 mg/dL; low certainty) [15]. The review was commissioned for the European guideline, and several authors had food industry ties [15].
+- **For.** In 27 trials with 1,617 people with diabetes, low-GI eating lowered HbA1c (high certainty), by the amount above, and LDL by 0.17 mmol/L (7 mg/dL; low certainty) [15]. The review was commissioned for the European guideline, and several authors had food industry ties [15].
 - **Against.** WHO looked at the evidence and made no recommendation. It found the results inconsistent, and the evidence for fibre and whole foods stronger [33]. The US diabetes guideline calls the evidence mixed [6].
 
 In practice low-GI and high-fibre eating mostly overlap [6]. Choosing whole, high-fibre foods gets you most of the way without looking up numbers.
@@ -131,10 +130,11 @@ In practice low-GI and high-fibre eating mostly overlap [6]. Choosing whole, hig
 
 The newest review is the most favourable. It counted anything under 40% of calories, or under 130 g a day, as low-carb, didn't report 1-year and 2-year results separately, and the diets it compared against varied widely [20]. So it doesn't overturn the others, but it is a reason to look again.
 
-- **Weight.** Reviews in type 2 diabetes differ on the early effect, from about 1.3 kg [21] to 3.5 kg [19] more than other diets at 3 to 6 months. By a year or two there was little or no difference [19][21]. See [Losing weight](losing-weight.md).
+- **Weight.** Reviews in type 2 diabetes differ on the early effect, from about 1.3 kg [21] to 3.5 kg [19] more than other diets at 3 to 6 months. By a year or two there was little or no difference [19][21].
 - **Remission.** At 6 months, 57% of people on low-carb had an HbA1c below 6.5%, against 31% on other diets. Many were still taking diabetes medicine. Counting only people off medicine, there was no clear difference [19].
 - **Triglycerides** fall by about 0.3 mmol/L (27 mg/dL) and stay lower at a year (high certainty) [19].
 - **LDL can rise.** In the BMJ review it was about 0.14 mmol/L (5 mg/dL) higher at a year, though that could be chance [19], and Cochrane found little or no difference at 1 to 2 years [21]. On ketogenic diets, a review of 53 trials found an average rise of about 8 mg/dL (0.21 mmol/L; low certainty). It was about 25 mg/dL (0.64 mmol/L) in people with a BMI of 25 or less, and not clear in people with type 2 diabetes [34].
+- **Compared with Mediterranean eating.** In the Keto-Med trial, 33 adults with prediabetes or type 2 diabetes spent 12 weeks on each of a ketogenic and a Mediterranean diet. HbA1c fell about equally on both. The ketogenic diet lowered triglycerides more but raised LDL by about 10%, while the Mediterranean diet lowered it by about 5%. The ketogenic diet was lower in fibre and several vitamins and minerals, and afterwards people ate closer to the Mediterranean diet [48].
 
 **Is quality or amount the bigger lever?** One review tested them against each other in 10 trials with 499 people, nearly all with type 2 diabetes. More carbohydrate with more fibre beat less carbohydrate with less fibre: HbA1c was 0.5 points lower and LDL 0.16 mmol/L (6 mg/dL) lower (both moderate certainty). The "lower" diets still held 34 to 47% of calories as carbohydrate, so it says little about strict low-carb diets. The newest trial dates from 2012 [35].
 
@@ -144,18 +144,16 @@ The newest review is the most favourable. It counted anything under 40% of calor
 
 **They agree** that carbohydrate should come mainly from high-fibre foods such as whole grains, vegetables, whole fruit and beans [1][6][7][8][10], and that sugary drinks should be rare or avoided [3][6][7][8].
 
-**They differ** on six things.
+**They differ** on five things.
 
-1. **How much fibre.** From WHO's 25 g for adults [1] to 35 g in Europe [8] and 30 to 50 g in Canada [45] for people with diabetes.
+1. **How much fibre.** From 21 g for women over 50 [9] to as much as 50 g with diabetes [45], both in Canada. WHO says at least 25 g for all adults [1].
 2. **How much carbohydrate.** The UK keeps about half of calories as the average for the population [3], and WHO's range is about 45 to 75% [2]. The US and European diabetes guidelines set no ideal amount [6][8].
-3. **Low-carb eating.** The US diabetes guideline recommends eating less carbohydrate for some adults with diabetes [6]. The UK's review supports it for up to 6 months in type 2 diabetes with overweight or obesity [18]. The US dietary guidelines say some people with chronic disease may do better on it [7]. Europe accepts a wide range of intakes but advises against ketogenic diets [8], as does Canada's cholesterol guideline (see [Healthy eating patterns](healthy-eating-patterns.md)).
+3. **Low-carb eating.** The US diabetes guideline recommends eating less carbohydrate for some adults with diabetes [6]. The UK's review supports it for up to 6 months in type 2 diabetes with overweight or obesity [18]. The US dietary guidelines say some people with chronic disease may do better on it [7]. Europe accepts a wide range of intakes but advises against ketogenic diets [8], as does Canada's cholesterol guideline [49].
 4. **Glycaemic index.** Canada [9], NICE [10] and Europe [8] use it. WHO doesn't [33].
-5. **Sugar.** The limits run from under 10% of calories to none recommended (see the table on page one).
-6. **Sweeteners.** See above.
+5. **Sugar and sweeteners.** The sugar limits run from under 10% of calories to none recommended (see the table above). For sweeteners, see Sugar and sugary drinks.
 
 ### Evidence against, and its limits
 
-- **No proof from trials on heart attacks or strokes.** The case rests on long-term studies [11] and on small changes in risk factors. The one large trial of cereal fibre advice, in men after a heart attack, found no benefit [44].
 - **Both extremes may do harm.** In long-term studies, people who got less than 40% or more than 70% of their calories from carbohydrate had more early deaths [8]. That can't prove cause either.
 - **Short trials.** Most fibre and whole grain trials ran for weeks [12][14][16].
 - **Industry money** paid for many of the grain and oat trials [16][30].
@@ -176,14 +174,14 @@ The newest review is the most favourable. It counted anything under 40% of calor
 - **Read the label.** In the UK, 6 g or more of fibre per 100 g is high [4]. More than 22.5 g of sugar per 100 g is high, and 5 g or less is low [5]. In the US, 20% of the Daily Value or more of added sugar per serving is high, and 5% or less is low [37].
 - **Look for "whole" first** in the ingredients list. Brown bread isn't always whole grain, as the colour can come from molasses [24].
 - **Potatoes.** Boiled, baked and mashed potatoes weren't clearly linked to type 2 diabetes in three large US studies. Three servings of fries a week went with 20% more. Swapping either for whole grains went with less [36].
-- **Go slowly.** Add one high-fibre food at a time, and drink more as you go [25].
+- **Go slowly.** Add one high-fibre food at a time [25].
 
 ### Medicine interactions
 
 These come from product labels, official leaflets and guidelines, plus one practice guide [26]. Your care team or pharmacist can check your own medicines.
 
 - **Insulin, sulfonylureas and glinides, with less carbohydrate.** Blood sugar can drop too low. The US guideline says doses may need adjusting, with regular medical oversight [6]. A UK practice guide says these are the medicines that usually need reducing when someone starts low-carb eating [26]. Never stop insulin on your own.
-- **SGLT2 inhibitors, with very low-carb eating.** The US guideline says to avoid the combination [6]. NICE says the medicine may need to be paused while someone is on the diet, and that people should speak to their healthcare professional before they start [10].
+- **SGLT2 inhibitors, with very low-carb eating.** The US guideline says to avoid the combination [6]. NICE says the medicine may need to be paused while someone is on the diet, and that people should speak to their healthcare professional before they start [10]. Diabetes Canada raises the same concern about ketoacidosis with insulin [9].
 - **Blood pressure medicines.** Low-carb eating can lower blood pressure, so it needs checking [6][26].
 - **Mealtime insulin.** Beans and lentils contain carbohydrate that counts towards the dose [6]. On fixed doses, eat similar amounts of carbohydrate at similar times [6].
 - **Psyllium (ispaghula).** The UK leaflet says to keep it at least half an hour to an hour apart from insulin and thyroid medicine. It says insulin may need reducing if you take psyllium with meals, and that a thyroid dose may need changing [27]. The NHS advises more than an hour between psyllium and any other medicine, and names insulin and other diabetes medicines, lithium, carbamazepine and digoxin among those to mention to a pharmacist or doctor first [38]. A US cancer centre advises 2 hours [28]. Ask your pharmacist which gap suits your medicines. Always take it with a full glass of water, because it can swell and block the throat [28].
@@ -192,14 +190,13 @@ These come from product labels, official leaflets and guidelines, plus one pract
 ### Who this changes for
 
 - **Type 1 diabetes.** Diabetes UK doesn't recommend low-carb diets, for lack of strong evidence that they are safe or work [40]. The US guideline says to discourage ketogenic diets in anyone at risk of ketoacidosis [6].
-- **Adults told they have type 2 who may have type 1.** Cutting insulin too far is dangerous. A slim build at diagnosis is one clue [26]. See [High blood sugar](high-blood-sugar.md).
-- **Pregnancy and breastfeeding.** Very low-carb diets aren't recommended [6].
-- **Kidney disease.** Very low-carb diets aren't recommended [6]. Whole grains hold somewhat more potassium and phosphorus than refined ones, but the US National Kidney Foundation lists them as suitable, on dialysis too. Ask your kidney dietitian how much [41].
+- **Adults told they have type 2 who may have type 1.** Cutting insulin too far is dangerous. A slim build at diagnosis is one clue [26]. See [High blood sugar](../conditions/high-blood-sugar.md) for the others.
+- **Kidney disease.** Whole grains hold somewhat more potassium and phosphorus than refined ones, but the US National Kidney Foundation lists them as suitable, on dialysis too. Ask your kidney dietitian how much [41].
 - **Children.** WHO suggests at least 15 g of fibre a day from age 2 to 5, 21 g from 6 to 9 and 25 g from 10 [1]. Low-carb diets aren't recommended [6][40].
 - **A narrowed bowel (stricture).** Whole grains, seeds and skins can cause trouble. Follow your team's diet sheet [42].
 - **Irritable bowel syndrome or inflammatory bowel disease.** Some fibre makes symptoms worse. Ask a dietitian [25].
 - **Coeliac disease.** Avoid wheat, barley and rye, whole grain or not. Ask before you try oats, and choose ones labelled gluten-free [43].
-- **An eating disorder, now or in the past.** Counting carbohydrate can do harm, and very low-carb diets aren't recommended [6]. Use the food swaps, and talk to your care team first.
+- **An eating disorder, now or in the past.** Counting carbohydrate can do harm [6]. Use the food swaps, and talk to your care team first.
 
 ## Sources
 
@@ -211,7 +208,7 @@ These come from product labels, official leaflets and guidelines, plus one pract
 6. **American Diabetes Association.** 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care 2027;50(Suppl 1):S95–S143, doi:10.2337/dc27-S005. https://pmc.ncbi.nlm.nih.gov/articles/PMC13875155/. Read 2026-12-29, except its last pages. Supports recommendations 5.12 to 5.14, 5.20, 5.21 and 5.23 to 5.26, low-carb results, glycaemic index, and the cautions on insulin, SGLT2 inhibitors, blood pressure, pregnancy, children, kidney disease and disordered eating.
 7. **US Department of Health and Human Services and US Department of Agriculture.** Dietary Guidelines for Americans, 2025–2030. January 2026. https://www.realfood.gov/documents/DGA.pdf. Read 2026-12-29. Supports grain servings, refined carbohydrate, added sugar, sweeteners, drinks and lower-carbohydrate eating with chronic disease.
 8. **European Association for the Study of Diabetes, Diabetes and Nutrition Study Group.** Evidence-based European recommendations for the dietary management of diabetes. Diabetologia 2023;66:965–985, doi:10.1007/s00125-023-05894-8. https://link.springer.com/content/pdf/10.1007/s00125-023-05894-8.pdf. Read 2026-12-29, about the first five-sixths of the text. Supports the European recommendations and their certainty on carbohydrate, fibre, whole grains, glycaemic index, sugars, sweeteners, beans, juice and ketogenic diets, and the long-term studies on carbohydrate and early death.
-9. **Diabetes Canada.** Sievenpiper JL, Chan CB, Dworatzek PD, Freeze C, Williams SL. Chapter 11: Nutrition Therapy (2018 edition), shown as the current chapter on https://www.diabetes.ca/chapter-11. Read 2026-12-29; the recommendation list was cut off in the text read, so [45] is used for its fibre target in diabetes. Supports general fibre amounts, soluble and insoluble fibre, glycaemic index, and sugar and triglycerides.
+9. **Diabetes Canada.** Sievenpiper JL, Chan CB, Dworatzek PD, Freeze C, Williams SL. Chapter 11: Nutrition Therapy (2018 edition), shown as the current chapter on https://www.diabetes.ca/chapter-11. Read 2026-12-29; the recommendation list was cut off in the text read, so [45] is used for its fibre target in diabetes. Supports general fibre amounts, soluble and insoluble fibre, glycaemic index, sugar and triglycerides, and the caution on ketoacidosis with insulin.
 10. **NICE (England).** Type 2 diabetes in adults: management, NG28. Last updated February 2026. Dietary advice in https://www.nice.org.uk/guidance/ng28/resources/type-2-diabetes-in-adults-management-pdf-1837338615493 and SGLT2 inhibitors in https://www.nice.org.uk/guidance/NG28/chapter/how-to-introduce-medicines. Both read 2026-12-29. Supports high-fibre, low-GI carbohydrate, and the advice on SGLT2 inhibitors with very low-carb diets.
 11. **Reynolds A, Mann J, Cummings J, Winter N, Mete E, Te Morenga L.** Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. Lancet 2019;393:434–445, doi:10.1016/S0140-6736(18)31809-9. Accepted version, https://discovery.dundee.ac.uk/ws/files/30375889/Final_Lancet_for_John.pdf. Read 2026-12-29. Supports the links between fibre, whole grains and illness, their certainty, and 25 to 29 g.
 12. **Reynolds AN, Akerman AP, Mann J.** Dietary fibre and whole grains in diabetes management: systematic review and meta-analyses. PLoS Med 2020;17:e1003053. https://pmc.ncbi.nlm.nih.gov/articles/PMC7059907/. Read 2026-12-29, except its last pages. Supports the effects of fibre in prediabetes and diabetes, supplements against food, and deaths at 35 g against 19 g.
@@ -250,6 +247,8 @@ These come from product labels, official leaflets and guidelines, plus one pract
 45. **Alberta Health Services (Canada).** Nutrition guideline: adult diabetes. Revised July 2022. https://www.albertahealthservices.ca/assets/info/nutrition/if-nfs-ng-diabetes.pdf. Read 2026-12-29. Used because the recommendation list in [9] couldn't be read. Supports 30 to 50 g of fibre, which it takes from Diabetes Canada's 2018 guideline, and its limit on free sugars.
 46. **Haile D, Harding KL, McGlaughlin SL, et al.** Health effects associated with consumption of processed meat, sugar-sweetened beverages and trans fatty acids: a Burden of Proof study. Nat Med 2025, doi:10.1038/s41591-025-03775-8. Summary by the authors' institute, https://www.healthdata.org/research-analysis/library/health-effects-associated-consumption-processed-meat-sugar-sweetened. Read 2026-12-29; the paper itself was not opened. Supports the stricter estimate for sugary drinks.
 47. **British Heart Foundation.** Porridge, ask the expert. Updated 10 September 2026. https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/ask-the-expert/porridge. Read 2026-12-29. Supports the beta-glucan in a bowl of porridge.
+48. **Gardner CD, Landry MJ, Perelman D, et al.** Effect of a ketogenic diet versus Mediterranean diet on glycated hemoglobin in individuals with prediabetes and type 2 diabetes mellitus: the interventional Keto-Med randomized crossover trial. Am J Clin Nutr 2022;116:640–652, doi:10.1093/ajcn/nqac154. https://pmc.ncbi.nlm.nih.gov/articles/PMC9437985. Read 2026-12-23. A single small trial, used as the most direct comparison of the two. Supports the HbA1c, LDL and triglyceride results, nutrient intake and later eating.
+49. **Canadian Cardiovascular Society.** Top 10 takeaways from the 2021 CCS Guidelines for the Management of Dyslipidemia. https://ccs.ca/news/top-10-takeaways-lipids/. Read 2026-12-23. The issuing body's own summary. Supports the advice against ketogenic diets.
 
 ## What could change this
 
@@ -258,6 +257,11 @@ These come from product labels, official leaflets and guidelines, plus one pract
 - **Long whole grain trials** that count heart attacks and strokes [14][30].
 - **Australia's guidelines.** A draft went out for consultation in December 2026. It is reported to propose 28 g of fibre a day for women and 38 g for men ([ABC News](https://www.abc.net.au/news/2026-12-03/new-dietary-guidelines-plant-based-protein/107450380)).
 - **Diabetes Canada's nutrition chapter** dates from 2018 [9], and the UK's carbohydrate report from 2015 [3].
-- **The 2026 US cholesterol guideline** (ACC/AHA) may advise on soluble fibre. It couldn't be opened in earlier runs.
+- **The 2026 US cholesterol guideline** (ACC/AHA) can now be read in a copy (see the sources of [High cholesterol](../conditions/high-cholesterol.md)). Its advice on fibre and supplements should be compared at the next re-check.
 
-## Reviewer notes
+## Related topics
+
+- [High blood sugar](../conditions/high-blood-sugar.md): what HbA1c means, and how to treat low blood sugar.
+- [Healthy eating patterns](healthy-eating-patterns.md): whole ways of eating that are high in fibre.
+- [Losing weight](losing-weight.md): how low-carb compares with other diets for weight.
+- [Fats](dietary-fats.md): the swap that matters most for LDL.

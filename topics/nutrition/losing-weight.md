@@ -1,28 +1,28 @@
 # Losing weight: how much helps, what works, and how to keep it off
-Status: draft   How sure: moderate
+How sure: moderate
 Researched: 2026-12   Re-check by: 2027-12
 
-## In one page
+## In brief
 
-**What this is.** Carrying extra weight, above all around the waist, raises the risk of high blood pressure, type 2 diabetes and heart disease [1][7]. If you carry extra weight, losing some of it helps all three conditions in this repository. It isn't a goal for everyone, and healthier eating and activity help even when weight doesn't change [1][5]. If you have or have had an eating disorder, talk to your care team before using this page [4].
+**What this is.** Carrying extra weight, above all around the waist, raises the risk of high blood pressure, type 2 diabetes and heart disease [1][7]. Losing some of it helps all three conditions in this repository. It isn't a goal for everyone, and healthier eating and activity help even when weight doesn't change [1][5]. If you have or have had an eating disorder, talk to your care team before using this page [4].
 
 **How much helps.** You don't need to reach an "ideal" weight. Most guidelines start at 5% of body weight, which is 4.5 kg (10 lb) for someone who weighs 90 kg (200 lb).
 
 | If you have | What guidelines suggest | What trials show |
 |---|---|---|
 | High blood pressure | At least 5% (US) [6] | About 4 kg lost lowered blood pressure by about 4.5/3.2 mmHg (low certainty) [9] |
-| Prediabetes, or a high risk of type 2 diabetes | 5–7% (Canada) [5], at least 5–7% (US) [2] or 5–10% (Scotland) [4] | A lower-calorie Mediterranean diet with exercise led to 31% less new type 2 diabetes over 6 years than a Mediterranean diet alone [14] |
+| Prediabetes, or a high risk of type 2 diabetes | 5–7% (Canada) [5], at least 5–7% (US) [2] or 5–10% (Scotland and England) [4][28] | A lower-calorie Mediterranean diet with exercise led to 31% less new type 2 diabetes over 6 years than a Mediterranean diet alone [14] |
 | Type 2 diabetes | 5–7%, with a lasting loss of more than 10% usually bringing more benefit (US) [2]; 7–15% (Canada) [5] | The more weight lost, the better the chance of remission [4][15] |
 | High cholesterol or triglycerides | 5–10% for high triglycerides (US) [25] | Each kg lost lowered triglycerides by about 4 mg/dL (0.05 mmol/L) and LDL by about 1.3 mg/dL (0.03 mmol/L) [10] |
 
-**What works.** Eating fewer calories than you use, in a way you can keep up [1][5]. No single diet wins. Low-fat, low-carbohydrate and Mediterranean plans lead to similar losses after a year or so [15][16][17], and intermittent fasting did no better than standard advice [18]. Support adds to the result: structured programmes, most with 12 or more sessions in the first year, roughly doubled the chance of losing 5% [8].
+**What works.** Eating fewer calories than you use, in a way you can keep up [1][5]. No single diet wins: low-fat, low-carbohydrate and Mediterranean plans lead to similar losses after a year or so [15][16][17], and intermittent fasting did no better than standard advice [18]. Support helps: structured programmes roughly doubled the chance of losing 5% [8].
 
-**What to expect.** Changing eating and activity usually takes off 3–5% of body weight [5]. Some regain is common, because the body responds to weight loss with more hunger; it isn't a personal failure [1][5]. Improvements in blood pressure and blood sugar can outlast the programme by years, though the blood pressure benefit shrinks as weight returns [19].
+**What to expect.** Changing eating and activity usually takes off 3–5% of body weight [5]. Some regain is common, because the body responds to weight loss with more hunger; it isn't a personal failure [1][5]. Some of the benefit for blood pressure and blood sugar can outlast the programme [19].
 
-**How sure the evidence is.** Moderate. Trials agree that losing weight lowers blood pressure, blood sugar and triglycerides. Trials put together suggest slightly fewer early deaths in adults with obesity, about 6 fewer for every 1,000 people [24]. A drop in heart attacks and strokes hasn't been shown for weight loss through eating and activity: the largest trial, in type 2 diabetes, found no clear difference over almost 10 years [11].
+**How sure the evidence is.** Moderate. Trials agree that losing weight lowers blood pressure, blood sugar and triglycerides. Put together, they suggest slightly fewer early deaths in adults with obesity [24]. They haven't shown fewer heart attacks and strokes from weight loss through eating and activity [11][24].
 
 **What to do.**
-- **Pick an eating pattern you'd be happy to stay on,** and make it a little smaller. See [Healthy eating patterns](healthy-eating-patterns.md).
+- **Pick an eating pattern you'd be happy to stay on,** and make it a little smaller.
 - **Ask for a programme or a dietitian,** not only advice [1][2][5][8].
 - **Move more, and include strength exercise.** It helps keep weight off and protects muscle, and it helps your heart even if your weight stays the same [1][3][5].
 - **Plan for keeping it off** from the start. Continued support reduces regain [8].
@@ -31,7 +31,7 @@ Researched: 2026-12   Re-check by: 2027-12
 - **Before you start,** if you take insulin, a sulfonylurea or a glinide, or medicines for blood pressure. Doses may need to come down as you eat less [2][4].
 - **Before any diet of about 1,200 kcal a day or less.** These are short-term plans that need clinical supervision [1].
 - **Before trying to lose weight at all,** if you have or have had an eating disorder [4], are older or frail [3][22], or are pregnant. Losing weight on purpose in pregnancy isn't recommended [21].
-- **Soon,** if you're losing weight without trying. It can be a sign of high blood sugar (see [High blood sugar](high-blood-sugar.md)) or of another illness [22].
+- **Soon,** if you're losing weight without trying. It can be a sign of high blood sugar (see [High blood sugar](../conditions/high-blood-sugar.md)) or of another illness [22].
 
 ## Going deeper
 
@@ -44,23 +44,23 @@ Two measurements are used together. Neither is a diagnosis on its own.
 | **BMI** (weight in kg divided by height in metres squared) | Overweight 25 or more, obesity 30 or more [1][5][7] | Overweight 23 or more, obesity 27.5 or more |
 | **Waist-to-height ratio** (waist divided by height, same units) | Increased risk from 0.5, high from 0.6 [1] | The same |
 
-NICE's rule of thumb is to keep your waist under half your height [1]. To measure it, find the point midway between the bottom of your ribs and the top of your hips, breathe out, and wrap the tape there [1]. NICE uses the ratio for people with a BMI under 35 [1]. BMI can mislead in people with a lot of muscle and in people aged 65 and over, for whom a slightly higher BMI may be protective [1].
+NICE puts the healthy range at a BMI of 18.5 to 24.9, or 18.5 to 22.9 for people of South Asian or Chinese descent [28]. Its rule of thumb is to keep your waist under half your height [1]. To measure it, find the point midway between the bottom of your ribs and the top of your hips, breathe out, and wrap the tape there [1]. NICE uses the ratio for people with a BMI under 35 [1]. BMI can mislead in people with a lot of muscle and in people aged 65 and over, for whom a slightly higher BMI may be protective [1].
 
 WHO describes obesity as a chronic disease shaped by genes, biology, surroundings and the food on sale, and calls it a responsibility of society rather than only of the individual [7]. Stigma about weight does harm of its own [4].
 
 ### What losing weight does for each condition
 
-**Blood pressure.** A Cochrane review of people with high blood pressure (8 trials, 2,100 people, 6 to 36 months) found that weight-loss diets took off about 4 kg more than no diet and lowered blood pressure by about 4.5/3.2 mmHg. The blood pressure figures come from only 3 trials and are low certainty [9]. See [High blood pressure](high-blood-pressure.md).
+**Blood pressure.** The figures above come from a Cochrane review of weight-loss diets against no diet in people with high blood pressure (8 trials, 2,100 people, 6 to 36 months). The blood pressure figures come from only 3 trials [9].
 
-**Blood sugar, before diabetes.** The US Preventive Services Task Force pooled trials of weight-loss programmes and found about a third fewer new cases of type 2 diabetes [8]. In PREDIMED-Plus (Spain), 4,746 people aged 55 to 75 with overweight or obesity and metabolic syndrome (a cluster of risks such as a large waist and raised blood pressure) ate a Mediterranean diet. Half were also asked to eat about 600 kcal a day less and to exercise. They lost 3.3 kg against 0.6 kg and had 31% less new type 2 diabetes over 6 years, or about 3 fewer cases for every 100 people [14].
+**Blood sugar, before diabetes.** The US Preventive Services Task Force pooled trials of weight-loss programmes and found about a third fewer new cases of type 2 diabetes [8]. In PREDIMED-Plus (Spain), 4,746 people aged 55 to 75 with overweight or obesity and metabolic syndrome (a cluster of risks such as a large waist and raised blood pressure) ate a Mediterranean diet. Half were also asked to eat about 600 kcal a day less and to exercise. They lost 3.3 kg against 0.6 kg, and over 6 years about 3 fewer people in every 100 developed type 2 diabetes [14].
 
-**Blood sugar, with type 2 diabetes.** The US guideline says at least 5% seems necessary to improve metabolism, but recommends weight loss of any size [2]. Larger losses can bring remission (HbA1c back below the diabetes range without diabetes medicines). [High blood sugar](high-blood-sugar.md) covers the 800–850 kcal programmes used for this. Their five-year results show both sides:
+**Blood sugar, with type 2 diabetes.** The US guideline says at least 5% seems necessary to improve metabolism, but recommends weight loss of any size [2]. Larger losses can bring remission, which means HbA1c back below the diabetes range without diabetes medicines (see [High blood sugar](../conditions/high-blood-sugar.md)). Scotland suggests considering a low-calorie diet of about 800–850 kcal a day with meal replacements for 3 to 5 months, for adults who aren't pregnant. The programme aims for more than 15 kg of weight loss, followed by supported food reintroduction, and any weight loss counts as a success [4]. Remission is more likely early in type 2 diabetes [4]. In trial data, 85% of people who lost more than 15 kg reached remission [4]. England delivers this through the NHS Path to Remission programme [29]. The five-year results of the best-known trial show both sides:
 - In DiRECT (UK), 46% of people in the programme were in remission at 1 year and 36% at 2 years [13].
 - At 5 years, 13% (11 of 85) of those who carried on with support were in remission. People who stayed in remission had lost 8.9 kg on average. Everyone who carried on had lost 6.1 kg, against 4.6 kg in the comparison group [13].
 - Those people chose to carry on, so that isn't a fair test. Across everyone first assigned and followed up, it was 10% against 5%, and average HbA1c was no longer different [13].
 - It took only adults aged 20 to 65, within 6 years of diagnosis and not on insulin [13].
 
-**Cholesterol and triglycerides.** A review of 73 trials in 32,496 adults found that each kilogram lost through diet or exercise lowered triglycerides by about 4.0 mg/dL and LDL by about 1.3 mg/dL, and raised HDL by about 0.5 mg/dL, at 12 months [10]. By that arithmetic, losing 5 kg would lower triglycerides by about 20 mg/dL (0.23 mmol/L) but LDL by only about 6 mg/dL (0.16 mmol/L). So weight loss does more for triglycerides than for LDL. See [High cholesterol](high-cholesterol.md).
+**Cholesterol and triglycerides.** A review of 73 trials in 32,496 adults gives the figures above, for weight lost through diet or exercise and measured at 12 months. HDL rose by about 0.5 mg/dL for each kilogram [10]. By that arithmetic, losing 5 kg would lower triglycerides by about 20 mg/dL (0.23 mmol/L) but LDL by only about 6 mg/dL (0.16 mmol/L). So weight loss does more for triglycerides than for LDL.
 
 **Heart attacks, strokes and deaths.** The evidence is mixed.
 - **A review of 54 trials** in 30,206 adults with obesity, nearly all testing low-fat weight-loss diets, found 18% fewer deaths from any cause (risk ratio 0.82, 95% confidence interval 0.71 to 0.95), about 6 fewer for every 1,000 people. It found no clear difference in new heart and stroke events (0.93, 0.83 to 1.04) or in deaths from them [24]. A 2025 review of reviews repeats that result for low-fat diets, but found no clear effect of broader lifestyle programmes on deaths or heart disease [26].
@@ -91,7 +91,7 @@ A European review of diets for type 2 diabetes reached the same conclusion: no o
 
 ### Keeping it off
 
-Regain is common enough that NICE asks clinicians to say, before a low-energy diet, that it's likely and that it doesn't mean anyone has failed [1]. Canada's guideline explains why: the brain responds to weight loss by increasing hunger and the drive to eat [5].
+Regain is common enough that NICE asks clinicians to say, before a low-energy diet, that it's likely and that it doesn't mean anyone has failed [1].
 
 - **Benefits can outlast some regain.** A review of 124 trials followed people for a median of 28 months after programmes ended. Compared with comparison groups, HbA1c was estimated to be about 0.4 percentage points lower at both 1 and 5 years. The top blood pressure number was 1.5 mmHg lower at 1 year and 0.4 mmHg lower at 5 years. Few trials ran for 5 years, and the authors found the evidence on heart disease and diabetes too sparse to be sure [19].
 - **Continued support helps.** Maintenance programmes cut regain by about 1.6 kg over 12 to 18 months [8].
@@ -104,7 +104,7 @@ Regain is common enough that NICE asks clinicians to say, before a low-energy di
 
 **They differ** on four things.
 
-1. **The target.** At least 5% for high blood pressure in the US [6]; 5–7% in the US diabetes guideline [2]; 5–10% in Scotland [4]; 7–15% for type 2 diabetes in Canada [5]. Europe's blood pressure guideline sets a BMI and waist range instead: see [High blood pressure](high-blood-pressure.md).
+1. **The target.** It runs from 5% to 15% (see the table above). Europe's blood pressure guideline sets a range instead: a stable BMI of 20–25 and a waist under 94 cm (men) or 80 cm (women) [27].
 2. **Whether to aim at weight at all.** Canada's guideline also recommends a "non-dieting" approach, which leaves weight goals aside, to improve quality of life, heart measures and eating behaviours. It rests on weaker evidence than the weight targets. It speaks of a "best weight" that may not match an ideal BMI [5].
 3. **How long a low-energy diet can last.** NICE limits 800 to 1,200 kcal diets to 12 weeks [1]. Scotland's remission programme uses about 800–850 kcal for 3 to 5 months [4].
 4. **Intermittent fasting.** NICE makes no recommendation and asks for more research [1]. The US guideline describes it as producing mild to moderate short-term loss, no better than steady calorie cutting [2].
@@ -124,7 +124,7 @@ These come from guidelines only. Your care team or pharmacist can check your own
 
 - **Insulin, sulfonylureas and glinides.** Eating less can cause low blood sugar. The US guideline advises monitoring people on these medicines during fasting [2].
 - **Blood pressure medicines.** Blood pressure can fall as weight does. Scotland's guideline says to adjust both diabetes and blood pressure medicines as part of a remission programme [4].
-- **SGLT2 inhibitors.** Very low-carbohydrate diets carry a risk of ketoacidosis with these. See [Healthy eating patterns](healthy-eating-patterns.md).
+- **SGLT2 inhibitors.** Don't combine these with a very low-carbohydrate diet unless your care team agrees, because of the risk of ketoacidosis. See [Carbohydrates](carbohydrates.md).
 - **Any medicine, before a low-energy diet.** NICE says to review them all first [1].
 
 ### Who this changes for
@@ -141,7 +141,7 @@ These come from guidelines only. Your care team or pharmacist can check your own
 1. **NICE (England).** Overweight and obesity management, NG246. Published 14 January 2025, last updated 8 January 2026. https://www.nice.org.uk/guidance/ng246. Read 2026-12-23: the chapters on identifying and assessing overweight, on physical activity and diet, and the adult part of the chapter on behavioural interventions. Supports BMI and waist-to-height lines, how to measure a waist, calorie deficit by any route, warnings on restrictive diets, low-energy and very-low-energy diet limits and risks, regain, activity to avoid regain, eating disorders, and medicine review.
 2. **American Diabetes Association.** 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care 2027;50(Suppl 1):S95–S143, doi:10.2337/dc27-S005. https://pmc.ncbi.nlm.nih.gov/articles/PMC13875155/. Read 2026-12-23. Supports the 5–7% goals and greater benefit above 10%, intermittent fasting, meal replacements, sweeteners, nutrition during weight loss, monitoring on insulin or secretagogues, and disordered eating. The 2027 chapter on obesity (section 8) couldn't be opened.
 3. **American Diabetes Association.** 13. Older Adults: Standards of Care in Diabetes—2027. Diabetes Care 2027;50(Suppl 1). https://pmc.ncbi.nlm.nih.gov/articles/PMC13875157/. Read 2026-12-23. Supports weight management, protein, strength exercise and frailty in older adults.
-4. **SIGN (Scotland).** Prevention and remission of type 2 diabetes, SIGN 172. March 2025, version 4 of November 2025. https://www.sign.ac.uk/media/2357/20251103-type-2-diabetes-prevention-gl-publication-v4.pdf. Read 2026-12-23. Supports 5–10%, no single best diet, the remission programme, medicine adjustment, eating disorders and stigma.
+4. **SIGN (Scotland).** Prevention and remission of type 2 diabetes, SIGN 172. March 2025, version 4 of November 2025. https://www.sign.ac.uk/media/2357/20251103-type-2-diabetes-prevention-gl-publication-v4.pdf. Read 2026-12-23 and 2027-01-01. Supports 5–10%, no single best diet, the remission programme and its results, medicine adjustment, eating disorders and stigma.
 5. **Obesity Canada and the Canadian Association of Bariatric Physicians and Surgeons.** Wharton S, Lau DCW, Vallis M, et al. Obesity in adults: a clinical practice guideline. CMAJ 2020;192:E875–E891, doi:10.1503/cmaj.191707. https://pmc.ncbi.nlm.nih.gov/articles/PMC7828878/. Read 2026-12-23. Its medicines chapter was updated in 2025; nutrition and activity were not. Supports 5–7% and 7–15% targets, 3–5% expected loss, dietitian care, adherence, activity, the non-dieting approach, "best weight" and why regain happens.
 6. **American Heart Association.** New high blood pressure guideline emphasizes prevention, early treatment to reduce CVD risk, news release on the 2025 AHA/ACC guideline. 14 August 2025. https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk. Read 2026-12-23; the guideline itself was not opened. Supports the 5% goal and medicines for some people.
 7. **WHO.** Obesity and overweight, fact sheet. 7 October 2026. https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight. Read 2026-12-23. Supports BMI lines, health risks, and causes beyond the individual.
@@ -164,6 +164,9 @@ These come from guidelines only. Your care team or pharmacist can check your own
 24. **Ma C, Avenell A, Bolland M, et al.** Effects of weight loss interventions for adults who are obese on mortality, cardiovascular disease, and cancer: systematic review and meta-analysis. BMJ 2017;359:j4849, doi:10.1136/bmj.j4849. https://pmc.ncbi.nlm.nih.gov/articles/PMC5682593. Read 2026-12-23. Supports the effect on deaths and heart events, and certainty.
 25. **American College of Cardiology (CardioSmart).** Healthy diet, physical activity are first line of treatment for high triglycerides. July 2021. https://www.cardiosmart.org/news/2021/7/healthy-diet-physical-activity-are-first-line-of-treatment-for-high-triglycerides. Read 2026-12-23. The college's own summary of its 2021 expert consensus on high triglycerides, which was not opened. Supports 5–10% for high triglycerides.
 26. **Chen X, et al.** Effects of weight control interventions on cardiovascular outcomes: an umbrella review of systematic reviews and meta-analyses. Int J Obes 2025, doi:10.1038/s41366-025-01860-z. https://pmc.ncbi.nlm.nih.gov/articles/PMC12532613/. Read 2026-12-23. Supports the lack of a clear effect of broader lifestyle programmes on deaths and heart disease.
+27. **European Society of Cardiology (ESC).** 2024 ESC Guidelines for the management of elevated blood pressure and hypertension (McEvoy JW et al., Eur Heart J 2024;45:3912–4018, doi:10.1093/eurheartj/ehae178). Institutional repository copy, https://repisalud.isciii.es/bitstreams/4fe1933e-3844-454d-9cef-4a64b5debafe/download. Read 2026-12-23, except the lifestyle chapter, which the copy cut off. Supports Europe's BMI and waist range.
+28. **NICE (England).** Type 2 diabetes: prevention in people at high risk, PH38. Published July 2012, last updated September 2017. https://www.nice.org.uk/guidance/ph38/resources/type-2-diabetes-prevention-in-people-at-high-risk-pdf-1996304192197. Read 2026-12-23 and 2027-01-01. Supports 5–10% as a realistic first-year target in England, and the healthy BMI ranges.
+29. **NICE (England).** Type 2 diabetes in adults: management, NG28. Published December 2015, last updated February 2026. https://www.nice.org.uk/guidance/ng28/resources/type-2-diabetes-in-adults-management-pdf-1837338615493. Read 2026-12-23 and 2027-01-01. Supports the NHS Path to Remission programme.
 
 ## What could change this
 
@@ -175,4 +178,8 @@ These come from guidelines only. Your care team or pharmacist can check your own
 - **Intermittent fasting.** NICE has asked for more research [1], and few trials ran longer than a year [18].
 - **PREDIMED-Plus** [14] has a separate main result on heart events. A search in this run didn't find it published.
 
-## Reviewer notes
+## Related topics
+
+- [Healthy eating patterns](healthy-eating-patterns.md): patterns worth keeping to, and protein and kidney advice.
+- [Carbohydrates](carbohydrates.md): more on low-carb eating and its medicine cautions.
+- [High blood sugar](../conditions/high-blood-sugar.md): what remission and your HbA1c mean.

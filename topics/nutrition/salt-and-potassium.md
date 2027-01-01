@@ -1,41 +1,40 @@
 # Salt and potassium: how much, where it hides, and how to change the balance
-Status: draft   How sure: moderate
+How sure: moderate
 Researched: 2026-12   Re-check by: 2027-12
 
-## In one page
+## In brief
 
-**What this is.** Salt is sodium chloride, and sodium is the part that matters for blood pressure. Potassium works the other way: eating more of it, mostly from vegetables, fruit, beans and nuts, lowers blood pressure [3][12]. Most people eat far more sodium than advised. Adults worldwide averaged about 4,300 mg of sodium a day in 2021, more than twice WHO's limit [2], and US adults average about 3,400 mg [10]. Raised blood pressure is the main harm from eating too much sodium, and raised blood pressure increases the risk of heart and blood vessel disease [2]. This topic is about the amounts, where sodium comes from, salt substitutes, and who needs to take care. [High blood pressure](high-blood-pressure.md) explains the condition, and [Healthy eating patterns](healthy-eating-patterns.md) covers DASH and the other patterns that build low sodium in.
+**What this is.** Salt is sodium chloride, and sodium is the part that matters for blood pressure: too much raises it, and with it the risk of heart and blood vessel disease [2]. Potassium works the other way. Eating more of it, mostly from vegetables, fruit, beans and nuts, lowers blood pressure [3][12]. Adults worldwide averaged about 4,300 mg of sodium a day in 2021, more than twice WHO's limit [2], and Americans average about 3,400 mg [10].
 
 **How much.**
 
 | | Sodium a day | Potassium a day |
 |---|---|---|
 | WHO | Under 2,000 mg (under 5 g of salt) [1] | At least 3,510 mg, from food [3] |
-| US | Under 2,300 mg, moving towards 1,500 mg [6] | Adequate intakes of 3,400 mg for men and 2,600 mg for women [11]; the 2025 blood pressure guideline recommends potassium salt substitutes, except with kidney disease or medicines that hold on to potassium [22] |
+| US | Under 2,300 mg, moving towards 1,500 mg (blood pressure guideline) [6]. Under 2,300 mg (diabetes guideline) [8] | Adequate intakes of 3,400 mg for men and 2,600 mg for women [11] |
 | Europe (blood pressure) | Under 2,000 mg [5] | 500 to 1,000 mg more a day if you have hypertension and eat a lot of salt, unless you have moderate or advanced kidney disease [4] |
 | UK | Under 2,400 mg (6 g of salt) [9] | |
 | Canada (blood pressure) | Cites WHO's under 2,000 mg [7] | Cites WHO's more than 3,500 mg [7] |
-| US diabetes | Under 2,300 mg [8] | |
 | Kidney disease (KDIGO) | Under 2,000 mg [13] | Set with your care team [13] |
 
 To turn sodium into salt, multiply by 2.5 [9]. 2,000 mg of sodium is 5 g of salt, a little under a teaspoon [1][2].
 
 **What the evidence shows.**
-- **Less sodium lowers blood pressure**, and more so the higher your blood pressure. In white adults with high blood pressure, cutting salt from about 11.5 g to 3.8 g a day lowered it by about 5.7/2.9 mmHg; with normal blood pressure, by about 1/0 mmHg [15]. The fall appears to be larger in older people and in Black and Asian people [14][15].
-- **More potassium lowers blood pressure** by about 3 to 4 mmHg on the top number in trials of potassium supplements, mainly in people with high blood pressure and a salty diet [12].
-- **Swapping table salt for a potassium salt substitute** lowered blood pressure by about 4.8/2.4 mmHg [1][16]. In one large trial of older people in China who had had a stroke or had high blood pressure, it cut strokes, heart events and deaths by about 12 to 13% over nearly five years [17].
+- **Less sodium lowers blood pressure**, and more so the higher yours is. In white adults with high blood pressure, cutting salt from about 11.5 g to 3.8 g a day lowered it by about 5.7/2.9 mmHg; with normal blood pressure, by about 1/0 mmHg [15].
+- **More potassium lowers blood pressure** by about 3 to 4 mmHg on the top number in trials of supplements, mainly in people with high blood pressure and a salty diet [12].
+- **Swapping table salt for a potassium salt substitute** lowered blood pressure by about 4.8/2.4 mmHg [1][16]. In one large trial in China, in people with a past stroke or high blood pressure, it cut strokes, heart events and deaths by about 12 to 13% over nearly five years [17].
 
-**How sure the evidence is.** High that cutting sodium lowers blood pressure, especially in people with hypertension [14][15]. Moderate for salt substitutes and for potassium [1][12][16]. Less certain on how low sodium should go: long-term trials of heart attacks and deaths are few, and large observational studies disagree about very low intakes [17][18][19][20].
+**How sure the evidence is.** High that cutting sodium lowers blood pressure, especially in people with hypertension [14][15]. Moderate for salt substitutes and for potassium [1][12][16]. Less certain on how low sodium should go, because long-term trials are few and large observational studies disagree about very low intakes [18][19].
 
 **What to do.**
-- **Start with packaged, restaurant and takeaway food**, where most sodium comes from, often about three-quarters of it in Western diets [7][9][10]. Bread, processed meat, cheese, snacks, stock cubes, soups, sauces and condiments such as soy and fish sauce are common sources [2][9][10].
-- **Read labels.** On US labels, 5% of the Daily Value or less per serving is low and 20% or more is high [10]. "No salt added" doesn't mean sodium-free [10].
+- **Start with packaged, restaurant and takeaway food**, where about three-quarters of sodium comes from in many Western diets [7][9][10]. Bread, processed meat, cheese, snacks, stock cubes, soups, sauces and condiments such as soy and fish sauce are common sources [2][9][10].
+- **Read labels.** On US labels, 5% of the Daily Value or less per serving is low and 20% or more is high [10].
 - **Cook with less salt** and use herbs, spices and pepper instead [2][9]. Your taste for salt fades as you cut back [10].
-- **Get potassium from food first:** beans, lentils, potatoes, squash, dried fruit, bananas, leafy greens and other vegetables and fruit [3][11]. WHO says food should be the main source [1].
+- **Get potassium from food first:** beans, lentils, potatoes, squash, dried fruit, bananas, leafy greens and other vegetables and fruit [1][3][11].
 - **Consider a potassium salt substitute** for salt you add at the table or in cooking, if none of the cautions below applies to you [1].
 
 **When to talk to your care team.**
-- **Before using a potassium salt substitute or potassium supplement** if you have kidney disease, are pregnant, are choosing for a child, or take a medicine that holds on to potassium (ACE inhibitors, ARBs, potassium-sparing diuretics such as amiloride, or MRAs such as spironolactone), or potassium supplements [1][4][7][11][22]. Also ask first if you have diabetes, since type 1 diabetes is among the conditions linked to high potassium [11], or if you're older: the UK's guideline advises against substitutes for older people and people with diabetes too (see [High blood pressure](high-blood-pressure.md)). Don't use one in cooking for the whole household if anyone in it is at risk [1].
+- **Before using a potassium salt substitute or potassium supplement** if you have kidney disease or diabetes, are older or pregnant, are choosing for a child, or take a potassium supplement or a medicine that holds on to potassium (ACE inhibitors, ARBs, potassium-sparing diuretics such as amiloride, or MRAs such as spironolactone) [1][4][7][11][22][24]. Don't use one in cooking for the whole household if anyone in it is at risk [1].
 - **Before eating much more potassium-rich food** if you have kidney disease or take those medicines; Europe and Canada advise a potassium blood test [4][7].
 - **Before cutting salt** if you take lithium, because a low-salt diet can raise lithium levels [21], or if you have a kidney condition that makes you lose salt [13].
 - **If you have heart failure,** ask how much sodium is right for you. A trial of very low sodium in heart failure found no fewer hospital visits or deaths [20].
@@ -50,15 +49,18 @@ Potassium is found mainly in fresh foods, and processing lowers it, so diets hea
 
 ### How much each authority advises
 
-WHO's limit of under 2,000 mg of sodium a day is a strong recommendation [1]. For children aged 2 to 15, WHO scales the adult limit down by energy needs [2]. Europe's 2024 blood pressure guideline promotes under 2,000 mg [5]; the class and level of that recommendation weren't in the parts of the guideline that could be read [4][5]. The 2025 US blood pressure guideline advises under 2,300 mg, moving towards an ideal of 1,500 mg, and notes that most US sodium comes from packaged and restaurant food [6]. According to the American Medical Association's summary, it also recommends potassium-based salt substitutes, except in kidney disease or with medicines that reduce potassium clearance, where extra monitoring is probably needed [22]. The US diabetes guideline advises under 2,300 mg for people with diabetes (grade B), and says cutting back on processed food is an effective way to get there [8]. The kidney guideline (KDIGO) suggests under 2,000 mg in chronic kidney disease (a weak recommendation on low-certainty evidence) [13]. The UK advises no more than 6 g of salt, or 2,400 mg of sodium [9]. Hypertension Canada makes healthy lifestyle change a strong recommendation for everyone with hypertension and cites WHO's figures for sodium and potassium [7].
+The table above gives the amounts. Behind them:
 
-For potassium, WHO suggests at least 3,510 mg a day from food for adults [3]. The US adequate intakes are 3,400 mg for men and 2,600 mg for women, 2,900 mg in pregnancy and 2,800 mg when breastfeeding [11]. Europe suggests 500 to 1,000 mg more a day for people with hypertension and a high sodium intake, through potassium-enriched salt (75% sodium chloride and 25% potassium chloride) or a diet rich in fruit and vegetables, but not for people with moderate or advanced kidney disease (class IIa, level A) [4].
+- **Strength.** WHO's sodium limit is a strong recommendation [1], and the US diabetes guideline's is grade B [8]. The kidney guideline (KDIGO) calls its own weak, on low-certainty evidence [13]. Europe's potassium advice is class IIa, level A [4]; the class of its sodium advice wasn't in the parts that could be read [4][5].
+- **Children.** WHO scales the sodium limit down by energy needs for ages 2 to 15 [2].
+- **Pregnancy and breastfeeding.** The US adequate intakes of potassium are 2,900 mg and 2,800 mg [11].
+- **Supplements.** The UK says not to take calcium, magnesium or potassium supplements to lower blood pressure [24].
 
 ### What cutting sodium does to blood pressure
 
 - **Dose and time.** A 2020 review of 133 trials and 12,197 people, all measuring sodium in 24-hour urine, found an average cut of 130 mmol a day (about 3,000 mg) lowered blood pressure by 4.3/2.1 mmHg [14]. In the authors' main model, each 50 mmol cut (a little over 1,000 mg of sodium) lowered the top number by about 1.1 mmHg, with no floor found; a simpler grouping by size of cut showed no clear trend [14]. The effect was about twice as large in trials lasting more than two weeks as in shorter ones, and larger in older people, non-white people and people with higher blood pressure [14]. Most trials were short and poorly reported, and only 5 of 136 results lasted beyond six months [14].
-- **Who gains most.** A 2020 Cochrane review of 195 trials found that, in white adults, cutting salt lowered blood pressure by 5.7/2.9 mmHg with hypertension (high-quality evidence) and by 1.1/0 mmHg with normal blood pressure. Effects may be a little larger in Black and Asian people, though that evidence was weaker [15].
-- **Blood fats and hormones.** The same Cochrane review found that cutting salt raised total cholesterol by about 5 mg/dL and triglycerides by about 7 mg/dL, with no clear change in LDL or HDL, and raised the hormones renin, aldosterone and noradrenaline [15]. Many of these trials were short; the review found the hormone and lipid changes more consistent than the blood pressure changes in people with normal blood pressure [15]. See [High cholesterol](high-cholesterol.md) for what those numbers mean.
+- **Who gains most.** The figures for white adults above come from a 2020 Cochrane review of 195 trials, which rated the evidence high quality for people with hypertension. Effects may be a little larger in Black and Asian people, though that evidence was weaker [15].
+- **Blood fats and hormones.** The same Cochrane review found that cutting salt raised total cholesterol by about 5 mg/dL and triglycerides by about 7 mg/dL, with no clear change in LDL or HDL, and raised the hormones renin, aldosterone and noradrenaline [15]. Many of these trials were short; the review found the hormone and lipid changes more consistent than the blood pressure changes in people with normal blood pressure [15].
 
 ### What potassium does
 
@@ -70,9 +72,12 @@ Higher potassium intake is linked to fewer strokes in observational studies, tho
 
 Lower-sodium salt substitutes replace some sodium chloride with potassium chloride [1][4]. US products contain about 440 to 2,800 mg of potassium per teaspoon [11].
 
-- **WHO (2025)** suggests that people who use table salt switch to a potassium-containing substitute, as a conditional recommendation on low-certainty evidence. It covers only salt added in cooking or at the table, not processed food or condiments, and doesn't replace cutting sodium from all sources [1]. It doesn't apply to pregnant women, children, or people with kidney problems or other conditions that hold on to potassium, including those on potassium-sparing diuretics or potassium supplements [1]. WHO advises using substitutes only where health care is good enough to pick up kidney disease, and not cooking family meals with them if anyone in the household is at risk of high potassium [1]. Just under half of the substitutes sold worldwide are iodised [1].
-- **The evidence.** A 2022 Cochrane review of 26 trials in about 35,000 adults found substitutes lowered blood pressure by 4.8/2.4 mmHg and probably slightly reduced non-fatal heart events and heart deaths (moderate certainty). Blood potassium rose slightly, by 0.12 mmol/L, with little or no difference in high potassium. Every trial excluded people for whom extra potassium could be harmful, so the results don't apply to them [16].
-- **The largest trial, SSaSS,** gave 20,995 people in China, mostly with a past stroke and high blood pressure, a substitute or regular salt for about 4.7 years. Strokes, major heart events and deaths were each about 12 to 13% less common with the substitute, and serious problems from high potassium were no more common. It was open-label and excluded people with kidney disease or on potassium-sparing diuretics or supplements [17]. Hypertension Canada cites it [7].
+- **WHO (2025)** suggests that people who use table salt switch to a potassium-containing substitute, as a conditional recommendation on low-certainty evidence. It covers only salt added in cooking or at the table, not processed food or condiments, and doesn't replace cutting sodium from all sources [1]. It doesn't apply to pregnant women, children, or people with kidney problems or other conditions that hold on to potassium, including those on potassium-sparing diuretics or potassium supplements [1]. WHO advises using substitutes only where health care is good enough to pick up kidney disease [1]. Just under half of the substitutes sold worldwide are iodised [1].
+- **US (2025)** recommends them, except with kidney disease or medicines that reduce potassium clearance, where extra monitoring is probably needed [22].
+- **Europe (2024)** names potassium-enriched salt (75% sodium chloride and 25% potassium chloride) as one way to add potassium [4].
+- **The UK** is the most cautious. It says that older people, people with diabetes or kidney disease, pregnant women, and people taking some blood pressure medicines, such as ACE inhibitors and ARBs, should not use them [24].
+- **The evidence.** A 2022 Cochrane review of 26 trials in about 35,000 adults found that substitutes, besides lowering blood pressure, probably slightly reduced non-fatal heart events and heart deaths (moderate certainty). Blood potassium rose slightly, by 0.12 mmol/L, with little or no difference in high potassium. Every trial excluded people for whom extra potassium could be harmful, so the results don't apply to them [16].
+- **The largest trial, SSaSS,** gave 20,995 people in China, mostly with a past stroke and high blood pressure, a substitute or regular salt for about 4.7 years. Serious problems from high potassium were no more common with the substitute. It was open-label and excluded people with kidney disease or on potassium-sparing diuretics or supplements [17]. Hypertension Canada cites it [7].
 
 ### Heart attacks, strokes and deaths
 
@@ -88,19 +93,18 @@ The large trials with heart outcomes cited here tested salt substitutes, which l
 
 **They differ** on four things.
 
-1. **The sodium limit.** WHO, Europe and KDIGO say under 2,000 mg [1][5][13]; the US says under 2,300 mg with an ideal of 1,500 mg [6], and the US diabetes guideline says under 2,300 mg [8]; the UK says 2,400 mg [9].
+1. **The sodium limit,** from 1,500 mg as the US ideal to 2,400 mg in the UK (see the table above).
 2. **How low to go.** PURE's authors argue that targets below 3 g of sodium aren't supported [19]. The pooled 24-hour urine cohorts and the blood pressure trials found no floor to the benefit [14][18].
 3. **A potassium target.** WHO sets one for everyone (at least 3,510 mg) [3]. The US gives adequate intakes rather than a target [11]. Europe advises a smaller increase only for people with hypertension and a salty diet [4].
-4. **Salt substitutes.** WHO suggests them for most adults with exclusions [1], the US blood pressure guideline recommends them except with kidney disease or potassium-holding medicines [22], and Europe names potassium-enriched salt as one way to add potassium [4]. The UK is more cautious, advising against them for several groups including older people and people with diabetes (see [High blood pressure](high-blood-pressure.md)). KDIGO's summary doesn't address them [13].
+4. **Salt substitutes.** WHO suggests them and the US recommends them, each with exclusions, and the UK excludes more people (see above).
 
 ### Putting it into practice
 
-- **Find the sodium.** In the US, over 70% of sodium comes from packaged and prepared food [10], and about 40% from deli sandwiches, pizza, burritos and tacos, soups, savoury snacks, poultry, pasta dishes, burgers and egg dishes [10]. Food Standards Scotland says about 75% comes from packaged food such as bread, cereal and ready meals [9]. Main sources vary by culture [2].
-- **Read the label.** The US Daily Value is under 2,300 mg; 5% or less per serving is low and 20% or more is high [10]. US label claims: sodium-free is under 5 mg per serving, very low sodium is 35 mg or less, low sodium is 140 mg or less, reduced sodium is at least 25% less than usual, and no salt added means none was added in processing, though the food may still contain sodium [10]. UK labels usually show salt; multiply sodium by 2.5 to get salt [9].
-- **Swap.** Fish tinned in spring water rather than brine, unsalted nuts, homemade stock instead of cubes, and herbs, spices and pepper instead of salt [9]. Take the salt shaker off the table and choose lower-sodium versions [2].
-- **Cut gradually.** Your preference for salt lessens over time [10].
+- **Find the sodium.** In the US, about 40% of sodium comes from deli sandwiches, pizza, burritos and tacos, soups, savoury snacks, poultry, pasta dishes, burgers and egg dishes [10]. Food Standards Scotland names bread, cereal and ready meals [9]. Main sources vary by culture [2].
+- **Read the label.** The US Daily Value is under 2,300 mg [10]. US label claims: sodium-free is under 5 mg per serving, very low sodium is 35 mg or less, low sodium is 140 mg or less, reduced sodium is at least 25% less than usual, and no salt added means none was added in processing, though the food may still contain sodium [10]. UK labels usually show salt [9].
+- **Swap.** Fish tinned in spring water rather than brine, unsalted nuts, and homemade stock instead of cubes [9]. Take the salt shaker off the table and choose lower-sodium versions [2].
 - **Add potassium from food.** Per serving, dried apricots, lentils, acorn squash, prunes, raisins, a baked potato, kidney beans and orange juice each give about 500 to 750 mg [11]; WHO also names spinach, cabbage, parsley, bananas, papayas and dates [3].
-- **Combine.** Lower sodium and a pattern such as DASH lower blood pressure more together; see [Healthy eating patterns](healthy-eating-patterns.md).
+- **Build it into a pattern.** DASH and similar patterns are rich in potassium: see [Healthy eating patterns](healthy-eating-patterns.md).
 
 ### Medicine interactions
 
@@ -113,11 +117,9 @@ These come from guidelines and patient information only. Your care team or pharm
 
 ### Who this changes for
 
-- **Kidney disease.** KDIGO suggests under 2,000 mg of sodium a day, but says salt restriction usually isn't right for people whose kidneys lose sodium [13]. People with moderate or advanced kidney disease who have had high potassium may be advised to limit foods rich in easily absorbed potassium, such as processed foods, with a renal dietitian's help [13]. Salt substitutes and extra potassium need a care team's advice [1][4].
-- **Heart failure.** A very low sodium target didn't reduce hospital visits or deaths in SODIUM-HF [20]; the right amount is a question for the care team.
+- **Kidney disease.** KDIGO says salt restriction usually isn't right for people whose kidneys lose sodium [13]. People with moderate or advanced kidney disease who have had high potassium may be advised to limit foods rich in easily absorbed potassium, such as processed foods, with a renal dietitian's help [13].
 - **Type 1 diabetes, heart failure, adrenal insufficiency and liver disease** are among the conditions linked to high potassium [11].
-- **Diabetes.** The US diabetes guideline's sodium advice is the same as for the general public [8]. It cites the DASH4D trial, in which a lower-sodium eating pattern lowered the top number by 4.6 mmHg in people with type 2 diabetes [8]. See the substitute caution above.
-- **Pregnancy and children.** WHO's substitute recommendation doesn't cover them, as there wasn't enough evidence [1]. WHO scales sodium limits down for children aged 2 to 15 [2].
+- **Diabetes.** The US sodium limit is the same as for everyone else [8].
 - **Older people and those with higher blood pressure** tend to see a larger drop in blood pressure from cutting salt [14].
 - **Iodine.** WHO advises that all salt eaten should be iodised, and says cutting salt and iodising it are compatible [2].
 
@@ -128,9 +130,9 @@ These come from guidelines and patient information only. Your care team or pharm
 3. **WHO.** Guideline: potassium intake for adults and children (2012), as summarised in WHO's e-Library of Evidence for Nutrition Actions, https://www.who.int/tools/elena/interventions/potassium-cvd-adults (page updated 9 August 2023). Read 2026-12-23; the guideline itself on NCBI Bookshelf could not be read because of fetch limits. Supports the recommendation of at least 3,510 mg a day from food, its aims, food sources and the effect of processing.
 4. **European Society of Cardiology (ESC).** 2024 ESC Guidelines for the management of elevated blood pressure and hypertension (McEvoy JW et al., Eur Heart J 2024;45:3912–4018, doi:10.1093/eurheartj/ehae178). Institutional repository copy, https://repisalud.isciii.es/bitstreams/4fe1933e-3844-454d-9cef-4a64b5debafe/download, read 2026-12-23: the tables of new and revised recommendations; the lifestyle chapter (section 8.2.1) was beyond the part that could be read. Supports the potassium recommendation (class IIa, level A) with its exclusion and the 75/25 substitute, and potassium monitoring (class IIa, level C).
 5. **Burlacu A, Kuwabara M, Brinza C, Kanbay M.** Key updates to the 2024 ESC hypertension guidelines and future perspectives. Medicina (Kaunas) 2025;61(2):193. https://pmc.ncbi.nlm.nih.gov/articles/PMC11857694/. Read 2026-12-23. A secondary summary, used because the guideline's lifestyle chapter couldn't be read. Supports Europe's goal of under 2 g of sodium a day.
-6. **American Heart Association.** New high blood pressure guideline emphasizes prevention, early treatment to reduce CVD risk, news release on the 2025 AHA/ACC guideline (Hypertension 2025, doi:10.1161/HYP.0000000000000249). 14 August 2025. https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk. Read 2026-12-23; the full guideline was not opened. Supports the US sodium target, packaged and restaurant food as the main source, and that the release doesn't mention potassium or substitutes.
-7. **Hypertension Canada.** Goupil R et al. Hypertension Canada guideline for the diagnosis and treatment of hypertension in adults in primary care. CMAJ 2025;197:E549, doi:10.1503/cmaj.241770. https://www.cmaj.ca/content/197/20/E549. Read 2026-12-23. Supports the strong lifestyle recommendation, the cited WHO sodium and potassium figures, processed food as the main source, the cited salt substitute trial, and potassium monitoring including after spironolactone.
-8. **American Diabetes Association.** 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care 2027;50(Suppl 1):S95–S143, doi:10.2337/dc27-S005. https://pmc.ncbi.nlm.nih.gov/articles/PMC13875155/. Read 2026-12-23, the first five-sixths of the text. Supports recommendation 5.19 (under 2,300 mg, grade B) and cutting processed food.
+6. **American Heart Association.** New high blood pressure guideline emphasizes prevention, early treatment to reduce CVD risk, news release on the 2025 AHA/ACC guideline (Hypertension 2025, doi:10.1161/HYP.0000000000000249). 14 August 2025. https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk. Read 2026-12-23; the full guideline was not opened. Supports the US sodium target, and that the release doesn't mention potassium or substitutes.
+7. **Hypertension Canada.** Goupil R et al. Hypertension Canada guideline for the diagnosis and treatment of hypertension in adults in primary care. CMAJ 2025;197:E549, doi:10.1503/cmaj.241770. https://www.cmaj.ca/content/197/20/E549. Read 2026-12-23. Supports the cited WHO sodium and potassium figures, processed food as the main source, the cited salt substitute trial, and potassium monitoring including after spironolactone.
+8. **American Diabetes Association.** 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care 2027;50(Suppl 1):S95–S143, doi:10.2337/dc27-S005. https://pmc.ncbi.nlm.nih.gov/articles/PMC13875155/. Read 2026-12-23, the first five-sixths of the text. Supports recommendation 5.19 (under 2,300 mg, grade B).
 9. **Food Standards Scotland.** Salt. https://www.foodstandards.gov.scot/consumer-advice/healthy-eating/balanced-diet/understanding-nutrients/salt. Read 2026-12-23; no date shown. Supports the UK limit of 6 g of salt (2.4 g sodium), the sodium-to-salt conversion, packaged food as about 75% of intake, common sources and swaps.
 10. **US Food and Drug Administration.** Sodium in your diet. Content current as of 5 March 2024. https://www.fda.gov/food/nutrition-education-resources-materials/sodium-your-diet. Read 2026-12-23. Supports the Daily Value, the 5% and 20% rule, label claims, packaged and prepared food as over 70% of intake, top US sources, US average intake and that the taste for salt fades.
 11. **US National Institutes of Health, Office of Dietary Supplements.** Potassium: fact sheet for health professionals. Updated 2 June 2022. https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/. Read 2026-12-23. Supports the US adequate intakes, average US intakes, food sources with amounts, no upper limit in healthy people, conditions linked to high potassium, substitute potassium content, the 99 mg supplement limit, medicine interactions and the summary of stroke evidence.
@@ -146,6 +148,7 @@ These come from guidelines and patient information only. Your care team or pharm
 21. **NHS.** Common questions about lithium. https://www.nhs.uk/medicines/lithium/common-questions-about-lithium/. Read 2026-12-23. Supports the advice to avoid a low-salt diet while taking lithium.
 22. **American Medical Association.** New BP guideline: 5 things physicians should know. 2025. https://www.ama-assn.org/delivering-care/hypertension/new-bp-guideline-5-things-physicians-should-know. Read 2026-12-23. A secondary summary of the 2025 AHA/ACC guideline, whose full text wasn't opened. Supports the recommendation for potassium-based salt substitutes and its exceptions.
 23. **ESC.** Essential messages: 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. https://escardio.org/static-file/Escardio/Guidelines/Products/Essential%20Messages/2024%20EM/Essential%20Messages_2024%20HTN.pdf. Read 2026-12-23. Supports the gaps in evidence on potassium and on separating sodium reduction from added potassium.
+24. **NICE (UK).** Hypertension in adults: diagnosis and management, NG136. Published August 2019, updated through February 2026. Guideline PDF https://www.nice.org.uk/guidance/ng136/resources/hypertension-in-adults-diagnosis-andmanagement-pdf-66141722710213. Read 2026-12-23 (the copy read reflects the November 2023 update). Supports who the UK says should not use salt substitutes, and its advice against calcium, magnesium and potassium supplements.
 
 ## What could change this
 
@@ -154,7 +157,10 @@ These come from guidelines and patient information only. Your care team or pharm
 - **WHO's potassium guideline** dates from 2012; an update, or a WHO review of sodium targets, could change the figures.
 - **The full SSaSS and Ma et al. papers** should replace the summaries used here.
 - **Other salt substitute trials** not read this run: DECIDE-Salt in Chinese care homes, a village-wide trial in Peru and a trial in India. Trials in people with diabetes or kidney disease, and long-term trials of sodium reduction on heart attacks and deaths, could settle how low to go.
-- **NICE NG136** couldn't be reopened this run; its advice on substitutes is taken from the merged blood pressure topic and should be checked and cited here.
+- **NICE NG136** [24] couldn't be reopened on 1 January 2027, so its newest text should be checked for changes to its advice on substitutes.
 - **ADA Standards of Care** are revised every year.
 
-## Reviewer notes
+## Related topics
+
+- [Healthy eating patterns](healthy-eating-patterns.md): DASH and other patterns rich in potassium.
+- [High blood pressure](../conditions/high-blood-pressure.md): what your numbers mean and how to measure them.
