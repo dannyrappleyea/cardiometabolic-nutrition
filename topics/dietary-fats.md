@@ -38,7 +38,7 @@ On 2,000 calories a day, 10% is about 22 g of saturated fat and 7% is about 16 g
 - **Don't rely on fish oil capsules** to protect your heart [4][7][8].
 
 **When to talk to your care team.**
-- **Before changing your fat intake on your own,** if your triglycerides are very high (500 mg/dL, or 5.6 mmol/L, or more). You may need much less fat of every kind, healthy oils included, and the advice at this level is not to drink alcohol at all [25], because very high levels can inflame the pancreas (see [High cholesterol](high-cholesterol.md)).
+- **Before changing your fat intake on your own,** if your triglycerides are very high (500 mg/dL, or 5.6 mmol/L, or more). You may need much less fat of every kind, healthy oils included, and the advice at this level is not to drink alcohol at all [25][36], because very high levels can inflame the pancreas (see [High cholesterol](high-cholesterol.md)).
 - **Before taking fish oil or omega-3 capsules,** if you have heart disease or an irregular heartbeat, or take warfarin or blood pressure medicine [23][26].
 - **Don't stop or skip a cholesterol medicine** because you've changed what you eat. This swap lowers LDL by much less than a statin does [17].
 
@@ -154,7 +154,7 @@ These come from official safety notices, guidelines and one reference manual. Yo
 
 ### Who this changes for
 
-- **Very high triglycerides.** From 500 mg/dL (5.6 mmol/L), the American College of Cardiology advises no alcohol at all and a low-fat diet, or a very low-fat one for some people. That is earlier than the level of 10 mmol/L (880 mg/dL) that Europe flags for pancreatitis risk (see [High cholesterol](high-cholesterol.md)). From 1,000 mg/dL (11.3 mmol/L), it advises a very low-fat diet of 10 to 15% of calories, sometimes even less for a time, and still no alcohol [25]. This limits healthy oils too, and needs a care team and a dietitian. See [Alcohol](alcohol.md) for lower levels.
+- **Very high triglycerides.** From 500 mg/dL (5.6 mmol/L), the American College of Cardiology advises no alcohol at all and a low-fat diet, or a very low-fat one for some people. That is earlier than the level of 10 mmol/L (880 mg/dL) that Europe flags for pancreatitis risk (see [High cholesterol](high-cholesterol.md)). From 1,000 mg/dL (11.3 mmol/L), it advises a very low-fat diet of 10 to 15% of calories, sometimes even less for a time, and still no alcohol [25]. The 2026 US cholesterol guideline also advises no alcohol from 500 mg/dL, with the fat limit set for each person, and very little fat from 1,000 mg/dL [36]. This limits healthy oils too, and needs a care team and a dietitian. If you drink heavily every day or get withdrawal symptoms, get medical help before you stop or cut down, because stopping suddenly can be very dangerous [37]. See [Alcohol](alcohol.md) for that, and for the advice at lower triglyceride levels.
 - **Heart disease, or a high risk of it.** You probably have the most to gain from the swap [16], and the UK's 7% limit is meant for you [8].
 - **Type 2 diabetes.** The same swap helps your heart and blood sugar [7][20]. Australia suggests no more than 7 eggs a week [11].
 - **Ketogenic and very low-carbohydrate diets** can bring a lot of saturated fat. If you follow one, ask for a cholesterol check. See [Healthy eating patterns](healthy-eating-patterns.md) for the other cautions.
@@ -199,11 +199,13 @@ These come from official safety notices, guidelines and one reference manual. Yo
 33. **Ramsden CE, Zamora D, Majchrzak-Hong S, et al.** Re-evaluation of the traditional diet-heart hypothesis: analysis of recovered data from Minnesota Coronary Experiment (1968-73). BMJ 2016;353:i1246, doi:10.1136/bmj.i1246, corrected 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC4836695. Read 2026-12-29. Supports the Minnesota result and its limits.
 34. **Mansfeldt JM, Abodi M, Brenna JT, et al.** Revisiting the evidence underlying dietary recommendations on saturated fats and cardiovascular disease. Adv Nutr 2026;17:100746. https://www.binasss.sa.cr/nov26/3.pdf. Read 2026-12-29. Part-funded by The Nutrition Coalition, whose director is an author. Supports the results of studies that follow people over time.
 35. **NHS (UK).** Fish and shellfish. Last reviewed 26 June 2026. https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/. Read 2026-12-29. Supports the upper limits on oily fish.
+36. **American College of Cardiology and American Heart Association.** 2026 Guideline on the Management of Dyslipidemia (Blumenthal RS, Morris PB, et al., J Am Coll Cardiol 2026, doi:10.1016/j.jacc.2025.11.016). Read in a copy at https://news.randox.com/wp-content/uploads/2026/04/2026-Guideline-on-the-Management_compressed.pdf, 2027-01-01: the recommendations on diet for raised triglycerides (section 4.1.2.2). Supports no alcohol, and the fat limits, from 500 and 1,000 mg/dL.
+37. **NHS (UK).** Alcohol use disorder. Last reviewed 24 April 2026. https://www.nhs.uk/conditions/alcohol-use-disorder/. Read 2027-01-01. Supports getting medical help before stopping or cutting down.
 
 ## What could change this
 
 - **WHO** has further guidelines in preparation on polyunsaturated fat [1] and on [tropical oils](https://www.who.int/news-room/events/detail/2024/05/22/default-calendar/first-meeting-of-the-who-expert-group-to-develop-a-guideline-on-consumption-of-tropical-oils), which would cover coconut and palm oil.
-- **The 2026 US cholesterol guideline** (ACC/AHA) should be read in full when it can be opened. Its diet advice isn't used here.
+- **The 2026 US cholesterol guideline** (ACC/AHA) [36] is used here only for very high triglycerides. The rest of its diet advice should be compared at the next re-check.
 - **Europe's guidelines.** Their own diet chapters should replace the leaflet used here [10].
 - **The Annals review** [16] should be read in full, above all for its results by starting risk.
 - **Fish oil in kidney failure.** In a 2025 trial of 1,228 people on dialysis, 4 g a day cut serious heart and vessel events by 43%. An editorial asks for a second trial first ([American College of Cardiology summary](https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2025/11/12/16/35/PISCES)).
