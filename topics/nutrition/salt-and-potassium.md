@@ -4,7 +4,7 @@ Researched: 2026-12   Re-check by: 2027-12
 
 ## In brief
 
-**What this is.** Salt is sodium chloride, and sodium is the part that matters for blood pressure: too much raises it, and with it the risk of heart and blood vessel disease [2]. Potassium works the other way. Eating more of it, mostly from vegetables, fruit, beans and nuts, lowers blood pressure [3][12]. Adults worldwide averaged about 4,300 mg of sodium a day in 2021, more than twice WHO's limit [2], and US adults average about 3,400 mg [10].
+**What this is.** Salt is sodium chloride, and sodium is the part that matters for blood pressure: too much raises it, and with it the risk of heart and blood vessel disease [2]. Potassium works the other way. Eating more of it, mostly from vegetables, fruit, beans and nuts, lowers blood pressure [3][12]. Adults worldwide averaged about 4,300 mg of sodium a day in 2021, more than twice WHO's limit [2], and Americans average about 3,400 mg [10].
 
 **How much.**
 

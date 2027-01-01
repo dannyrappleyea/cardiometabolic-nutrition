@@ -6,7 +6,7 @@ Researched: 2026-12   Re-check by: 2027-12
 
 **What this is.** An eating pattern is the whole mix of what you eat and drink, rather than any single food or nutrient [7]. Guidelines for high blood pressure, high blood sugar and high cholesterol now mostly advise a healthy pattern rather than a list of foods to avoid [1][2][3][5][6]. The two best studied are **DASH** (Dietary Approaches to Stop Hypertension) and the **Mediterranean** pattern. Others with good evidence are the **Portfolio** pattern, built for cholesterol, and **vegetarian** and **Nordic** patterns [2][3].
 
-**What the healthy patterns share.** More vegetables, fruit, whole grains, beans and lentils, nuts and seeds; fish; liquid plant oils such as olive oil; and less red and processed meat, refined grains, sugary drinks, sweets, highly processed food and salt [1][2][7][8]. Diabetes bodies in the US, Europe and Canada say no single pattern is best for everyone. The right one fits your tastes, culture and goals well enough to keep [1][2][3].
+**What the healthy patterns share.** More vegetables, fruit, whole grains, beans and lentils, nuts and seeds; fish; liquid plant oils such as olive oil; and less red and processed meat, refined grains, sugary drinks, sweets, highly processed food and salt [1][2][7][8]. Diabetes bodies in the US, Europe and Canada say no single pattern is best for everyone [1][2][3]. The right one fits your tastes, culture and goals well enough to keep [1][2][3].
 
 **What the evidence shows.**
 
@@ -21,7 +21,7 @@ Researched: 2026-12   Re-check by: 2027-12
 
 **What to do.**
 - **Pick a pattern you can keep.** Start from what you already eat and make swaps: whole grains for refined ones, beans or fish for some red and processed meat, olive or another liquid plant oil for butter, water for sugary drinks [1][7][8].
-- **Lean towards your main concern.** The evidence is strongest for DASH on blood pressure, Mediterranean eating on blood sugar and heart risk, and Portfolio on LDL [2][13][16][18]. They overlap, and trials haven't compared them all head to head.
+- **Lean towards your main concern.** Good matches are DASH for blood pressure, Mediterranean eating for blood sugar and heart risk, and Portfolio for LDL [2][13][16][18]. They overlap, and trials haven't compared them all head to head.
 - **Pair it with less salt** if your blood pressure is high. Low-salt versions of these patterns lowered blood pressure in trials [19][20].
 - **Ask for a dietitian,** above all with diabetes [1] or kidney disease [21].
 

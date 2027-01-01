@@ -146,7 +146,7 @@ The newest review is the most favourable. It counted anything under 40% of calor
 
 **They differ** on five things.
 
-1. **How much fibre.** From WHO's 25 g for adults in general [1] to as much as 50 g with diabetes in Canada [45] (see the table above).
+1. **How much fibre.** From 21 g for women over 50 [9] to as much as 50 g with diabetes [45], both in Canada. WHO says at least 25 g for all adults [1].
 2. **How much carbohydrate.** The UK keeps about half of calories as the average for the population [3], and WHO's range is about 45 to 75% [2]. The US and European diabetes guidelines set no ideal amount [6][8].
 3. **Low-carb eating.** The US diabetes guideline recommends eating less carbohydrate for some adults with diabetes [6]. The UK's review supports it for up to 6 months in type 2 diabetes with overweight or obesity [18]. The US dietary guidelines say some people with chronic disease may do better on it [7]. Europe accepts a wide range of intakes but advises against ketogenic diets [8], as does Canada's cholesterol guideline [49].
 4. **Glycaemic index.** Canada [9], NICE [10] and Europe [8] use it. WHO doesn't [33].

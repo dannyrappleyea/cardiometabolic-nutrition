@@ -24,7 +24,7 @@ Researched: 2026-12   Re-check by: 2027-12
 - **Blood sugar can drop too low,** up to 24 hours after drinking, if you take insulin or tablets that make your body release more insulin [12][23].
 - **No heart benefit you can count on.** Moderate drinkers have less heart disease and type 2 diabetes in many studies [20][37], but studies that use genes to test cause and effect don't back this up [20][21].
 
-**How sure the evidence is.** High that heavier drinking raises blood pressure and that cutting it back helps [15][16]. Moderate that small amounts raise it a little [15][16][18]. Low on whether light drinking helps or harms the heart [10][20][21][37].
+**How sure the evidence is.** High that heavier drinking raises blood pressure and that cutting it back helps [15][16]. Moderate that small amounts raise it a little [16][18], though trials found no clear fall when light drinkers cut down [15]. Low on whether light drinking helps or harms the heart [10][20][21][37].
 
 **What to do.**
 - **Check first that it's safe to cut down.** If your body may depend on alcohol, get medical help before you do (see below).
@@ -39,7 +39,7 @@ Researched: 2026-12   Re-check by: 2027-12
 - **If you take medicines,** ask whether alcohol is safe with them. See Medicine interactions below.
 - **If cutting down is hard.** Doctors and alcohol services can help [24].
 
-**Don't drink at all** if you're pregnant or trying to be [4][5][6], or if you're recovering from alcohol use disorder or can't control how much you drink [8]. The US dietary guidelines also say to avoid it completely if you have a condition or take a medicine that it interacts with [8]. That can include common medicines for these three conditions, though other authorities set limits for many of them instead, so ask your pharmacist or doctor about yours.
+**Don't drink at all** if you're pregnant or trying to be [4][5][6], or if you're recovering from alcohol use disorder or can't control how much you drink [8]. The US dietary guidelines also say to avoid alcohol completely if you have a condition or take a medicine that it interacts with [8]. That can include common medicines for high blood pressure, diabetes and high cholesterol, though other authorities set limits for many of them instead, so ask your pharmacist or doctor about yours.
 
 ## Going deeper
 
