@@ -24,7 +24,7 @@ Researched: 2026-12   Re-check by: 2027-12
 - **Blood sugar can drop too low,** up to 24 hours after drinking, if you take insulin or tablets that make your body release more insulin [12][23].
 - **No heart benefit you can count on.** Moderate drinkers have less heart disease and type 2 diabetes in many studies [20][37], but studies that use genes to test cause and effect don't back this up [20][21].
 
-**How sure the evidence is.** High that heavier drinking raises blood pressure and that cutting it back helps [15][16]. Moderate that small amounts raise it a little: long-term studies say so, but trials haven't shown a fall when light drinkers stop [15][16][18]. Low on whether light drinking helps or harms the heart [10][20][21][37].
+**How sure the evidence is.** High that heavier drinking raises blood pressure and that cutting it back helps [15][16]. Moderate that small amounts raise it a little [15][16][18]. Low on whether light drinking helps or harms the heart [10][20][21][37].
 
 **What to do.**
 - **Check first that it's safe to cut down.** If your body may depend on alcohol, get medical help before you do (see below).
@@ -35,11 +35,11 @@ Researched: 2026-12   Re-check by: 2027-12
 
 **When to talk to your care team.**
 - **Before you stop or cut down, if your body may depend on alcohol.** Signs are finding your drinking hard to control [24], or feeling anxious, shaky, sweaty or sick when you haven't had a drink [24][36]. Stopping suddenly can be very dangerous [36]. If you drink heavily most days and aren't sure, ask before you change anything.
-- **Call emergency services** for hallucinations, confusion, severe shaking, extreme restlessness or a seizure after stopping or cutting down [24][36], or if someone with diabetes who has been drinking passes out [12].
+- **Call emergency services** for hallucinations, confusion, visible shaking, unusual restlessness or irritability, or a seizure after stopping or cutting down [24][36], or if someone with diabetes who has been drinking passes out [12].
 - **If you take medicines,** ask whether alcohol is safe with them. See Medicine interactions below.
 - **If cutting down is hard.** Doctors and alcohol services can help [24].
 
-**Don't drink at all** if you're pregnant or trying to be [4][5][6], or if you're recovering from alcohol use disorder or can't control how much you drink [8]. The US dietary guidelines also say to avoid alcohol completely if you have a condition or take a medicine that it interacts with [8]. That can include common medicines for these three conditions. Other authorities set limits for many of them instead, so ask your pharmacist or doctor about yours.
+**Don't drink at all** if you're pregnant or trying to be [4][5][6], or if you're recovering from alcohol use disorder or can't control how much you drink [8]. The US dietary guidelines also say to avoid it completely if you have a condition or take a medicine that it interacts with [8]. That can include common medicines for these three conditions, though other authorities set limits for many of them instead, so ask your pharmacist or doctor about yours.
 
 ## Going deeper
 
@@ -134,7 +134,7 @@ Alcohol has 7 kcal per gram, nearly as much as fat. A pint of 5% beer has up to 
 
 ### Stopping safely
 
-If your body has come to depend on alcohol, stopping overnight can harm you [24]. Signs include waking up anxious, sweating, mild shaking, and feeling or being sick in the morning [24]. If you get them, don't stop or cut down on your own [36]. A doctor or alcohol service can plan it with you and may give you medicine to help [24]. Withdrawal usually starts within 6 to 12 hours of the last drink and lasts 3 to 7 days [36]. The signs that need emergency care are at the top of this page.
+If your body has come to depend on alcohol, stopping overnight can harm you [24]. Signs include waking up anxious, sweating, mild shaking, and feeling or being sick in the morning [24]. If you get them, don't stop or cut down on your own [36]. A doctor or alcohol service can plan it with you and may give you medicine to help [24]. Withdrawal usually starts within 6 to 12 hours of the last drink and lasts 3 to 7 days [36]. Hallucinations, confusion, visible shaking, unusual restlessness or irritability, or a seizure need emergency care [24][36].
 
 ### Medicine interactions
 

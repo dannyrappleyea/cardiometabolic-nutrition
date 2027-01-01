@@ -8,7 +8,7 @@ Researched: 2026-12   Re-check by: 2027-12
 
 Most people with diabetes have type 2, where the body doesn't use insulin well. Type 1, where it can't make enough, needs insulin every day [1]. **Prediabetes** is higher than normal but below the diabetes range, and is linked to a higher chance of type 2 diabetes [1][2].
 
-**What the numbers mean.** Guidelines agree on where diabetes starts, but not on where prediabetes starts. Below about 5.7% on HbA1c or 5.5 mmol/L fasting, none of them raises a concern.
+**What the numbers mean.** Guidelines agree on where diabetes starts, but not on where prediabetes starts. Below 5.7% on HbA1c and 5.5 mmol/L fasting, none of them calls it prediabetes or high risk, though you can still be at raised risk for other reasons [6].
 
 | Test | Concerning: prediabetes, US [4] | Concerning: prediabetes or high risk, elsewhere | High: diabetes, all guidelines [2][3][4][6][9] |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Without clear symptoms, a result in the diabetes range must be confirmed by a se
 **When to talk to your care team.**
 - **Now, or call emergency services:** very high sugar with ongoing vomiting, being unable to keep fluids down, confusion or drowsiness, or sugar that won't come down with treatment [5]; or low sugar in someone who is not alert or can't swallow [5].
 - **Soon:** thirst, passing a lot of urine, blurred vision, tiredness or weight loss you can't explain [1]; a result in the diabetes range that hasn't been confirmed [4]; diabetes in a past pregnancy, which calls for a test at least every 1 to 3 years [4].
-- **Before you start:** a low-calorie diet, such as the ones of about 800 kcal a day aimed at putting diabetes into remission [7][8]; a big change in how much carbohydrate you eat, if you take insulin or tablets that can cause low sugar [5][7]; or a very low-carb diet, if you take an SGLT2 inhibitor (names ending in "-gliflozin"), because together they can cause a dangerous build-up of acid (see [Carbohydrates](../nutrition/carbohydrates.md)).
+- **Before you start:** a low-calorie diet, such as the ones of about 800 kcal a day aimed at putting diabetes into remission [7][8]; a big change in how much carbohydrate you eat, if you take insulin or tablets that can cause low sugar [5][7]; or a very low-carb diet, if you take an SGLT2 inhibitor (names ending in "-gliflozin"), because together they can cause a dangerous build-up of acid. Very low-carb diets aren't recommended either if you are pregnant or breastfeeding, have kidney disease, or have or are at risk of an eating disorder, and with type 1 diabetes you should ask first (see [Carbohydrates](../nutrition/carbohydrates.md)).
 
 ## Going deeper
 

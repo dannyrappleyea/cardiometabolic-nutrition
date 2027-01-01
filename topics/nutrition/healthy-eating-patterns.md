@@ -6,7 +6,7 @@ Researched: 2026-12   Re-check by: 2027-12
 
 **What this is.** An eating pattern is the whole mix of what you eat and drink, rather than any single food or nutrient [7]. Guidelines for high blood pressure, high blood sugar and high cholesterol now mostly advise a healthy pattern rather than a list of foods to avoid [1][2][3][5][6]. The two best studied are **DASH** (Dietary Approaches to Stop Hypertension) and the **Mediterranean** pattern. Others with good evidence are the **Portfolio** pattern, built for cholesterol, and **vegetarian** and **Nordic** patterns [2][3].
 
-**What the healthy patterns share.** More vegetables, fruit, whole grains, beans and lentils, nuts and seeds; fish; liquid plant oils such as olive oil; and less red and processed meat, refined grains, sugary drinks, sweets, highly processed food and salt [1][2][7][8]. No single pattern is best. The right one fits your tastes, culture and goals well enough to keep [1][2][3].
+**What the healthy patterns share.** More vegetables, fruit, whole grains, beans and lentils, nuts and seeds; fish; liquid plant oils such as olive oil; and less red and processed meat, refined grains, sugary drinks, sweets, highly processed food and salt [1][2][7][8]. Diabetes bodies in the US, Europe and Canada say no single pattern is best for everyone. The right one fits your tastes, culture and goals well enough to keep [1][2][3].
 
 **What the evidence shows.**
 
@@ -17,11 +17,11 @@ Researched: 2026-12   Re-check by: 2027-12
 | Portfolio | LDL cholesterol about 17% lower when added to a cholesterol-lowering diet [18] | High for LDL [18] |
 | Vegetarian | Better HbA1c, LDL and weight in people with diabetes [2] | Moderate [2] |
 
-**How sure the evidence is overall.** Moderate. The effects on blood pressure, blood sugar and LDL come from trials. Whether these patterns prevent heart attacks, strokes and deaths rests on a few trials, nearly all of Mediterranean eating, and on observational studies [13][14][17][25][27].
+**How sure the evidence is overall.** Moderate. The effects on blood pressure, blood sugar and LDL come from trials. Whether these patterns prevent heart attacks, strokes and deaths rests on a few trials, nearly all of Mediterranean eating, one of which had to be republished after flaws in how people were assigned to groups, and on observational studies [13][14][17][25][27].
 
 **What to do.**
 - **Pick a pattern you can keep.** Start from what you already eat and make swaps: whole grains for refined ones, beans or fish for some red and processed meat, olive or another liquid plant oil for butter, water for sugary drinks [1][7][8].
-- **Match it to your main concern.** DASH for blood pressure, Mediterranean for blood sugar or heart risk, Portfolio for LDL [2][13][16][18].
+- **Lean towards your main concern.** The evidence is strongest for DASH on blood pressure, Mediterranean eating on blood sugar and heart risk, and Portfolio on LDL [2][13][16][18]. They overlap, and trials haven't compared them all head to head.
 - **Pair it with less salt** if your blood pressure is high. Low-salt versions of these patterns lowered blood pressure in trials [19][20].
 - **Ask for a dietitian,** above all with diabetes [1] or kidney disease [21].
 
@@ -154,7 +154,7 @@ These come from guidelines and patient information only. Your care team or pharm
 
 - **ADA Standards of Care** are revised every year; the 2028 edition may change its pattern recommendations.
 - **The 2024 ESC hypertension guideline's lifestyle chapter** should be read in full, to replace the 2018 wording quoted here.
-- **The 2026 ACC/AHA dyslipidemia guideline**'s diet advice wasn't in the summaries reachable this run; it should be read and added to the comparison.
+- **The 2026 ACC/AHA dyslipidemia guideline**'s diet advice can now be read in a copy (see the sources of [High cholesterol](../conditions/high-cholesterol.md)). It should be added to the comparison at the next re-check.
 - **New 2026 ESC guidelines** on heart disease with kidney disease and on cardiac rehabilitation, and Diabetes Canada's 2025 kidney disease guideline, may hold diet advice worth adding.
 - **The full texts** of the 2025 US blood pressure guideline, the 2026 US prevention guideline [26], the 2026 ACC statement [28], the 2025 Cochrane DASH review [25], the CORDIOPREV paper and the DASH4D paper should be read when reachable, to replace the summaries used here.
 - **An update of the Cochrane Mediterranean review** that includes CORDIOPREV and later trials could settle whether the certainty on heart attacks and deaths is low [13] or moderate [27].

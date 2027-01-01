@@ -15,9 +15,9 @@ Read the page for your condition, then the nutrition topics beside it, which mov
 | [High cholesterol](topics/conditions/high-cholesterol.md) | [Fats](topics/nutrition/dietary-fats.md), [carbohydrates](topics/nutrition/carbohydrates.md) for the fibre that lowers LDL, and [healthy eating patterns](topics/nutrition/healthy-eating-patterns.md) |
 
 - **More than one condition?** Start with [healthy eating patterns](topics/nutrition/healthy-eating-patterns.md), which help all three.
-- **High triglycerides?** Read [losing weight](topics/nutrition/losing-weight.md) and [alcohol](topics/nutrition/alcohol.md) too.
-- **If you drink,** read [alcohol](topics/nutrition/alcohol.md), whatever your condition.
-- **If you take medicines, are pregnant or have another condition,** check "When to talk to your care team" on each page before you change anything.
+- **High triglycerides?** Read [losing weight](topics/nutrition/losing-weight.md) and [alcohol](topics/nutrition/alcohol.md) too. At 500 mg/dL (5.6 mmol/L) or more, talk to your care team before you change what you eat.
+- **If you drink,** read [alcohol](topics/nutrition/alcohol.md), whatever your condition. If your body may depend on alcohol, get medical help before you cut down.
+- **If you take medicines, are pregnant, have another condition or have ever had an eating disorder,** check "When to talk to your care team" and "Who this changes for" on each page before you change anything.
 
 ## All topics
 

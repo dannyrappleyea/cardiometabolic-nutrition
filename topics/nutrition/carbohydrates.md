@@ -134,7 +134,7 @@ The newest review is the most favourable. It counted anything under 40% of calor
 - **Remission.** At 6 months, 57% of people on low-carb had an HbA1c below 6.5%, against 31% on other diets. Many were still taking diabetes medicine. Counting only people off medicine, there was no clear difference [19].
 - **Triglycerides** fall by about 0.3 mmol/L (27 mg/dL) and stay lower at a year (high certainty) [19].
 - **LDL can rise.** In the BMJ review it was about 0.14 mmol/L (5 mg/dL) higher at a year, though that could be chance [19], and Cochrane found little or no difference at 1 to 2 years [21]. On ketogenic diets, a review of 53 trials found an average rise of about 8 mg/dL (0.21 mmol/L; low certainty). It was about 25 mg/dL (0.64 mmol/L) in people with a BMI of 25 or less, and not clear in people with type 2 diabetes [34].
-- **Against Mediterranean eating.** In the Keto-Med trial, 33 adults with prediabetes or type 2 diabetes spent 12 weeks on each of a ketogenic and a Mediterranean diet. HbA1c fell about equally on both. The ketogenic diet lowered triglycerides more but raised LDL by about 10%, while the Mediterranean diet lowered it by about 5%. The ketogenic diet was lower in fibre and several vitamins and minerals, and afterwards people ate closer to the Mediterranean diet [48].
+- **Compared with Mediterranean eating.** In the Keto-Med trial, 33 adults with prediabetes or type 2 diabetes spent 12 weeks on each of a ketogenic and a Mediterranean diet. HbA1c fell about equally on both. The ketogenic diet lowered triglycerides more but raised LDL by about 10%, while the Mediterranean diet lowered it by about 5%. The ketogenic diet was lower in fibre and several vitamins and minerals, and afterwards people ate closer to the Mediterranean diet [48].
 
 **Is quality or amount the bigger lever?** One review tested them against each other in 10 trials with 499 people, nearly all with type 2 diabetes. More carbohydrate with more fibre beat less carbohydrate with less fibre: HbA1c was 0.5 points lower and LDL 0.16 mmol/L (6 mg/dL) lower (both moderate certainty). The "lower" diets still held 34 to 47% of calories as carbohydrate, so it says little about strict low-carb diets. The newest trial dates from 2012 [35].
 
@@ -146,7 +146,7 @@ The newest review is the most favourable. It counted anything under 40% of calor
 
 **They differ** on five things.
 
-1. **How much fibre.** From 25 g for adults in general to 50 g with diabetes (see the table above).
+1. **How much fibre.** From WHO's 25 g for adults in general [1] to as much as 50 g with diabetes in Canada [45] (see the table above).
 2. **How much carbohydrate.** The UK keeps about half of calories as the average for the population [3], and WHO's range is about 45 to 75% [2]. The US and European diabetes guidelines set no ideal amount [6][8].
 3. **Low-carb eating.** The US diabetes guideline recommends eating less carbohydrate for some adults with diabetes [6]. The UK's review supports it for up to 6 months in type 2 diabetes with overweight or obesity [18]. The US dietary guidelines say some people with chronic disease may do better on it [7]. Europe accepts a wide range of intakes but advises against ketogenic diets [8], as does Canada's cholesterol guideline [49].
 4. **Glycaemic index.** Canada [9], NICE [10] and Europe [8] use it. WHO doesn't [33].
@@ -257,7 +257,7 @@ These come from product labels, official leaflets and guidelines, plus one pract
 - **Long whole grain trials** that count heart attacks and strokes [14][30].
 - **Australia's guidelines.** A draft went out for consultation in December 2026. It is reported to propose 28 g of fibre a day for women and 38 g for men ([ABC News](https://www.abc.net.au/news/2026-12-03/new-dietary-guidelines-plant-based-protein/107450380)).
 - **Diabetes Canada's nutrition chapter** dates from 2018 [9], and the UK's carbohydrate report from 2015 [3].
-- **The 2026 US cholesterol guideline** (ACC/AHA) may advise on soluble fibre. It couldn't be opened in earlier runs.
+- **The 2026 US cholesterol guideline** (ACC/AHA) can now be read in a copy (see the sources of [High cholesterol](../conditions/high-cholesterol.md)). Its advice on fibre and supplements should be compared at the next re-check.
 
 ## Related topics
 

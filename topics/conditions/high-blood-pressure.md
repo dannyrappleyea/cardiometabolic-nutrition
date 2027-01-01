@@ -14,21 +14,22 @@ Researched: 2026-12   Re-check by: 2027-12
 | **Concerning** | 120–129 top, under 80 bottom | Elevated | Europe: elevated |
 | **Concerning** | 130–139 or 80–89 | Stage 1 hypertension | Europe: elevated. WHO and UK: not yet hypertension |
 | **High** | 140/90 or higher | Stage 2 hypertension | Hypertension |
-| **Act now** | About 180/120 or higher | See "When to talk to your care team" below | The same |
+| **Act now** | About 180/120 or higher | With symptoms, an emergency. Without, confirm it promptly (see below) | The same |
 
 Lowering it helps wherever the line is drawn: across the trials, each 5 mmHg drop in the top number cut heart attacks, strokes and similar events by about 10%, whatever the starting reading [9].
 
 **How sure the evidence is.** High that high blood pressure causes harm and that lowering it helps. Moderate on exactly how low each person should aim, which is a decision for you and your care team.
 
 **What to do.**
-- **Get a reliable number.** One reading isn't a diagnosis, so check a raised one at home [3][4]. Use a validated upper-arm cuff that fits, take two readings morning and evening for about a week, and average them [3][4][7]. At home, 135/85 or more counts as high [3][4]. Don't rely on smartwatches or other cuffless devices yet [3][6].
+- **Get a reliable number.** One reading isn't a diagnosis, so check a raised one at home [3][4]. Use a validated upper-arm cuff that fits, take two readings morning and evening for about a week, and average them [3][4][7]. In Europe and the UK, a home average of 135/85 or more counts as high, because it matches 140/90 in a clinic [3][4]. The US and Canada draw their clinic line lower, at 130/80 [5][7], so ask which home number applies to you. Don't rely on smartwatches or other cuffless devices yet [3][6].
 - **Change what you eat and how you live.** Every guideline starts here, with or without medicine [3][4][5][7]: less salt, a DASH- or Mediterranean-style way of eating with plenty of fruit and vegetables, losing weight if you carry extra, little or no alcohol, and regular activity [3][5][7]. The related topics below say how.
 - **Know your goal.** If you're treated, ask which target applies to you. They range from under 150/90 for some people over 80 to a top number under 120 [2][3][4][5][7].
 
 **When to talk to your care team.**
 - **Now, or call emergency services:** a reading of about 180/120 or higher with a severe headache, chest pain, trouble breathing, confusion, vision changes or an irregular heartbeat [1][4].
 - **Soon:** a reading of 180/110 or higher without symptoms, which Europe says should be confirmed promptly [3] (the US and UK use 180/120 [4][6]); any raised reading while pregnant [3][5]; dizziness when you stand up [4].
-- **Before you start:** a potassium salt substitute or a potassium supplement, if you have kidney disease or diabetes, are older or pregnant, are choosing for a child, or take blood pressure medicines that hold on to potassium [4][8].
+- **Before you start:** a potassium salt substitute or a potassium supplement, if you have kidney disease or diabetes, are older or pregnant, are choosing for a child, or take blood pressure medicines that hold on to potassium [4][8]. With kidney disease or those medicines, ask before eating much more potassium-rich food too [3][7].
+- **Before you cut down on alcohol,** if your body may depend on it. Stopping suddenly can be dangerous (see [Alcohol](../nutrition/alcohol.md)).
 
 ## Going deeper
 
@@ -85,7 +86,7 @@ Guidelines agree on the levers. The nutrition topics hold the amounts each autho
 - **Salt and potassium.** Less salt, and more potassium from vegetables, fruit and beans.
 - **Eating pattern.** The US names DASH [5], and Europe also names the Mediterranean pattern [3]. Europe also advises against sugary drinks [3].
 - **Weight.** Losing some, if you carry extra.
-- **Alcohol.** None is best, and cutting down helps most if you drink heavily. If your body may depend on alcohol, get medical help before you stop (see [Alcohol](../nutrition/alcohol.md)).
+- **Alcohol.** None is best, and cutting down helps most if you drink heavily.
 - **Activity.** Europe: at least 150 minutes a week of moderate aerobic exercise, such as 30 minutes on 5 to 7 days, plus resistance training [3].
 - **Coffee and caffeine.** The UK discourages heavy intake [4].
 
