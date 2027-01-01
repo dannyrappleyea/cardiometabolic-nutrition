@@ -4,13 +4,43 @@ Anyone living with high blood pressure, high blood sugar or high cholesterol can
 
 > **Educational information, not medical advice.** Diagnosis, medicines and what is safe for any one person are decisions for the reader and their care team.
 
+## Start here
+
+Read the page for your condition, then the nutrition topics beside it, which move it most. The "In brief" section at the top of each page is enough to start with.
+
+| Your condition | What moves it most |
+|---|---|
+| [High blood pressure](topics/conditions/high-blood-pressure.md) | [Salt and potassium](topics/nutrition/salt-and-potassium.md), [healthy eating patterns](topics/nutrition/healthy-eating-patterns.md) and, if you carry extra, [losing weight](topics/nutrition/losing-weight.md) |
+| [High blood sugar](topics/conditions/high-blood-sugar.md) | [Losing weight](topics/nutrition/losing-weight.md) if you carry extra, [carbohydrates](topics/nutrition/carbohydrates.md) and [healthy eating patterns](topics/nutrition/healthy-eating-patterns.md) |
+| [High cholesterol](topics/conditions/high-cholesterol.md) | [Fats](topics/nutrition/dietary-fats.md), [carbohydrates](topics/nutrition/carbohydrates.md) for the fibre that lowers LDL, and [healthy eating patterns](topics/nutrition/healthy-eating-patterns.md) |
+
+- **More than one condition?** Start with [healthy eating patterns](topics/nutrition/healthy-eating-patterns.md), which help all three.
+- **High triglycerides?** Read [losing weight](topics/nutrition/losing-weight.md) and [alcohol](topics/nutrition/alcohol.md) too.
+- **If you drink,** read [alcohol](topics/nutrition/alcohol.md), whatever your condition.
+- **If you take medicines, are pregnant or have another condition,** check "When to talk to your care team" on each page before you change anything.
+
+## All topics
+
+**Conditions:** what each one is, how it's measured, what your numbers mean and who needs extra care.
+
+- [High blood pressure](topics/conditions/high-blood-pressure.md)
+- [High blood sugar](topics/conditions/high-blood-sugar.md): diabetes and prediabetes
+- [High cholesterol](topics/conditions/high-cholesterol.md): LDL, HDL, triglycerides and lipoprotein(a)
+
+**Nutrition:** how much each authority advises, what it does for each condition, how sure that is, and medicine cautions.
+
+- [Healthy eating patterns](topics/nutrition/healthy-eating-patterns.md): DASH, Mediterranean, Portfolio and others
+- [Salt and potassium](topics/nutrition/salt-and-potassium.md): where sodium hides, and salt substitutes
+- [Losing weight](topics/nutrition/losing-weight.md): what works, keeping it off, and diabetes remission
+- [Fats](topics/nutrition/dietary-fats.md): saturated and trans fat, oils, butter, dairy, eggs and fish oil
+- [Carbohydrates](topics/nutrition/carbohydrates.md): fibre, whole grains, sugar and low-carb eating
+- [Alcohol](topics/nutrition/alcohol.md): limits, and how to cut down safely
+
 ## How it works
 
+Each topic opens with a short summary, goes deeper below, and ends with its sources, so you can stop at whatever depth you want. To apply a topic to your own situation, keep your numbers and preferences in your own notes, not in this repository, and bring your questions to your care team.
+
 AI agents grow this research one topic at a time by following the research loop in [`AGENTS.md`](AGENTS.md). Each turn chooses what the reader needs most, finds the global consensus in the fewest, highest-quality sources, writes it up in layers, has a fresh agent verify it, and proposes it by pull request. A human reviews and merges every change. [`VISION.md`](VISION.md) says who the research is for and what each topic gives them.
-
-## Reading it
-
-Each topic in `topics/` opens with a short summary, goes deeper below, and ends with its sources, so you can stop at whatever depth you want. To apply a topic to your own situation, keep your numbers and preferences in your own notes, not in this repository, and bring your questions to your care team.
 
 ## Extending it
 
@@ -19,22 +49,6 @@ Fork the repository, change the reader or what the reader gets in `VISION.md`, a
 ## Contributing
 
 Open an issue to request a topic or flag new evidence, with no personal health data. Or run the research loop on a branch and open a pull request.
-
-## Topics
-
-The research loop adds each topic here with a one-line summary.
-
-| Topic | Summary |
-|---|---|
-| [High blood pressure: what it is and what your numbers mean](topics/high-blood-pressure.md) | What blood pressure is, how to measure it well, how guidelines in different countries draw the lines, and who needs extra care |
-| [High blood sugar: what it is and what your numbers mean](topics/high-blood-sugar.md) | What diabetes and prediabetes are, the three blood tests and where guidelines in different countries draw the lines, what prediabetes means for you, HbA1c goals, and who needs extra care |
-| [High cholesterol: what it is and what your numbers mean](topics/high-cholesterol.md) | What LDL, HDL, triglycerides and lipoprotein(a) are, how they're tested, the levels that need a closer look, how guidelines in different countries set goals by overall risk, and who needs extra care |
-| [Healthy eating patterns: DASH, Mediterranean and others](topics/healthy-eating-patterns.md) | The eating patterns that guidelines recommend for all three conditions, what they share, what each does for blood pressure, blood sugar, cholesterol and heart events and how sure that is, where authorities differ, and medicine cautions |
-| [Salt and potassium: how much, where it hides, and how to change the balance](topics/salt-and-potassium.md) | How much sodium and potassium each authority advises, where sodium comes from, what cutting salt and adding potassium do, salt substitutes, and who needs care with extra potassium |
-| [Losing weight: how much helps, what works, and how to keep it off](topics/losing-weight.md) | How much weight loss helps each condition, why no single diet wins, what support adds, how to keep weight off, the risks, and who shouldn't aim to lose |
-| [Fats: which to choose, which to swap, and what it does for you](topics/dietary-fats.md) | How much saturated and trans fat each authority allows, what swapping in unsaturated fat does for cholesterol, blood sugar and heart events, how sure that is, cooking oils, butter, dairy, eggs and fish oil, and who needs a different approach |
-| [Carbohydrates: fibre, whole grains, sugar and low-carb eating](topics/carbohydrates.md) | How much fibre and sugar each authority advises, what fibre, whole grains and low-glycaemic-index foods do for blood sugar, cholesterol and blood pressure, what low-carb eating does in the short and long term, and which medicines need care |
-| [Alcohol: how much matters, what it does, and how to cut down safely](topics/alcohol.md) | How much each authority advises, from none to 2 drinks a day, what alcohol does to blood pressure, triglycerides, blood sugar and the heart, how sure that is, medicine cautions, who shouldn't drink, and how to stop safely |
 
 ## License
 
